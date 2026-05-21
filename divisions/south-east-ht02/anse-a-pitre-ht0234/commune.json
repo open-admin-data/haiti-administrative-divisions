@@ -1,0 +1,49 @@
+{
+  "id": "HT0234",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Anse-à-Pître",
+    "en": "Anse-a-Pitre",
+    "slug": "anse-a-pitre-ht0234"
+  },
+  "code": {
+    "id": "HT0234",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT02",
+    "level": 1,
+    "name": {
+      "local": "Sud-Est",
+      "en": "South-East",
+      "slug": "south-east-ht02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT02",
+      "level": 1,
+      "name": {
+        "local": "Sud-Est",
+        "en": "South-East",
+        "slug": "south-east-ht02"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT9341"
+  ],
+  "geo": {
+    "lat": "18.163",
+    "lon": "-71.806"
+  },
+  "metadata": {},
+  "source": {}
+}

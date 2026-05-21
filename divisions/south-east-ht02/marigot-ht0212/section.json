@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0212-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Corail Soult",
+      "en": "1re Section Corail Soult",
+      "slug": "1re-section-corail-soult-ht0212-01"
+    },
+    "code": {
+      "id": "HT0212-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0212",
+      "level": 2,
+      "name": {
+        "local": "Marigot",
+        "en": "Marigot",
+        "slug": "marigot-ht0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0212",
+        "level": 2,
+        "name": {
+          "local": "Marigot",
+          "en": "Marigot",
+          "slug": "marigot-ht0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9121"
+    ],
+    "geo": {
+      "lat": "18.272",
+      "lon": "-72.354"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0212-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Grande Rivière Fesles",
+      "en": "2e Section Grande Riviere Fesles",
+      "slug": "2e-section-grande-riviere-fesles-ht0212-02"
+    },
+    "code": {
+      "id": "HT0212-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0212",
+      "level": 2,
+      "name": {
+        "local": "Marigot",
+        "en": "Marigot",
+        "slug": "marigot-ht0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0212",
+        "level": 2,
+        "name": {
+          "local": "Marigot",
+          "en": "Marigot",
+          "slug": "marigot-ht0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9121"
+    ],
+    "geo": {
+      "lat": "18.309",
+      "lon": "-72.348"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0212-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Macary",
+      "en": "3e Section Macary",
+      "slug": "3e-section-macary-ht0212-03"
+    },
+    "code": {
+      "id": "HT0212-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0212",
+      "level": 2,
+      "name": {
+        "local": "Marigot",
+        "en": "Marigot",
+        "slug": "marigot-ht0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0212",
+        "level": 2,
+        "name": {
+          "local": "Marigot",
+          "en": "Marigot",
+          "slug": "marigot-ht0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9121"
+    ],
+    "geo": {
+      "lat": "18.308",
+      "lon": "-72.298"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0212-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Fond Jean Noël",
+      "en": "4e Section Fond Jean Noël",
+      "slug": "4e-section-fond-jean-nol-ht0212-04"
+    },
+    "code": {
+      "id": "HT0212-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0212",
+      "level": 2,
+      "name": {
+        "local": "Marigot",
+        "en": "Marigot",
+        "slug": "marigot-ht0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0212",
+        "level": 2,
+        "name": {
+          "local": "Marigot",
+          "en": "Marigot",
+          "slug": "marigot-ht0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9120"
+    ],
+    "geo": {
+      "lat": "18.301",
+      "lon": "-72.254"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0212-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Savane Dubois",
+      "en": "5e Section Savane Dubois",
+      "slug": "5e-section-savane-dubois-ht0212-05"
+    },
+    "code": {
+      "id": "HT0212-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0212",
+      "level": 2,
+      "name": {
+        "local": "Marigot",
+        "en": "Marigot",
+        "slug": "marigot-ht0212"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0212",
+        "level": 2,
+        "name": {
+          "local": "Marigot",
+          "en": "Marigot",
+          "slug": "marigot-ht0212"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9120"
+    ],
+    "geo": {
+      "lat": "18.244",
+      "lon": "-72.27"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

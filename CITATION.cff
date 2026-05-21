@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Haiti Administrative Divisions Dataset"
+version: "2026.05"
+date-released: "2026-05-21"
+url: "https://github.com/open-admin-data/haiti-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/haiti-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - haiti
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Haiti's administrative hierarchy:
+  10 departments, 140 communes, 570 communal sections.
+  Bilingual with coordinates and postal codes where available.

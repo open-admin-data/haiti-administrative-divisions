@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0116-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Morne à Bateau",
+      "en": "1re Section Morne a Bateau",
+      "slug": "1re-section-morne-a-bateau-ht0116-01"
+    },
+    "code": {
+      "id": "HT0116-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0116",
+      "level": 2,
+      "name": {
+        "local": "Gressier",
+        "en": "Gressier",
+        "slug": "gressier-ht0116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0116",
+        "level": 2,
+        "name": {
+          "local": "Gressier",
+          "en": "Gressier",
+          "slug": "gressier-ht0116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6120"
+    ],
+    "geo": {
+      "lat": "18.528",
+      "lon": "-72.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0116-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Morne Chandelle",
+      "en": "2e Section Morne Chandelle",
+      "slug": "2e-section-morne-chandelle-ht0116-02"
+    },
+    "code": {
+      "id": "HT0116-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0116",
+      "level": 2,
+      "name": {
+        "local": "Gressier",
+        "en": "Gressier",
+        "slug": "gressier-ht0116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0116",
+        "level": 2,
+        "name": {
+          "local": "Gressier",
+          "en": "Gressier",
+          "slug": "gressier-ht0116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6120"
+    ],
+    "geo": {
+      "lat": "18.511",
+      "lon": "-72.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0116-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Petit Boucan",
+      "en": "3e Section Petit Boucan",
+      "slug": "3e-section-petit-boucan-ht0116-03"
+    },
+    "code": {
+      "id": "HT0116-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0116",
+      "level": 2,
+      "name": {
+        "local": "Gressier",
+        "en": "Gressier",
+        "slug": "gressier-ht0116"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0116",
+        "level": 2,
+        "name": {
+          "local": "Gressier",
+          "en": "Gressier",
+          "slug": "gressier-ht0116"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6160"
+    ],
+    "geo": {
+      "lat": "18.511",
+      "lon": "-72.544"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

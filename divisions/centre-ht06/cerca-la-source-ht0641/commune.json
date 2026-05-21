@@ -1,0 +1,49 @@
+{
+  "id": "HT0641",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Cerca La Source",
+    "en": "Cerca La Source",
+    "slug": "cerca-la-source-ht0641"
+  },
+  "code": {
+    "id": "HT0641",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT06",
+    "level": 1,
+    "name": {
+      "local": "Centre",
+      "en": "Centre",
+      "slug": "centre-ht06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT5410"
+  ],
+  "geo": {
+    "lat": "19.167",
+    "lon": "-71.74"
+  },
+  "metadata": {},
+  "source": {}
+}

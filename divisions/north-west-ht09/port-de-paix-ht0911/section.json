@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0911-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Baudin",
+      "en": "1re Section Baudin",
+      "slug": "1re-section-baudin-ht0911-01"
+    },
+    "code": {
+      "id": "HT0911-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0911",
+      "level": 2,
+      "name": {
+        "local": "Port-de-Paix",
+        "en": "Port-de-Paix",
+        "slug": "port-de-paix-ht0911"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0911",
+        "level": 2,
+        "name": {
+          "local": "Port-de-Paix",
+          "en": "Port-de-Paix",
+          "slug": "port-de-paix-ht0911"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3111"
+    ],
+    "geo": {
+      "lat": "19.929",
+      "lon": "-72.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0911-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section la Pointe",
+      "en": "2e Section la Pointe",
+      "slug": "2e-section-la-pointe-ht0911-02"
+    },
+    "code": {
+      "id": "HT0911-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0911",
+      "level": 2,
+      "name": {
+        "local": "Port-de-Paix",
+        "en": "Port-de-Paix",
+        "slug": "port-de-paix-ht0911"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0911",
+        "level": 2,
+        "name": {
+          "local": "Port-de-Paix",
+          "en": "Port-de-Paix",
+          "slug": "port-de-paix-ht0911"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3111"
+    ],
+    "geo": {
+      "lat": "19.906",
+      "lon": "-72.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0911-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Aubert",
+      "en": "3e Section Aubert",
+      "slug": "3e-section-aubert-ht0911-03"
+    },
+    "code": {
+      "id": "HT0911-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0911",
+      "level": 2,
+      "name": {
+        "local": "Port-de-Paix",
+        "en": "Port-de-Paix",
+        "slug": "port-de-paix-ht0911"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0911",
+        "level": 2,
+        "name": {
+          "local": "Port-de-Paix",
+          "en": "Port-de-Paix",
+          "slug": "port-de-paix-ht0911"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3110"
+    ],
+    "geo": {
+      "lat": "19.923",
+      "lon": "-72.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0911-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Mahotière",
+      "en": "4e Section Mahotiere",
+      "slug": "4e-section-mahotiere-ht0911-04"
+    },
+    "code": {
+      "id": "HT0911-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0911",
+      "level": 2,
+      "name": {
+        "local": "Port-de-Paix",
+        "en": "Port-de-Paix",
+        "slug": "port-de-paix-ht0911"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0911",
+        "level": 2,
+        "name": {
+          "local": "Port-de-Paix",
+          "en": "Port-de-Paix",
+          "slug": "port-de-paix-ht0911"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3408"
+    ],
+    "geo": {
+      "lat": "19.779",
+      "lon": "-72.976"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0911-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Bas des Moustiques",
+      "en": "5e Section Bas des Moustiques",
+      "slug": "5e-section-bas-des-moustiques-ht0911-05"
+    },
+    "code": {
+      "id": "HT0911-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0911",
+      "level": 2,
+      "name": {
+        "local": "Port-de-Paix",
+        "en": "Port-de-Paix",
+        "slug": "port-de-paix-ht0911"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0911",
+        "level": 2,
+        "name": {
+          "local": "Port-de-Paix",
+          "en": "Port-de-Paix",
+          "slug": "port-de-paix-ht0911"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3408"
+    ],
+    "geo": {
+      "lat": "19.857",
+      "lon": "-72.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0911-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section la Corne",
+      "en": "6e Section la Corne",
+      "slug": "6e-section-la-corne-ht0911-06"
+    },
+    "code": {
+      "id": "HT0911-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0911",
+      "level": 2,
+      "name": {
+        "local": "Port-de-Paix",
+        "en": "Port-de-Paix",
+        "slug": "port-de-paix-ht0911"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0911",
+        "level": 2,
+        "name": {
+          "local": "Port-de-Paix",
+          "en": "Port-de-Paix",
+          "slug": "port-de-paix-ht0911"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3408"
+    ],
+    "geo": {
+      "lat": "19.89",
+      "lon": "-72.872"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

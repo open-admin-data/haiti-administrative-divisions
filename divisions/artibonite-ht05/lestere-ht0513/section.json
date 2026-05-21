@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0513-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section La Croix Perisse",
+      "en": "1re Section La Croix Perisse",
+      "slug": "1re-section-la-croix-perisse-ht0513-01"
+    },
+    "code": {
+      "id": "HT0513-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0513",
+      "level": 2,
+      "name": {
+        "local": "L'Estère",
+        "en": "L'Estere",
+        "slug": "lestere-ht0513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0513",
+        "level": 2,
+        "name": {
+          "local": "L'Estère",
+          "en": "L'Estere",
+          "slug": "lestere-ht0513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4130"
+    ],
+    "geo": {
+      "lat": "19.35",
+      "lon": "-72.556"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0513-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Petite Desdunes",
+      "en": "2e Section Petite Desdunes",
+      "slug": "2e-section-petite-desdunes-ht0513-02"
+    },
+    "code": {
+      "id": "HT0513-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0513",
+      "level": 2,
+      "name": {
+        "local": "L'Estère",
+        "en": "L'Estere",
+        "slug": "lestere-ht0513"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0513",
+        "level": 2,
+        "name": {
+          "local": "L'Estère",
+          "en": "L'Estere",
+          "slug": "lestere-ht0513"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4440"
+    ],
+    "geo": {
+      "lat": "19.365",
+      "lon": "-72.653"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,19 @@
+id,name.local,name.en,name.slug,code.id,children_count.section,zip_codes,geo.lat,geo.lon
+HT0731,Aquin,Aquin,aquin-ht0731,HT0731,10,HT8313,18.276,-73.215
+HT0723,Arniquet,Arniquet,arniquet-ht0723,HT0723,3,HT8230,18.15,-73.912
+HT0714,Camp-Perrin,Camp-Perrin,camp-perrin-ht0714,HT0714,3,HT8140,18.339,-73.865
+HT0733,Cavaillon,Cavaillon,cavaillon-ht0733,HT0733,5,HT8330,18.322,-73.633
+HT0713,Chantal,Chantal,chantal-ht0713,HT0713,3,HT8410,18.281,-73.974
+HT0751,Chardonnières,Chardonnieres,chardonnieres-ht0751,HT0751,3,HT8511,18.33,-74.095
+HT0741,Côteaux,Coteaux,coteaux-ht0741,HT0741,3,HT8412,18.243,-74.032
+HT0716,Île à Vache,Ile a Vache,ile-a-vache-ht0716,HT0716,1,HT8110,18.083,-73.609
+HT0752,Les Anglais,Les Anglais,les-anglais-ht0752,HT0752,3,HT8520,18.351,-74.177
+HT0711,Les Cayes,Les Cayes,les-cayes-ht0711,HT0711,6,HT8160,18.26,-73.766
+HT0715,Maniche,Maniche,maniche-ht0715,HT0715,3,HT8150,18.368,-73.752
+HT0742,Port-à-Piment,Port-a-Piment,port-a-piment-ht0742,HT0742,2,HT8511,18.282,-74.072
+HT0721,Port-Salut,Port-Salut,port-salut-ht0721,HT0721,2,HT8210,18.089,-73.898
+HT0743,Roche à Bâteau,Roche a Bateau,roche-a-bateau-ht0743,HT0743,3,HT8430,18.198,-73.97
+HT0722,Saint Jean du Sud,Saint Jean du Sud,saint-jean-du-sud-ht0722,HT0722,3,HT8220,18.072,-73.845
+HT0732,Saint Louis du Sud,Saint Louis du Sud,saint-louis-du-sud-ht0732,HT0732,8,HT8320,18.277,-73.524
+HT0753,Tiburon,Tiburon,tiburon-ht0753,HT0753,4,HT8530,18.34,-74.322
+HT0712,Torbeck,Torbeck,torbeck-ht0712,HT0712,4,HT8122,18.242,-73.868

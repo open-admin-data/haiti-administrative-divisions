@@ -1,0 +1,20 @@
+id,name.local,name.en,name.slug,code.id,children_count.section,zip_codes,geo.lat,geo.lon
+HT0321,Acul du Nord,Acul du Nord,acul-du-nord-ht0321,HT0321,6,HT1310,19.671,-72.322
+HT0332,Bahon,Bahon,bahon-ht0332,HT0332,3,HT1430,19.45,-72.12
+HT0362,Bas Limbé,Bas Limbe,bas-limbe-ht0362,HT0362,2,HT1620,19.762,-72.395
+HT0351,Borgne,Borgne,borgne-ht0351,HT0351,7,HT1522,19.807,-72.572
+HT0311,Cap-Haïtien,Cap-Haitien,cap-haitien-ht0311,HT0311,3,HT1110,19.749,-72.229
+HT0342,Dondon,Dondon,dondon-ht0342,HT0342,5,HT1420,19.521,-72.269
+HT0331,Grande Riviere Du Nord,Grande Riviere Du Nord,grande-riviere-du-nord-ht0331,HT0331,6,HT1230,19.558,-72.164
+HT0345,La Victoire,La Victoire,la-victoire-ht0345,HT0345,1,HT1450,19.352,-72.019
+HT0361,Limbé,Limbe,limbe-ht0361,HT0361,6,HT1611,19.646,-72.417
+HT0313,Limonade,Limonade,limonade-ht0313,HT0313,3,HT1130,19.671,-72.104
+HT0323,Milot,Milot,milot-ht0323,HT0323,3,HT1230,19.647,-72.218
+HT0344,Pignon,Pignon,pignon-ht0344,HT0344,2,HT1440,19.33,-72.086
+HT0372,Pilate,Pilate,pilate-ht0372,HT0372,8,HT1720,19.687,-72.542
+HT0322,Plaine du Nord,Plaine du Nord,plaine-du-nord-ht0322,HT0322,4,HT1231,19.671,-72.26
+HT0371,Plaisance,Plaisance,plaisance-ht0371,HT0371,8,HT1710,19.6,-72.494
+HT0352,Port-Margot,Port-Margot,port-margot-ht0352,HT0352,6,HT1520,19.749,-72.469
+HT0312,Quartier Morin,Quartier Morin,quartier-morin-ht0312,HT0312,2,HT1120,19.677,-72.166
+HT0343,Ranquitte,Ranquitte,ranquitte-ht0343,HT0343,3,HT1430,19.404,-72.061
+HT0341,Saint-Raphaël,Saint-Raphael,saint-raphael-ht0341,HT0341,4,HT1410,19.396,-72.182

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0743-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Beaulieu",
+      "en": "1re Section Beaulieu",
+      "slug": "1re-section-beaulieu-ht0743-01"
+    },
+    "code": {
+      "id": "HT0743-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0743",
+      "level": 2,
+      "name": {
+        "local": "Roche à Bâteau",
+        "en": "Roche a Bateau",
+        "slug": "roche-a-bateau-ht0743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0743",
+        "level": 2,
+        "name": {
+          "local": "Roche à Bâteau",
+          "en": "Roche a Bateau",
+          "slug": "roche-a-bateau-ht0743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8430"
+    ],
+    "geo": {
+      "lat": "18.168",
+      "lon": "-73.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0743-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Renaudin",
+      "en": "2e Section Renaudin",
+      "slug": "2e-section-renaudin-ht0743-02"
+    },
+    "code": {
+      "id": "HT0743-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0743",
+      "level": 2,
+      "name": {
+        "local": "Roche à Bâteau",
+        "en": "Roche a Bateau",
+        "slug": "roche-a-bateau-ht0743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0743",
+        "level": 2,
+        "name": {
+          "local": "Roche à Bâteau",
+          "en": "Roche a Bateau",
+          "slug": "roche-a-bateau-ht0743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8430"
+    ],
+    "geo": {
+      "lat": "18.197",
+      "lon": "-73.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0743-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Beauclos",
+      "en": "3e Section Beauclos",
+      "slug": "3e-section-beauclos-ht0743-03"
+    },
+    "code": {
+      "id": "HT0743-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0743",
+      "level": 2,
+      "name": {
+        "local": "Roche à Bâteau",
+        "en": "Roche a Bateau",
+        "slug": "roche-a-bateau-ht0743"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0743",
+        "level": 2,
+        "name": {
+          "local": "Roche à Bâteau",
+          "en": "Roche a Bateau",
+          "slug": "roche-a-bateau-ht0743"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8430"
+    ],
+    "geo": {
+      "lat": "18.232",
+      "lon": "-73.98"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

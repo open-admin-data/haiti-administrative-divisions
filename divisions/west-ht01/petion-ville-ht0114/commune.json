@@ -1,0 +1,49 @@
+{
+  "id": "HT0114",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Pétion-Ville",
+    "en": "Petion-Ville",
+    "slug": "petion-ville-ht0114"
+  },
+  "code": {
+    "id": "HT0114",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT01",
+    "level": 1,
+    "name": {
+      "local": "Ouest",
+      "en": "West",
+      "slug": "west-ht01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 5
+  },
+  "zip_codes": [
+    "HT6143"
+  ],
+  "geo": {
+    "lat": "18.484",
+    "lon": "-72.24"
+  },
+  "metadata": {},
+  "source": {}
+}

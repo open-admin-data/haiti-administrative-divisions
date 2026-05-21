@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0222-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Gris Gris",
+      "en": "1re Section Gris Gris",
+      "slug": "1re-section-gris-gris-ht0222-01"
+    },
+    "code": {
+      "id": "HT0222-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0222",
+      "level": 2,
+      "name": {
+        "local": "Côtes de Fer",
+        "en": "Cotes de Fer",
+        "slug": "cotes-de-fer-ht0222"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0222",
+        "level": 2,
+        "name": {
+          "local": "Côtes de Fer",
+          "en": "Cotes de Fer",
+          "slug": "cotes-de-fer-ht0222"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9220"
+    ],
+    "geo": {
+      "lat": "18.211",
+      "lon": "-72.949"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0222-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Labiche",
+      "en": "2e Section Labiche",
+      "slug": "2e-section-labiche-ht0222-02"
+    },
+    "code": {
+      "id": "HT0222-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0222",
+      "level": 2,
+      "name": {
+        "local": "Côtes de Fer",
+        "en": "Cotes de Fer",
+        "slug": "cotes-de-fer-ht0222"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0222",
+        "level": 2,
+        "name": {
+          "local": "Côtes de Fer",
+          "en": "Cotes de Fer",
+          "slug": "cotes-de-fer-ht0222"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9220"
+    ],
+    "geo": {
+      "lat": "18.196",
+      "lon": "-72.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0222-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Bras Gauche",
+      "en": "3e Section Bras Gauche",
+      "slug": "3e-section-bras-gauche-ht0222-03"
+    },
+    "code": {
+      "id": "HT0222-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0222",
+      "level": 2,
+      "name": {
+        "local": "Côtes de Fer",
+        "en": "Cotes de Fer",
+        "slug": "cotes-de-fer-ht0222"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0222",
+        "level": 2,
+        "name": {
+          "local": "Côtes de Fer",
+          "en": "Cotes de Fer",
+          "slug": "cotes-de-fer-ht0222"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9220"
+    ],
+    "geo": {
+      "lat": "18.265",
+      "lon": "-72.904"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0222-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Amazone",
+      "en": "4e Section Amazone",
+      "slug": "4e-section-amazone-ht0222-04"
+    },
+    "code": {
+      "id": "HT0222-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0222",
+      "level": 2,
+      "name": {
+        "local": "Côtes de Fer",
+        "en": "Cotes de Fer",
+        "slug": "cotes-de-fer-ht0222"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0222",
+        "level": 2,
+        "name": {
+          "local": "Côtes de Fer",
+          "en": "Cotes de Fer",
+          "slug": "cotes-de-fer-ht0222"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9220"
+    ],
+    "geo": {
+      "lat": "18.268",
+      "lon": "-72.92"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0222-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Boucan Belier",
+      "en": "5e Section Boucan Belier",
+      "slug": "5e-section-boucan-belier-ht0222-05"
+    },
+    "code": {
+      "id": "HT0222-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0222",
+      "level": 2,
+      "name": {
+        "local": "Côtes de Fer",
+        "en": "Cotes de Fer",
+        "slug": "cotes-de-fer-ht0222"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0222",
+        "level": 2,
+        "name": {
+          "local": "Côtes de Fer",
+          "en": "Cotes de Fer",
+          "slug": "cotes-de-fer-ht0222"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9220"
+    ],
+    "geo": {
+      "lat": "18.274",
+      "lon": "-72.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0222-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Jamais Vu",
+      "en": "6e Section Jamais Vu",
+      "slug": "6e-section-jamais-vu-ht0222-06"
+    },
+    "code": {
+      "id": "HT0222-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0222",
+      "level": 2,
+      "name": {
+        "local": "Côtes de Fer",
+        "en": "Cotes de Fer",
+        "slug": "cotes-de-fer-ht0222"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0222",
+        "level": 2,
+        "name": {
+          "local": "Côtes de Fer",
+          "en": "Cotes de Fer",
+          "slug": "cotes-de-fer-ht0222"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9220"
+    ],
+    "geo": {
+      "lat": "18.252",
+      "lon": "-72.978"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,257 @@
+# Grande&#39;Anse — Haiti Administrative Divisions
+
+> 12 communes, 47 communal sections
+> Code: HT08
+> Coordinates: 18.516, -74.098
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Communes
+
+### Abricots
+
+Code: HT0812, Coordinates: 18.614, -74.319
+Communal Sections: 4
+
+#### 1re Section Anse du Clerc
+
+Code: HT0812-01, Postal: HT7120, Coordinates: 18.629, -74.271
+
+#### 2e Section Balisiers
+
+Code: HT0812-02, Postal: HT7120, Coordinates: 18.614, -74.301
+
+#### 3e Section Danglise
+
+Code: HT0812-03, Postal: HT7221, Coordinates: 18.601, -74.332
+
+#### 4e Section la Seringue
+
+Code: HT0812-04, Postal: HT7221, Coordinates: 18.622, -74.357
+
+### Anse d&#39;Hainault
+
+Code: HT0821, Coordinates: 18.465, -74.41
+Communal Sections: 4
+
+#### 1re Section Grandoit
+
+Code: HT0821-01, Postal: HT7210, Coordinates: 18.489, -74.428
+
+#### 2e Section Boudon
+
+Code: HT0821-02, Postal: HT7210, Coordinates: 18.465, -74.37
+
+#### 3e Section Îlet à Pierre Joseph (3e Section Îlet a Pierre Joseph)
+
+Code: HT0821-03, Postal: HT7210, Coordinates: 18.465, -74.422
+
+#### 4e Section Mandou
+
+Code: HT0821-04, Postal: HT7230, Coordinates: 18.438, -74.455
+
+### Beaumont
+
+Code: HT0833, Coordinates: 18.448, -73.982
+Communal Sections: 3
+
+#### 1re Section Beaumont
+
+Code: HT0833-01, Postal: HT7330, Coordinates: 18.441, -73.961
+
+#### 2e Section Chardonnette
+
+Code: HT0833-02, Postal: HT7330, Coordinates: 18.507, -74.009
+
+#### 3e Section Mouline
+
+Code: HT0833-03, Postal: HT7330, Coordinates: 18.44, -74.014
+
+### Bonbon
+
+Code: HT0813, Coordinates: 18.632, -74.239
+Communal Sections: 1
+
+#### 1re Section Desormeau ou Bonbon
+
+Code: HT0813-01, Postal: HT7130, Coordinates: 18.632, -74.239
+
+### Chambellan
+
+Code: HT0815, Coordinates: 18.519, -74.335
+Communal Sections: 2
+
+#### 1re Section Dejean
+
+Code: HT0815-01, Postal: HT7150, Coordinates: 18.536, -74.31
+
+#### 2e Section Boucan
+
+Code: HT0815-02, Postal: HT7150, Coordinates: 18.514, -74.353
+
+### Corail
+
+Code: HT0831, Coordinates: 18.543, -73.902
+Communal Sections: 3
+
+#### 1re Section Duquillon
+
+Code: HT0831-01, Postal: HT7310, Coordinates: 18.533, -73.886
+
+#### 2e Section Fond d&#39;Icaque
+
+Code: HT0831-02, Postal: HT7330, Coordinates: 18.519, -73.943
+
+#### 3e Section Champy (Nan Campêche) (3e Section Champy (Nan Campeche))
+
+Code: HT0831-03, Postal: HT7310, Coordinates: 18.57, -73.94
+
+### Dame Marie
+
+Code: HT0822, Coordinates: 18.565, -74.381
+Communal Sections: 5
+
+#### 1re Section Bariadelle
+
+Code: HT0822-01, Postal: HT7220, Coordinates: 18.528, -74.424
+
+#### 2e Section Dallier
+
+Code: HT0822-02, Postal: HT7210, Coordinates: 18.515, -74.385
+
+#### 3e Section Desormeau
+
+Code: HT0822-03, Postal: HT7220, Coordinates: 18.544, -74.39
+
+#### 4e Section Petite Rivière (4e Section Petite Riviere)
+
+Code: HT0822-04, Postal: HT7221, Coordinates: 18.612, -74.401
+
+#### 5e Section Baliverne
+
+Code: HT0822-05, Postal: HT7220, Coordinates: 18.567, -74.378
+
+### Jérémie (Jeremie)
+
+Code: HT0811, Coordinates: 18.534, -74.156
+Communal Sections: 9
+
+#### 1re Section Basse Voldrogue
+
+Code: HT0811-01, Postal: HT7110, Coordinates: 18.591, -74.095
+
+#### 2e Section Haute Voldrogue
+
+Code: HT0811-02, Postal: HT7111, Coordinates: 18.496, -74.114
+
+#### 3e Section Haute Guinaudee
+
+Code: HT0811-03, Postal: HT7112, Coordinates: 18.481, -74.142
+
+#### 4e Section Basse Guinaudee
+
+Code: HT0811-04, Postal: HT7111, Coordinates: 18.595, -74.144
+
+#### 5e Section Ravine à Charles (5e Section Ravine a Charles)
+
+Code: HT0811-05, Postal: HT7112, Coordinates: 18.541, -74.189
+
+#### 6e Section Îles Blanches
+
+Code: HT0811-06, Postal: HT7140, Coordinates: 18.521, -74.219
+
+#### 7e Section Marfranc ou Grande Rivière (7e Section Marfranc ou Grande Riviere)
+
+Code: HT0811-07, Postal: HT7111, Coordinates: 18.61, -74.172
+
+#### 8e Section Fond Rouge Dahere
+
+Code: HT0811-08, Postal: HT7111, Coordinates: 18.632, -74.169
+
+#### 9e Section Fond Rouge Torbeck
+
+Code: HT0811-09, Postal: HT7111, Coordinates: 18.654, -74.18
+
+### Les Irois
+
+Code: HT0823, Coordinates: 18.406, -74.378
+Communal Sections: 3
+
+#### 1re Section Matador (Jorgue)
+
+Code: HT0823-01, Postal: HT8530, Coordinates: 18.406, -74.343
+
+#### 2e Section Belair
+
+Code: HT0823-02, Postal: HT7231, Coordinates: 18.391, -74.386
+
+#### 3e Section Garcasse
+
+Code: HT0823-03, Postal: HT7231, Coordinates: 18.38, -74.433
+
+### Moron
+
+Code: HT0814, Coordinates: 18.485, -74.279
+Communal Sections: 3
+
+#### 1re Section Anote ou 1re Tapion
+
+Code: HT0814-01, Postal: HT7140, Coordinates: 18.567, -74.26
+
+#### 2e Section Sources Chaudes
+
+Code: HT0814-02, Postal: HT7141, Coordinates: 18.473, -74.266
+
+#### 3e Section l&#39;Assise ou Chameau
+
+Code: HT0814-03, Postal: HT7141, Coordinates: 18.469, -74.297
+
+### Pestel
+
+Code: HT0834, Coordinates: 18.464, -73.845
+Communal Sections: 6
+
+#### 1re Section Bernagousse
+
+Code: HT0834-01, Postal: HT7340, Coordinates: 18.531, -73.827
+
+#### 2e Section Espère (2e Section Espere)
+
+Code: HT0834-02, Postal: HT7340, Coordinates: 18.518, -73.786
+
+#### 3e Section Jean Bellune
+
+Code: HT0834-03, Postal: HT7340, Coordinates: 18.466, -73.773
+
+#### 4e Section Tozia
+
+Code: HT0834-04, Postal: HT7340, Coordinates: 18.454, -73.828
+
+#### 5e Section Duchity
+
+Code: HT0834-05, Postal: HT7330, Coordinates: 18.42, -73.896
+
+#### 6e Section Les Îles Cayemittes
+
+Code: HT0834-06, Postal: HT7340, Coordinates: 18.613, -73.748
+
+### Roseaux
+
+Code: HT0832, Coordinates: 18.502, -74.064
+Communal Sections: 4
+
+#### 1re Section Carrefour Charles ou Jacqui
+
+Code: HT0832-01, Postal: HT7320, Coordinates: 18.554, -73.975
+
+#### 2e Section Fond Cochon ou Lopineau
+
+Code: HT0832-02, Postal: HT7330, Coordinates: 18.461, -74.069
+
+#### 3e Section Grand Vincent
+
+Code: HT0832-03, Postal: HT7320, Coordinates: 18.557, -74.07
+
+#### 4e Section les Gommiers
+
+Code: HT0832-04, Postal: HT7320, Coordinates: 18.582, -74.03
+

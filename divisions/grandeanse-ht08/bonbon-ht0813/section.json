@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HT0813-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Desormeau ou Bonbon",
+      "en": "1re Section Desormeau ou Bonbon",
+      "slug": "1re-section-desormeau-ou-bonbon-ht0813-01"
+    },
+    "code": {
+      "id": "HT0813-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0813",
+      "level": 2,
+      "name": {
+        "local": "Bonbon",
+        "en": "Bonbon",
+        "slug": "bonbon-ht0813"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0813",
+        "level": 2,
+        "name": {
+          "local": "Bonbon",
+          "en": "Bonbon",
+          "slug": "bonbon-ht0813"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7130"
+    ],
+    "geo": {
+      "lat": "18.632",
+      "lon": "-74.239"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0921-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Rivière des Nègres",
+      "en": "1re Section Riviere des Negres",
+      "slug": "1re-section-riviere-des-negres-ht0921-01"
+    },
+    "code": {
+      "id": "HT0921-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0921",
+      "level": 2,
+      "name": {
+        "local": "Saint-Louis du Nord",
+        "en": "Saint-Louis du Nord",
+        "slug": "saint-louis-du-nord-ht0921"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0921",
+        "level": 2,
+        "name": {
+          "local": "Saint-Louis du Nord",
+          "en": "Saint-Louis du Nord",
+          "slug": "saint-louis-du-nord-ht0921"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3111"
+    ],
+    "geo": {
+      "lat": "19.916",
+      "lon": "-72.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0921-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Derourvay",
+      "en": "2e Section Derourvay",
+      "slug": "2e-section-derourvay-ht0921-02"
+    },
+    "code": {
+      "id": "HT0921-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0921",
+      "level": 2,
+      "name": {
+        "local": "Saint-Louis du Nord",
+        "en": "Saint-Louis du Nord",
+        "slug": "saint-louis-du-nord-ht0921"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0921",
+        "level": 2,
+        "name": {
+          "local": "Saint-Louis du Nord",
+          "en": "Saint-Louis du Nord",
+          "slug": "saint-louis-du-nord-ht0921"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3212"
+    ],
+    "geo": {
+      "lat": "19.909",
+      "lon": "-72.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0921-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section des Granges",
+      "en": "3e Section des Granges",
+      "slug": "3e-section-des-granges-ht0921-03"
+    },
+    "code": {
+      "id": "HT0921-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0921",
+      "level": 2,
+      "name": {
+        "local": "Saint-Louis du Nord",
+        "en": "Saint-Louis du Nord",
+        "slug": "saint-louis-du-nord-ht0921"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0921",
+        "level": 2,
+        "name": {
+          "local": "Saint-Louis du Nord",
+          "en": "Saint-Louis du Nord",
+          "slug": "saint-louis-du-nord-ht0921"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3212"
+    ],
+    "geo": {
+      "lat": "19.889",
+      "lon": "-72.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0921-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Rivière de Barre",
+      "en": "4e Section Riviere de Barre",
+      "slug": "4e-section-riviere-de-barre-ht0921-04"
+    },
+    "code": {
+      "id": "HT0921-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0921",
+      "level": 2,
+      "name": {
+        "local": "Saint-Louis du Nord",
+        "en": "Saint-Louis du Nord",
+        "slug": "saint-louis-du-nord-ht0921"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0921",
+        "level": 2,
+        "name": {
+          "local": "Saint-Louis du Nord",
+          "en": "Saint-Louis du Nord",
+          "slug": "saint-louis-du-nord-ht0921"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3212"
+    ],
+    "geo": {
+      "lat": "19.882",
+      "lon": "-72.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0921-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Bonneau",
+      "en": "5e Section Bonneau",
+      "slug": "5e-section-bonneau-ht0921-05"
+    },
+    "code": {
+      "id": "HT0921-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0921",
+      "level": 2,
+      "name": {
+        "local": "Saint-Louis du Nord",
+        "en": "Saint-Louis du Nord",
+        "slug": "saint-louis-du-nord-ht0921"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0921",
+        "level": 2,
+        "name": {
+          "local": "Saint-Louis du Nord",
+          "en": "Saint-Louis du Nord",
+          "slug": "saint-louis-du-nord-ht0921"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3210"
+    ],
+    "geo": {
+      "lat": "19.895",
+      "lon": "-72.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0921-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Lafague (Chamoise)",
+      "en": "6e Section Lafague (Chamoise)",
+      "slug": "6e-section-lafague-chamoise-ht0921-06"
+    },
+    "code": {
+      "id": "HT0921-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0921",
+      "level": 2,
+      "name": {
+        "local": "Saint-Louis du Nord",
+        "en": "Saint-Louis du Nord",
+        "slug": "saint-louis-du-nord-ht0921"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0921",
+        "level": 2,
+        "name": {
+          "local": "Saint-Louis du Nord",
+          "en": "Saint-Louis du Nord",
+          "slug": "saint-louis-du-nord-ht0921"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3212"
+    ],
+    "geo": {
+      "lat": "19.83",
+      "lon": "-72.71"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

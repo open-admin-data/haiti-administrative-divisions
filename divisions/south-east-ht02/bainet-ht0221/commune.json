@@ -1,0 +1,49 @@
+{
+  "id": "HT0221",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Bainet",
+    "en": "Bainet",
+    "slug": "bainet-ht0221"
+  },
+  "code": {
+    "id": "HT0221",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT02",
+    "level": 1,
+    "name": {
+      "local": "Sud-Est",
+      "en": "South-East",
+      "slug": "south-east-ht02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT02",
+      "level": 1,
+      "name": {
+        "local": "Sud-Est",
+        "en": "South-East",
+        "slug": "south-east-ht02"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 9
+  },
+  "zip_codes": [
+    "HT9210"
+  ],
+  "geo": {
+    "lat": "18.216",
+    "lon": "-72.76"
+  },
+  "metadata": {},
+  "source": {}
+}

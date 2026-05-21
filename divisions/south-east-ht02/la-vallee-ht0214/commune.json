@@ -1,0 +1,49 @@
+{
+  "id": "HT0214",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "La Vallée",
+    "en": "La Vallee",
+    "slug": "la-vallee-ht0214"
+  },
+  "code": {
+    "id": "HT0214",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT02",
+    "level": 1,
+    "name": {
+      "local": "Sud-Est",
+      "en": "South-East",
+      "slug": "south-east-ht02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT02",
+      "level": 1,
+      "name": {
+        "local": "Sud-Est",
+        "en": "South-East",
+        "slug": "south-east-ht02"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT9140"
+  ],
+  "geo": {
+    "lat": "18.283",
+    "lon": "-72.701"
+  },
+  "metadata": {},
+  "source": {}
+}

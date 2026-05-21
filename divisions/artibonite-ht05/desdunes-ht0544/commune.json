@@ -1,0 +1,49 @@
+{
+  "id": "HT0544",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Desdunes",
+    "en": "Desdunes",
+    "slug": "desdunes-ht0544"
+  },
+  "code": {
+    "id": "HT0544",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 1
+  },
+  "zip_codes": [
+    "HT4440"
+  ],
+  "geo": {
+    "lat": "19.314",
+    "lon": "-72.69"
+  },
+  "metadata": {},
+  "source": {}
+}

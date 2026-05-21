@@ -1,0 +1,49 @@
+{
+  "id": "HT0714",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Camp-Perrin",
+    "en": "Camp-Perrin",
+    "slug": "camp-perrin-ht0714"
+  },
+  "code": {
+    "id": "HT0714",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT8140"
+  ],
+  "geo": {
+    "lat": "18.339",
+    "lon": "-73.865"
+  },
+  "metadata": {},
+  "source": {}
+}

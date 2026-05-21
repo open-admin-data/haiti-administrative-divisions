@@ -1,0 +1,49 @@
+{
+  "id": "HT0613",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Thomonde",
+    "en": "Thomonde",
+    "slug": "thomonde-ht0613"
+  },
+  "code": {
+    "id": "HT0613",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT06",
+    "level": 1,
+    "name": {
+      "local": "Centre",
+      "en": "Centre",
+      "slug": "centre-ht06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT5130"
+  ],
+  "geo": {
+    "lat": "18.958",
+    "lon": "-71.976"
+  },
+  "metadata": {},
+  "source": {}
+}

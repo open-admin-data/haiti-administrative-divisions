@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0933-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Plate Forme",
+      "en": "1re Section Plate Forme",
+      "slug": "1re-section-plate-forme-ht0933-01"
+    },
+    "code": {
+      "id": "HT0933-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0933",
+      "level": 2,
+      "name": {
+        "local": "Bombardopolis",
+        "en": "Bombardopolis",
+        "slug": "bombardopolis-ht0933"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0933",
+        "level": 2,
+        "name": {
+          "local": "Bombardopolis",
+          "en": "Bombardopolis",
+          "slug": "bombardopolis-ht0933"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3320"
+    ],
+    "geo": {
+      "lat": "19.693",
+      "lon": "-73.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0933-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section des Forges",
+      "en": "2e Section des Forges",
+      "slug": "2e-section-des-forges-ht0933-02"
+    },
+    "code": {
+      "id": "HT0933-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0933",
+      "level": 2,
+      "name": {
+        "local": "Bombardopolis",
+        "en": "Bombardopolis",
+        "slug": "bombardopolis-ht0933"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0933",
+        "level": 2,
+        "name": {
+          "local": "Bombardopolis",
+          "en": "Bombardopolis",
+          "slug": "bombardopolis-ht0933"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3320"
+    ],
+    "geo": {
+      "lat": "19.701",
+      "lon": "-73.364"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0933-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Plaine d'Orange",
+      "en": "3e Section Plaine d'Orange",
+      "slug": "3e-section-plaine-dorange-ht0933-03"
+    },
+    "code": {
+      "id": "HT0933-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0933",
+      "level": 2,
+      "name": {
+        "local": "Bombardopolis",
+        "en": "Bombardopolis",
+        "slug": "bombardopolis-ht0933"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0933",
+        "level": 2,
+        "name": {
+          "local": "Bombardopolis",
+          "en": "Bombardopolis",
+          "slug": "bombardopolis-ht0933"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3320"
+    ],
+    "geo": {
+      "lat": "19.696",
+      "lon": "-73.4"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

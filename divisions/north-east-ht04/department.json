@@ -1,0 +1,30 @@
+{
+  "id": "HT04",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Nord-Est",
+    "en": "North-East",
+    "slug": "north-east-ht04"
+  },
+  "code": {
+    "id": "HT04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 13,
+    "section": 36
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.497",
+    "lon": "-71.891"
+  },
+  "metadata": {},
+  "source": {}
+}

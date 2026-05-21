@@ -1,0 +1,394 @@
+[
+  {
+    "id": "HT0934-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Lacoma",
+      "en": "1re Section Lacoma",
+      "slug": "1re-section-lacoma-ht0934-01"
+    },
+    "code": {
+      "id": "HT0934-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0934",
+      "level": 2,
+      "name": {
+        "local": "Jean Rabel",
+        "en": "Jean Rabel",
+        "slug": "jean-rabel-ht0934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0934",
+        "level": 2,
+        "name": {
+          "local": "Jean Rabel",
+          "en": "Jean Rabel",
+          "slug": "jean-rabel-ht0934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3340"
+    ],
+    "geo": {
+      "lat": "19.827",
+      "lon": "-73.057"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0934-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Guinaudee",
+      "en": "2e Section Guinaudee",
+      "slug": "2e-section-guinaudee-ht0934-02"
+    },
+    "code": {
+      "id": "HT0934-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0934",
+      "level": 2,
+      "name": {
+        "local": "Jean Rabel",
+        "en": "Jean Rabel",
+        "slug": "jean-rabel-ht0934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0934",
+        "level": 2,
+        "name": {
+          "local": "Jean Rabel",
+          "en": "Jean Rabel",
+          "slug": "jean-rabel-ht0934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3340"
+    ],
+    "geo": {
+      "lat": "19.83",
+      "lon": "-73.111"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0934-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Vieille Hatte",
+      "en": "3e Section Vieille Hatte",
+      "slug": "3e-section-vieille-hatte-ht0934-03"
+    },
+    "code": {
+      "id": "HT0934-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0934",
+      "level": 2,
+      "name": {
+        "local": "Jean Rabel",
+        "en": "Jean Rabel",
+        "slug": "jean-rabel-ht0934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0934",
+        "level": 2,
+        "name": {
+          "local": "Jean Rabel",
+          "en": "Jean Rabel",
+          "slug": "jean-rabel-ht0934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3340"
+    ],
+    "geo": {
+      "lat": "19.815",
+      "lon": "-73.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0934-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section la Montagne",
+      "en": "4e Section la Montagne",
+      "slug": "4e-section-la-montagne-ht0934-04"
+    },
+    "code": {
+      "id": "HT0934-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0934",
+      "level": 2,
+      "name": {
+        "local": "Jean Rabel",
+        "en": "Jean Rabel",
+        "slug": "jean-rabel-ht0934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0934",
+        "level": 2,
+        "name": {
+          "local": "Jean Rabel",
+          "en": "Jean Rabel",
+          "slug": "jean-rabel-ht0934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3340"
+    ],
+    "geo": {
+      "lat": "19.784",
+      "lon": "-73.155"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0934-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Dessources",
+      "en": "5e Section Dessources",
+      "slug": "5e-section-dessources-ht0934-05"
+    },
+    "code": {
+      "id": "HT0934-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0934",
+      "level": 2,
+      "name": {
+        "local": "Jean Rabel",
+        "en": "Jean Rabel",
+        "slug": "jean-rabel-ht0934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0934",
+        "level": 2,
+        "name": {
+          "local": "Jean Rabel",
+          "en": "Jean Rabel",
+          "slug": "jean-rabel-ht0934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3310"
+    ],
+    "geo": {
+      "lat": "19.799",
+      "lon": "-73.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0934-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Grande Source",
+      "en": "6e Section Grande Source",
+      "slug": "6e-section-grande-source-ht0934-06"
+    },
+    "code": {
+      "id": "HT0934-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0934",
+      "level": 2,
+      "name": {
+        "local": "Jean Rabel",
+        "en": "Jean Rabel",
+        "slug": "jean-rabel-ht0934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0934",
+        "level": 2,
+        "name": {
+          "local": "Jean Rabel",
+          "en": "Jean Rabel",
+          "slug": "jean-rabel-ht0934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3340"
+    ],
+    "geo": {
+      "lat": "19.806",
+      "lon": "-73.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0934-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Diondion",
+      "en": "7e Section Diondion",
+      "slug": "7e-section-diondion-ht0934-07"
+    },
+    "code": {
+      "id": "HT0934-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0934",
+      "level": 2,
+      "name": {
+        "local": "Jean Rabel",
+        "en": "Jean Rabel",
+        "slug": "jean-rabel-ht0934"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0934",
+        "level": 2,
+        "name": {
+          "local": "Jean Rabel",
+          "en": "Jean Rabel",
+          "slug": "jean-rabel-ht0934"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3340"
+    ],
+    "geo": {
+      "lat": "19.865",
+      "lon": "-73.231"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0344-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Savannette",
+      "en": "1re Section Savannette",
+      "slug": "1re-section-savannette-ht0344-01"
+    },
+    "code": {
+      "id": "HT0344-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0344",
+      "level": 2,
+      "name": {
+        "local": "Pignon",
+        "en": "Pignon",
+        "slug": "pignon-ht0344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0344",
+        "level": 2,
+        "name": {
+          "local": "Pignon",
+          "en": "Pignon",
+          "slug": "pignon-ht0344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1440"
+    ],
+    "geo": {
+      "lat": "19.353",
+      "lon": "-72.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0344-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section la Belle Mère",
+      "en": "2e Section la Belle Mere",
+      "slug": "2e-section-la-belle-mere-ht0344-02"
+    },
+    "code": {
+      "id": "HT0344-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0344",
+      "level": 2,
+      "name": {
+        "local": "Pignon",
+        "en": "Pignon",
+        "slug": "pignon-ht0344"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0344",
+        "level": 2,
+        "name": {
+          "local": "Pignon",
+          "en": "Pignon",
+          "slug": "pignon-ht0344"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1440"
+    ],
+    "geo": {
+      "lat": "19.314",
+      "lon": "-72.11"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

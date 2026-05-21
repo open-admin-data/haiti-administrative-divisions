@@ -1,0 +1,209 @@
+# Centre — Haiti Administrative Divisions
+
+> 12 communes, 35 communal sections
+> Code: HT06
+> Coordinates: 19.01, -72.016
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Communes
+
+### Belladère (Belladere)
+
+Code: HT0632, Coordinates: 18.866, -71.813
+Communal Sections: 3
+
+#### 1re Section Renthe Mathe
+
+Code: HT0632-01, Postal: HT5320, Coordinates: 18.846, -71.775
+
+#### 2e Section Roye-Sec
+
+Code: HT0632-02, Postal: HT5320, Coordinates: 18.907, -71.847
+
+#### 3e Section Riaribes
+
+Code: HT0632-03, Postal: HT5321, Coordinates: 18.827, -71.844
+
+### Boucan Carré (Boucan Carre)
+
+Code: HT0623, Coordinates: 18.961, -72.152
+Communal Sections: 3
+
+#### 1re Section Petite Montagne
+
+Code: HT0623-01, Postal: HT5120, Coordinates: 19.024, -72.196
+
+#### 2e Section Boucan Carre
+
+Code: HT0623-02, Postal: HT5210, Coordinates: 18.918, -72.191
+
+#### 3e Section des Bayes
+
+Code: HT0623-03, Postal: HT5230, Coordinates: 18.933, -72.09
+
+### Cerca Carvajal
+
+Code: HT0614, Coordinates: 19.26, -71.922
+Communal Sections: 1
+
+#### 1re Section Rang
+
+Code: HT0614-01, Postal: HT5140, Coordinates: 19.26, -71.922
+
+### Cerca La Source
+
+Code: HT0641, Coordinates: 19.167, -71.74
+Communal Sections: 3
+
+#### 1re Section Acaj ou Brûle No 1
+
+Code: HT0641-01, Postal: HT5411, Coordinates: 19.133, -71.729
+
+#### 2e Section Acaj ou Brûle No 1
+
+Code: HT0641-02, Postal: HT5410, Coordinates: 19.211, -71.812
+
+#### 3e Section Lamielle
+
+Code: HT0641-03, Postal: HT5412, Coordinates: 19.223, -71.696
+
+### Hinche
+
+Code: HT0611, Coordinates: 19.164, -71.975
+Communal Sections: 4
+
+#### 1re Section Juanaria
+
+Code: HT0611-01, Postal: HT5120, Coordinates: 19.094, -72.1
+
+#### 2e Section Marmont
+
+Code: HT0611-02, Postal: HT5130, Coordinates: 19.074, -71.977
+
+#### 3e Section Aguahedionde (Rive Droite)
+
+Code: HT0611-03, Postal: HT5111, Coordinates: 19.16, -71.923
+
+#### 4e Section Aguahedionde (Rive Gauche)
+
+Code: HT0611-04, Postal: HT5110, Coordinates: 19.227, -72.04
+
+### Lascahobas
+
+Code: HT0631, Coordinates: 18.838, -71.956
+Communal Sections: 2
+
+#### 1re Section Petit Fond
+
+Code: HT0631-01, Postal: HT5310, Coordinates: 18.859, -71.99
+
+#### 2e Section Juampas
+
+Code: HT0631-02, Postal: HT5310, Coordinates: 18.814, -71.922
+
+### Maïssade (Maissade)
+
+Code: HT0612, Coordinates: 19.189, -72.173
+Communal Sections: 3
+
+#### 1re Section Savane Grande
+
+Code: HT0612-01, Postal: HT5120, Coordinates: 19.175, -72.205
+
+#### 2e Section Narang
+
+Code: HT0612-02, Postal: HT5120, Coordinates: 19.132, -72.14
+
+#### 3e Section Hatty
+
+Code: HT0612-03, Postal: HT5120, Coordinates: 19.238, -72.18
+
+### Mirebalais
+
+Code: HT0621, Coordinates: 18.8, -72.067
+Communal Sections: 4
+
+#### 1re Section Gascogne
+
+Code: HT0621-01, Postal: HT5210, Coordinates: 18.768, -72.034
+
+#### 2e Section Sarazin
+
+Code: HT0621-02, Postal: HT5210, Coordinates: 18.831, -72.049
+
+#### 3e Section Grand Boucan
+
+Code: HT0621-03, Postal: HT5210, Coordinates: 18.779, -72.151
+
+#### 4e Section Crête Brûlee (4e Section Crete Brûlee)
+
+Code: HT0621-04, Postal: HT5210, Coordinates: 18.766, -72.102
+
+### Saut d&#39;Eau
+
+Code: HT0622, Coordinates: 18.826, -72.242
+Communal Sections: 4
+
+#### 1re Section Canot ou Rivière Canot (1re Section Canot ou Riviere Canot)
+
+Code: HT0622-01, Postal: HT5210, Coordinates: 18.795, -72.205
+
+#### 2e Section la Selle
+
+Code: HT0622-02, Postal: HT5210, Coordinates: 18.862, -72.207
+
+#### 3e Section Coupe Mardi Gras
+
+Code: HT0622-03, Postal: HT6421, Coordinates: 18.817, -72.261
+
+#### 4e Section Montagne Terrible
+
+Code: HT0622-04, Postal: HT6421, Coordinates: 18.841, -72.317
+
+### Savanette
+
+Code: HT0633, Coordinates: 18.742, -71.848
+Communal Sections: 2
+
+#### 1re Section de Savanette (Colombier)
+
+Code: HT0633-01, Postal: HT5310, Coordinates: 18.751, -71.924
+
+#### 2e Section la Haye
+
+Code: HT0633-02, Postal: HT5330, Coordinates: 18.74, -71.803
+
+### Thomassique
+
+Code: HT0642, Coordinates: 19.083, -71.827
+Communal Sections: 2
+
+#### 1re Section Matelgate
+
+Code: HT0642-01, Postal: HT5420, Coordinates: 19.085, -71.877
+
+#### 2e Section Lociane
+
+Code: HT0642-02, Postal: HT5420, Coordinates: 19.053, -71.778
+
+### Thomonde
+
+Code: HT0613, Coordinates: 18.958, -71.976
+Communal Sections: 4
+
+#### 1re Section Cabral
+
+Code: HT0613-01, Postal: HT5130, Coordinates: 18.997, -71.984
+
+#### 2e Section Tierra Muscady
+
+Code: HT0613-02, Postal: HT5130, Coordinates: 18.991, -71.911
+
+#### 3e Section Baille Tourrible
+
+Code: HT0613-03, Postal: HT5130, Coordinates: 19.021, -72.077
+
+#### La Hoye
+
+Code: HT0613-04, Postal: HT5310, Coordinates: 18.91, -71.95
+

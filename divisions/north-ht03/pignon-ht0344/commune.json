@@ -1,0 +1,49 @@
+{
+  "id": "HT0344",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Pignon",
+    "en": "Pignon",
+    "slug": "pignon-ht0344"
+  },
+  "code": {
+    "id": "HT0344",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT1440"
+  ],
+  "geo": {
+    "lat": "19.33",
+    "lon": "-72.086"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,49 @@
+{
+  "id": "HT0135",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Fonds-Verrettes",
+    "en": "Fonds-Verrettes",
+    "slug": "fonds-verrettes-ht0135"
+  },
+  "code": {
+    "id": "HT0135",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT01",
+    "level": 1,
+    "name": {
+      "local": "Ouest",
+      "en": "West",
+      "slug": "west-ht01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 1
+  },
+  "zip_codes": [
+    "HT6340"
+  ],
+  "geo": {
+    "lat": "18.361",
+    "lon": "-71.839"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0522-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Doland",
+      "en": "1re Section Doland",
+      "slug": "1re-section-doland-ht0522-01"
+    },
+    "code": {
+      "id": "HT0522-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0522",
+      "level": 2,
+      "name": {
+        "local": "Terre Neuve",
+        "en": "Terre Neuve",
+        "slug": "terre-neuve-ht0522"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0522",
+        "level": 2,
+        "name": {
+          "local": "Terre Neuve",
+          "en": "Terre Neuve",
+          "slug": "terre-neuve-ht0522"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4220"
+    ],
+    "geo": {
+      "lat": "19.572",
+      "lon": "-72.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0522-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bois Neuf",
+      "en": "2e Section Bois Neuf",
+      "slug": "2e-section-bois-neuf-ht0522-02"
+    },
+    "code": {
+      "id": "HT0522-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0522",
+      "level": 2,
+      "name": {
+        "local": "Terre Neuve",
+        "en": "Terre Neuve",
+        "slug": "terre-neuve-ht0522"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0522",
+        "level": 2,
+        "name": {
+          "local": "Terre Neuve",
+          "en": "Terre Neuve",
+          "slug": "terre-neuve-ht0522"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4220"
+    ],
+    "geo": {
+      "lat": "19.627",
+      "lon": "-72.818"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0522-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Lagon",
+      "en": "3e Section Lagon",
+      "slug": "3e-section-lagon-ht0522-03"
+    },
+    "code": {
+      "id": "HT0522-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0522",
+      "level": 2,
+      "name": {
+        "local": "Terre Neuve",
+        "en": "Terre Neuve",
+        "slug": "terre-neuve-ht0522"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0522",
+        "level": 2,
+        "name": {
+          "local": "Terre Neuve",
+          "en": "Terre Neuve",
+          "slug": "terre-neuve-ht0522"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4230"
+    ],
+    "geo": {
+      "lat": "19.685",
+      "lon": "-72.839"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "HT0823",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Les Irois",
+    "en": "Les Irois",
+    "slug": "les-irois-ht0823"
+  },
+  "code": {
+    "id": "HT0823",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT08",
+    "level": 1,
+    "name": {
+      "local": "Grande'Anse",
+      "en": "Grande'Anse",
+      "slug": "grandeanse-ht08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT08",
+      "level": 1,
+      "name": {
+        "local": "Grande'Anse",
+        "en": "Grande'Anse",
+        "slug": "grandeanse-ht08"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT7230"
+  ],
+  "geo": {
+    "lat": "18.406",
+    "lon": "-74.378"
+  },
+  "metadata": {},
+  "source": {}
+}

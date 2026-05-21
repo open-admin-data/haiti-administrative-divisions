@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0114-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Montagne Noire",
+      "en": "1re Section Montagne Noire",
+      "slug": "1re-section-montagne-noire-ht0114-01"
+    },
+    "code": {
+      "id": "HT0114-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0114",
+      "level": 2,
+      "name": {
+        "local": "Pétion-Ville",
+        "en": "Petion-Ville",
+        "slug": "petion-ville-ht0114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0114",
+        "level": 2,
+        "name": {
+          "local": "Pétion-Ville",
+          "en": "Petion-Ville",
+          "slug": "petion-ville-ht0114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6146"
+    ],
+    "geo": {
+      "lat": "18.468",
+      "lon": "-72.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0114-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Aux Cadets",
+      "en": "2e Section Aux Cadets",
+      "slug": "2e-section-aux-cadets-ht0114-02"
+    },
+    "code": {
+      "id": "HT0114-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0114",
+      "level": 2,
+      "name": {
+        "local": "Pétion-Ville",
+        "en": "Petion-Ville",
+        "slug": "petion-ville-ht0114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0114",
+        "level": 2,
+        "name": {
+          "local": "Pétion-Ville",
+          "en": "Petion-Ville",
+          "slug": "petion-ville-ht0114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6150"
+    ],
+    "geo": {
+      "lat": "18.459",
+      "lon": "-72.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0114-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Etang du Jonc",
+      "en": "3e Section Etang du Jonc",
+      "slug": "3e-section-etang-du-jonc-ht0114-03"
+    },
+    "code": {
+      "id": "HT0114-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0114",
+      "level": 2,
+      "name": {
+        "local": "Pétion-Ville",
+        "en": "Petion-Ville",
+        "slug": "petion-ville-ht0114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0114",
+        "level": 2,
+        "name": {
+          "local": "Pétion-Ville",
+          "en": "Petion-Ville",
+          "slug": "petion-ville-ht0114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6142"
+    ],
+    "geo": {
+      "lat": "18.492",
+      "lon": "-72.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0114-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Bellevue la Montagne",
+      "en": "4e Section Bellevue la Montagne",
+      "slug": "4e-section-bellevue-la-montagne-ht0114-04"
+    },
+    "code": {
+      "id": "HT0114-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0114",
+      "level": 2,
+      "name": {
+        "local": "Pétion-Ville",
+        "en": "Petion-Ville",
+        "slug": "petion-ville-ht0114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0114",
+        "level": 2,
+        "name": {
+          "local": "Pétion-Ville",
+          "en": "Petion-Ville",
+          "slug": "petion-ville-ht0114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6143"
+    ],
+    "geo": {
+      "lat": "18.484",
+      "lon": "-72.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0114-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Bellevue Chardonnière",
+      "en": "5e Section Bellevue Chardonniere",
+      "slug": "5e-section-bellevue-chardonniere-ht0114-05"
+    },
+    "code": {
+      "id": "HT0114-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0114",
+      "level": 2,
+      "name": {
+        "local": "Pétion-Ville",
+        "en": "Petion-Ville",
+        "slug": "petion-ville-ht0114"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0114",
+        "level": 2,
+        "name": {
+          "local": "Pétion-Ville",
+          "en": "Petion-Ville",
+          "slug": "petion-ville-ht0114"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6140"
+    ],
+    "geo": {
+      "lat": "18.523",
+      "lon": "-72.247"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

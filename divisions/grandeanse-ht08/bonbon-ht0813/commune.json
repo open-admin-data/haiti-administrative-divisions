@@ -1,0 +1,49 @@
+{
+  "id": "HT0813",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Bonbon",
+    "en": "Bonbon",
+    "slug": "bonbon-ht0813"
+  },
+  "code": {
+    "id": "HT0813",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT08",
+    "level": 1,
+    "name": {
+      "local": "Grande'Anse",
+      "en": "Grande'Anse",
+      "slug": "grandeanse-ht08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT08",
+      "level": 1,
+      "name": {
+        "local": "Grande'Anse",
+        "en": "Grande'Anse",
+        "slug": "grandeanse-ht08"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 1
+  },
+  "zip_codes": [
+    "HT7130"
+  ],
+  "geo": {
+    "lat": "18.632",
+    "lon": "-74.239"
+  },
+  "metadata": {},
+  "source": {}
+}

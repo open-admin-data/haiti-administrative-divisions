@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0321-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Camp-Louise",
+      "en": "1re Section Camp-Louise",
+      "slug": "1re-section-camp-louise-ht0321-01"
+    },
+    "code": {
+      "id": "HT0321-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0321",
+      "level": 2,
+      "name": {
+        "local": "Acul du Nord",
+        "en": "Acul du Nord",
+        "slug": "acul-du-nord-ht0321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0321",
+        "level": 2,
+        "name": {
+          "local": "Acul du Nord",
+          "en": "Acul du Nord",
+          "slug": "acul-du-nord-ht0321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1620"
+    ],
+    "geo": {
+      "lat": "19.743",
+      "lon": "-72.357"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0321-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bas de l'Acul (Basse Plaine)",
+      "en": "2e Section Bas de l'Acul (Basse Plaine)",
+      "slug": "2e-section-bas-de-lacul-basse-plaine-ht0321-02"
+    },
+    "code": {
+      "id": "HT0321-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0321",
+      "level": 2,
+      "name": {
+        "local": "Acul du Nord",
+        "en": "Acul du Nord",
+        "slug": "acul-du-nord-ht0321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0321",
+        "level": 2,
+        "name": {
+          "local": "Acul du Nord",
+          "en": "Acul du Nord",
+          "slug": "acul-du-nord-ht0321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1310"
+    ],
+    "geo": {
+      "lat": "19.681",
+      "lon": "-72.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0321-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Mornet",
+      "en": "3e Section Mornet",
+      "slug": "3e-section-mornet-ht0321-03"
+    },
+    "code": {
+      "id": "HT0321-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0321",
+      "level": 2,
+      "name": {
+        "local": "Acul du Nord",
+        "en": "Acul du Nord",
+        "slug": "acul-du-nord-ht0321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0321",
+        "level": 2,
+        "name": {
+          "local": "Acul du Nord",
+          "en": "Acul du Nord",
+          "slug": "acul-du-nord-ht0321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1310"
+    ],
+    "geo": {
+      "lat": "19.604",
+      "lon": "-72.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0321-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Grande Ravine",
+      "en": "4e Section Grande Ravine",
+      "slug": "4e-section-grande-ravine-ht0321-04"
+    },
+    "code": {
+      "id": "HT0321-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0321",
+      "level": 2,
+      "name": {
+        "local": "Acul du Nord",
+        "en": "Acul du Nord",
+        "slug": "acul-du-nord-ht0321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0321",
+        "level": 2,
+        "name": {
+          "local": "Acul du Nord",
+          "en": "Acul du Nord",
+          "slug": "acul-du-nord-ht0321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1210"
+    ],
+    "geo": {
+      "lat": "19.603",
+      "lon": "-72.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0321-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Coupe à David",
+      "en": "5e Section Coupe a David",
+      "slug": "5e-section-coupe-a-david-ht0321-05"
+    },
+    "code": {
+      "id": "HT0321-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0321",
+      "level": 2,
+      "name": {
+        "local": "Acul du Nord",
+        "en": "Acul du Nord",
+        "slug": "acul-du-nord-ht0321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0321",
+        "level": 2,
+        "name": {
+          "local": "Acul du Nord",
+          "en": "Acul du Nord",
+          "slug": "acul-du-nord-ht0321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1310"
+    ],
+    "geo": {
+      "lat": "19.656",
+      "lon": "-72.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0321-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Soufrière",
+      "en": "6e Section Soufriere",
+      "slug": "6e-section-soufriere-ht0321-06"
+    },
+    "code": {
+      "id": "HT0321-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0321",
+      "level": 2,
+      "name": {
+        "local": "Acul du Nord",
+        "en": "Acul du Nord",
+        "slug": "acul-du-nord-ht0321"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0321",
+        "level": 2,
+        "name": {
+          "local": "Acul du Nord",
+          "en": "Acul du Nord",
+          "slug": "acul-du-nord-ht0321"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1210"
+    ],
+    "geo": {
+      "lat": "19.607",
+      "lon": "-72.372"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

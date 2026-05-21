@@ -1,0 +1,49 @@
+{
+  "id": "HT0351",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Borgne",
+    "en": "Borgne",
+    "slug": "borgne-ht0351"
+  },
+  "code": {
+    "id": "HT0351",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 7
+  },
+  "zip_codes": [
+    "HT1522"
+  ],
+  "geo": {
+    "lat": "19.807",
+    "lon": "-72.572"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0641-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Acaj ou Brûle No 1",
+      "en": "1re Section Acaj ou Brûle No 1",
+      "slug": "1re-section-acaj-ou-brle-no-1-ht0641-01"
+    },
+    "code": {
+      "id": "HT0641-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0641",
+      "level": 2,
+      "name": {
+        "local": "Cerca La Source",
+        "en": "Cerca La Source",
+        "slug": "cerca-la-source-ht0641"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0641",
+        "level": 2,
+        "name": {
+          "local": "Cerca La Source",
+          "en": "Cerca La Source",
+          "slug": "cerca-la-source-ht0641"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5411"
+    ],
+    "geo": {
+      "lat": "19.133",
+      "lon": "-71.729"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0641-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Acaj ou Brûle No 1",
+      "en": "2e Section Acaj ou Brûle No 1",
+      "slug": "2e-section-acaj-ou-brle-no-1-ht0641-02"
+    },
+    "code": {
+      "id": "HT0641-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0641",
+      "level": 2,
+      "name": {
+        "local": "Cerca La Source",
+        "en": "Cerca La Source",
+        "slug": "cerca-la-source-ht0641"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0641",
+        "level": 2,
+        "name": {
+          "local": "Cerca La Source",
+          "en": "Cerca La Source",
+          "slug": "cerca-la-source-ht0641"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5410"
+    ],
+    "geo": {
+      "lat": "19.211",
+      "lon": "-71.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0641-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Lamielle",
+      "en": "3e Section Lamielle",
+      "slug": "3e-section-lamielle-ht0641-03"
+    },
+    "code": {
+      "id": "HT0641-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0641",
+      "level": 2,
+      "name": {
+        "local": "Cerca La Source",
+        "en": "Cerca La Source",
+        "slug": "cerca-la-source-ht0641"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0641",
+        "level": 2,
+        "name": {
+          "local": "Cerca La Source",
+          "en": "Cerca La Source",
+          "slug": "cerca-la-source-ht0641"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5412"
+    ],
+    "geo": {
+      "lat": "19.223",
+      "lon": "-71.696"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

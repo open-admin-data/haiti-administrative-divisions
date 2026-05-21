@@ -1,0 +1,884 @@
+[
+  {
+    "id": "HT0731",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Aquin",
+      "en": "Aquin",
+      "slug": "aquin-ht0731"
+    },
+    "code": {
+      "id": "HT0731",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 10
+    },
+    "zip_codes": [
+      "HT8313"
+    ],
+    "geo": {
+      "lat": "18.276",
+      "lon": "-73.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0723",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Arniquet",
+      "en": "Arniquet",
+      "slug": "arniquet-ht0723"
+    },
+    "code": {
+      "id": "HT0723",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT8230"
+    ],
+    "geo": {
+      "lat": "18.15",
+      "lon": "-73.912"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0714",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Camp-Perrin",
+      "en": "Camp-Perrin",
+      "slug": "camp-perrin-ht0714"
+    },
+    "code": {
+      "id": "HT0714",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT8140"
+    ],
+    "geo": {
+      "lat": "18.339",
+      "lon": "-73.865"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0733",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Cavaillon",
+      "en": "Cavaillon",
+      "slug": "cavaillon-ht0733"
+    },
+    "code": {
+      "id": "HT0733",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT8330"
+    ],
+    "geo": {
+      "lat": "18.322",
+      "lon": "-73.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0713",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Chantal",
+      "en": "Chantal",
+      "slug": "chantal-ht0713"
+    },
+    "code": {
+      "id": "HT0713",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT8410"
+    ],
+    "geo": {
+      "lat": "18.281",
+      "lon": "-73.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0751",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Chardonnières",
+      "en": "Chardonnieres",
+      "slug": "chardonnieres-ht0751"
+    },
+    "code": {
+      "id": "HT0751",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT8511"
+    ],
+    "geo": {
+      "lat": "18.33",
+      "lon": "-74.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0741",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Côteaux",
+      "en": "Coteaux",
+      "slug": "coteaux-ht0741"
+    },
+    "code": {
+      "id": "HT0741",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT8412"
+    ],
+    "geo": {
+      "lat": "18.243",
+      "lon": "-74.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0716",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Île à Vache",
+      "en": "Ile a Vache",
+      "slug": "ile-a-vache-ht0716"
+    },
+    "code": {
+      "id": "HT0716",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 1
+    },
+    "zip_codes": [
+      "HT8110"
+    ],
+    "geo": {
+      "lat": "18.083",
+      "lon": "-73.609"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0752",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Les Anglais",
+      "en": "Les Anglais",
+      "slug": "les-anglais-ht0752"
+    },
+    "code": {
+      "id": "HT0752",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT8520"
+    ],
+    "geo": {
+      "lat": "18.351",
+      "lon": "-74.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0711",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Les Cayes",
+      "en": "Les Cayes",
+      "slug": "les-cayes-ht0711"
+    },
+    "code": {
+      "id": "HT0711",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT8160"
+    ],
+    "geo": {
+      "lat": "18.26",
+      "lon": "-73.766"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0715",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Maniche",
+      "en": "Maniche",
+      "slug": "maniche-ht0715"
+    },
+    "code": {
+      "id": "HT0715",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT8150"
+    ],
+    "geo": {
+      "lat": "18.368",
+      "lon": "-73.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0742",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Port-à-Piment",
+      "en": "Port-a-Piment",
+      "slug": "port-a-piment-ht0742"
+    },
+    "code": {
+      "id": "HT0742",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT8511"
+    ],
+    "geo": {
+      "lat": "18.282",
+      "lon": "-74.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0721",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Port-Salut",
+      "en": "Port-Salut",
+      "slug": "port-salut-ht0721"
+    },
+    "code": {
+      "id": "HT0721",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT8210"
+    ],
+    "geo": {
+      "lat": "18.089",
+      "lon": "-73.898"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0743",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Roche à Bâteau",
+      "en": "Roche a Bateau",
+      "slug": "roche-a-bateau-ht0743"
+    },
+    "code": {
+      "id": "HT0743",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT8430"
+    ],
+    "geo": {
+      "lat": "18.198",
+      "lon": "-73.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0722",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Saint Jean du Sud",
+      "en": "Saint Jean du Sud",
+      "slug": "saint-jean-du-sud-ht0722"
+    },
+    "code": {
+      "id": "HT0722",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT8220"
+    ],
+    "geo": {
+      "lat": "18.072",
+      "lon": "-73.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0732",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Saint Louis du Sud",
+      "en": "Saint Louis du Sud",
+      "slug": "saint-louis-du-sud-ht0732"
+    },
+    "code": {
+      "id": "HT0732",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 8
+    },
+    "zip_codes": [
+      "HT8320"
+    ],
+    "geo": {
+      "lat": "18.277",
+      "lon": "-73.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0753",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Tiburon",
+      "en": "Tiburon",
+      "slug": "tiburon-ht0753"
+    },
+    "code": {
+      "id": "HT0753",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT8530"
+    ],
+    "geo": {
+      "lat": "18.34",
+      "lon": "-74.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0712",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Torbeck",
+      "en": "Torbeck",
+      "slug": "torbeck-ht0712"
+    },
+    "code": {
+      "id": "HT0712",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT8122"
+    ],
+    "geo": {
+      "lat": "18.242",
+      "lon": "-73.868"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

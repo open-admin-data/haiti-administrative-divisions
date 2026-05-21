@@ -1,0 +1,375 @@
+# South — Haiti Administrative Divisions
+
+> 18 communes, 69 communal sections
+> Code: HT07
+> Coordinates: 18.228, -73.882
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Communes
+
+### Aquin
+
+Code: HT0731, Coordinates: 18.276, -73.215
+Communal Sections: 10
+
+#### 10e Section Guirand
+
+Code: HT0731-10, Postal: HT7411, Coordinates: 18.34, -73.156
+
+#### 1re Section Macéan (1re Section Macean)
+
+Code: HT0731-01, Postal: HT8311, Coordinates: 18.268, -73.326
+
+#### 2e Section Bellevue
+
+Code: HT0731-02, Postal: HT8311, Coordinates: 18.322, -73.322
+
+#### 3e Section Brodequin
+
+Code: HT0731-03, Postal: HT8310, Coordinates: 18.296, -73.429
+
+#### 4e Section Flamands
+
+Code: HT0731-04, Postal: HT8313, Coordinates: 18.237, -73.21
+
+#### 5e Section Mare à Coiffe (5e Section Mare a Coiffe)
+
+Code: HT0731-05, Postal: HT8310, Coordinates: 18.315, -73.378
+
+#### 6e Section La Colline
+
+Code: HT0731-06, Postal: HT8313, Coordinates: 18.309, -73.219
+
+#### 7e Section Frangipane
+
+Code: HT0731-07, Postal: HT9220, Coordinates: 18.264, -73.072
+
+#### 8e Section Colline à Mongons (8e Section Colline a Mongons)
+
+Code: HT0731-08, Postal: HT8313, Coordinates: 18.35, -73.286
+
+#### 9e Section Fond des Blancs
+
+Code: HT0731-09, Postal: HT7411, Coordinates: 18.287, -73.131
+
+### Arniquet
+
+Code: HT0723, Coordinates: 18.15, -73.912
+Communal Sections: 3
+
+#### 1re Section Lazarre
+
+Code: HT0723-01, Postal: HT8130, Coordinates: 18.179, -73.915
+
+#### 2e Section Anse à Drick (2e Section Anse a Drick)
+
+Code: HT0723-02, Postal: HT8230, Coordinates: 18.145, -73.927
+
+#### 3e Section d&#39;Arniquet
+
+Code: HT0723-03, Postal: HT8230, Coordinates: 18.142, -73.894
+
+### Camp-Perrin
+
+Code: HT0714, Coordinates: 18.339, -73.865
+Communal Sections: 3
+
+#### 1re Section Levy Mersan
+
+Code: HT0714-01, Postal: HT8140, Coordinates: 18.299, -73.847
+
+#### 2e Section Champlois
+
+Code: HT0714-02, Postal: HT8140, Coordinates: 18.37, -73.852
+
+#### 3e Section Tibi Davezac
+
+Code: HT0714-03, Postal: HT8140, Coordinates: 18.334, -73.895
+
+### Cavaillon
+
+Code: HT0733, Coordinates: 18.322, -73.633
+Communal Sections: 5
+
+#### 1re Section Boileau
+
+Code: HT0733-01, Postal: HT8330, Coordinates: 18.28, -73.645
+
+#### 2e Section Martineau
+
+Code: HT0733-02, Postal: HT8330, Coordinates: 18.307, -73.66
+
+#### 3e Section Gros Marin
+
+Code: HT0733-03, Postal: HT8330, Coordinates: 18.36, -73.607
+
+#### 4e Section Mare Henri
+
+Code: HT0733-04, Postal: HT7520, Coordinates: 18.396, -73.6
+
+#### 5e Section Laroque
+
+Code: HT0733-05, Postal: HT7520, Coordinates: 18.399, -73.659
+
+### Chantal
+
+Code: HT0713, Coordinates: 18.281, -73.974
+Communal Sections: 3
+
+#### 1re Section Fonds Palmiste
+
+Code: HT0713-01, Postal: HT8122, Coordinates: 18.228, -73.91
+
+#### 2e Section Melonière (2e Section Meloniere)
+
+Code: HT0713-02, Postal: HT8130, Coordinates: 18.213, -73.939
+
+#### 3e Section Carrefour Canon
+
+Code: HT0713-03, Postal: HT8411, Coordinates: 18.313, -73.983
+
+### Chardonnières (Chardonnieres)
+
+Code: HT0751, Coordinates: 18.33, -74.095
+Communal Sections: 3
+
+#### 1re Section Randel
+
+Code: HT0751-01, Postal: HT8511, Coordinates: 18.355, -74.075
+
+#### 2e Section Dejoie
+
+Code: HT0751-02, Postal: HT8511, Coordinates: 18.33, -74.132
+
+#### 3e Section Bony
+
+Code: HT0751-03, Postal: HT8510, Coordinates: 18.287, -74.151
+
+### Côteaux (Coteaux)
+
+Code: HT0741, Coordinates: 18.243, -74.032
+Communal Sections: 3
+
+#### 1re Section Conde
+
+Code: HT0741-01, Postal: HT8410, Coordinates: 18.231, -74.004
+
+#### 2e Section Despas
+
+Code: HT0741-02, Postal: HT8412, Coordinates: 18.235, -74.038
+
+#### 3e Section Quentin
+
+Code: HT0741-03, Postal: HT8411, Coordinates: 18.267, -74.021
+
+### Île à Vache (Ile a Vache)
+
+Code: HT0716, Coordinates: 18.083, -73.609
+Communal Sections: 1
+
+#### 1re Section Île à Vache (1re Section Île a Vache)
+
+Code: HT0716-01, Postal: HT8110, Coordinates: 18.083, -73.609
+
+### Les Anglais
+
+Code: HT0752, Coordinates: 18.351, -74.177
+Communal Sections: 3
+
+#### 1re Section Verone
+
+Code: HT0752-01, Postal: HT8510, Coordinates: 18.314, -74.166
+
+#### 2e Section Edelin
+
+Code: HT0752-02, Postal: HT8511, Coordinates: 18.366, -74.145
+
+#### 3e Section Cosse
+
+Code: HT0752-03, Postal: HT8520, Coordinates: 18.351, -74.204
+
+### Les Cayes
+
+Code: HT0711, Coordinates: 18.26, -73.766
+Communal Sections: 6
+
+#### 1re Section Bourdet
+
+Code: HT0711-01, Postal: HT8110, Coordinates: 18.217, -73.777
+
+#### 2e Section Fonfrède (2e Section Fonfrede)
+
+Code: HT0711-02, Postal: HT8160, Coordinates: 18.257, -73.813
+
+#### 3e Section Laborde
+
+Code: HT0711-03, Postal: HT8150, Coordinates: 18.309, -73.8
+
+#### 4e Section Laurent
+
+Code: HT0711-04, Postal: HT8110, Coordinates: 18.262, -73.745
+
+#### 5e Section Mercy
+
+Code: HT0711-05, Postal: HT8150, Coordinates: 18.286, -73.762
+
+#### 6e Section Boulmier
+
+Code: HT0711-06, Postal: HT8330, Coordinates: 18.265, -73.699
+
+### Maniche
+
+Code: HT0715, Coordinates: 18.368, -73.752
+Communal Sections: 3
+
+#### 1re Section Maniche
+
+Code: HT0715-01, Postal: HT8150, Coordinates: 18.333, -73.744
+
+#### 2e Section Dory
+
+Code: HT0715-02, Postal: HT8150, Coordinates: 18.383, -73.722
+
+#### 3e Section Melon
+
+Code: HT0715-03, Postal: HT8150, Coordinates: 18.385, -73.784
+
+### Port-à-Piment (Port-a-Piment)
+
+Code: HT0742, Coordinates: 18.282, -74.072
+Communal Sections: 2
+
+#### 1re Section Paricot
+
+Code: HT0742-01, Postal: HT8420, Coordinates: 18.268, -74.072
+
+#### 2e Section Balais
+
+Code: HT0742-02, Postal: HT8511, Coordinates: 18.297, -74.069
+
+### Port-Salut
+
+Code: HT0721, Coordinates: 18.089, -73.898
+Communal Sections: 2
+
+#### 1re Section Barbois
+
+Code: HT0721-01, Postal: HT8230, Coordinates: 18.109, -73.886
+
+#### 2e Section Dumont
+
+Code: HT0721-02, Postal: HT8210, Coordinates: 18.052, -73.894
+
+### Roche à Bâteau (Roche a Bateau)
+
+Code: HT0743, Coordinates: 18.198, -73.97
+Communal Sections: 3
+
+#### 1re Section Beaulieu
+
+Code: HT0743-01, Postal: HT8430, Coordinates: 18.168, -73.975
+
+#### 2e Section Renaudin
+
+Code: HT0743-02, Postal: HT8430, Coordinates: 18.197, -73.979
+
+#### 3e Section Beauclos
+
+Code: HT0743-03, Postal: HT8430, Coordinates: 18.232, -73.98
+
+### Saint Jean du Sud
+
+Code: HT0722, Coordinates: 18.072, -73.845
+Communal Sections: 3
+
+#### 1re Section Tapion
+
+Code: HT0722-01, Postal: HT8220, Coordinates: 18.087, -73.845
+
+#### 2e Section Debouchette
+
+Code: HT0722-02, Postal: HT8220, Coordinates: 18.045, -73.856
+
+#### 3e Section Trichet
+
+Code: HT0722-03, Postal: HT8220, Coordinates: 18.05, -73.806
+
+### Saint Louis du Sud
+
+Code: HT0732, Coordinates: 18.277, -73.524
+Communal Sections: 8
+
+#### 1re Section Grand Fonds
+
+Code: HT0732-01, Postal: HT8320, Coordinates: 18.307, -73.475
+
+#### 2e Section Baie Dumesle
+
+Code: HT0732-02, Postal: HT8320, Coordinates: 18.245, -73.587
+
+#### 3e Section Grenodière (3e Section Grenodiere)
+
+Code: HT0732-03, Postal: HT8320, Coordinates: 18.259, -73.518
+
+#### 4e Section Zanglais
+
+Code: HT0732-04, Postal: HT8310, Coordinates: 18.273, -73.453
+
+#### 5e Section Sucrerie Henri
+
+Code: HT0732-05, Postal: HT8320, Coordinates: 18.3, -73.573
+
+#### 6e Section Solon
+
+Code: HT0732-06, Postal: HT8330, Coordinates: 18.264, -73.608
+
+#### 7e Section Cherette
+
+Code: HT0732-07, Postal: HT8320, Coordinates: 18.312, -73.498
+
+#### 8e Section Corail-Henri
+
+Code: HT0732-08, Postal: HT8320, Coordinates: 18.313, -73.54
+
+### Tiburon
+
+Code: HT0753, Coordinates: 18.34, -74.322
+Communal Sections: 4
+
+#### 1re Section Blactote
+
+Code: HT0753-01, Postal: HT8530, Coordinates: 18.311, -74.339
+
+#### 2e Section Nan Sevre
+
+Code: HT0753-02, Postal: HT8520, Coordinates: 18.36, -74.271
+
+#### 3e Section Loby
+
+Code: HT0753-03, Postal: HT8530, Coordinates: 18.342, -74.373
+
+#### 4e Section Dalmette
+
+Code: HT0753-04, Postal: HT8520, Coordinates: 18.318, -74.267
+
+### Torbeck
+
+Code: HT0712, Coordinates: 18.242, -73.868
+Communal Sections: 4
+
+#### 1re Section Boury
+
+Code: HT0712-01, Postal: HT8120, Coordinates: 18.163, -73.835
+
+#### 2e Section Berault
+
+Code: HT0712-02, Postal: HT8121, Coordinates: 18.206, -73.847
+
+#### 3e Section Solon
+
+Code: HT0712-03, Postal: HT8122, Coordinates: 18.27, -73.903
+
+#### 4e Section Moreau
+
+Code: HT0712-04, Postal: HT8140, Coordinates: 18.325, -73.942
+

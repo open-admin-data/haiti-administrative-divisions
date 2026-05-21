@@ -1,0 +1,49 @@
+{
+  "id": "HT0611",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Hinche",
+    "en": "Hinche",
+    "slug": "hinche-ht0611"
+  },
+  "code": {
+    "id": "HT0611",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT06",
+    "level": 1,
+    "name": {
+      "local": "Centre",
+      "en": "Centre",
+      "slug": "centre-ht06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT5111"
+  ],
+  "geo": {
+    "lat": "19.164",
+    "lon": "-71.975"
+  },
+  "metadata": {},
+  "source": {}
+}

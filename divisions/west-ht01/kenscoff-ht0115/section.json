@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0115-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Nouvelle Touraine",
+      "en": "1re Section Nouvelle Touraine",
+      "slug": "1re-section-nouvelle-touraine-ht0115-01"
+    },
+    "code": {
+      "id": "HT0115-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0115",
+      "level": 2,
+      "name": {
+        "local": "Kenscoff",
+        "en": "Kenscoff",
+        "slug": "kenscoff-ht0115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0115",
+        "level": 2,
+        "name": {
+          "local": "Kenscoff",
+          "en": "Kenscoff",
+          "slug": "kenscoff-ht0115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6150"
+    ],
+    "geo": {
+      "lat": "18.368",
+      "lon": "-72.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0115-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bongars",
+      "en": "2e Section Bongars",
+      "slug": "2e-section-bongars-ht0115-02"
+    },
+    "code": {
+      "id": "HT0115-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0115",
+      "level": 2,
+      "name": {
+        "local": "Kenscoff",
+        "en": "Kenscoff",
+        "slug": "kenscoff-ht0115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0115",
+        "level": 2,
+        "name": {
+          "local": "Kenscoff",
+          "en": "Kenscoff",
+          "slug": "kenscoff-ht0115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6150"
+    ],
+    "geo": {
+      "lat": "18.426",
+      "lon": "-72.352"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0115-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Sourcailles",
+      "en": "3e Section Sourcailles",
+      "slug": "3e-section-sourcailles-ht0115-03"
+    },
+    "code": {
+      "id": "HT0115-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0115",
+      "level": 2,
+      "name": {
+        "local": "Kenscoff",
+        "en": "Kenscoff",
+        "slug": "kenscoff-ht0115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0115",
+        "level": 2,
+        "name": {
+          "local": "Kenscoff",
+          "en": "Kenscoff",
+          "slug": "kenscoff-ht0115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6150"
+    ],
+    "geo": {
+      "lat": "18.428",
+      "lon": "-72.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0115-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Belle Fontaine",
+      "en": "4e Section Belle Fontaine",
+      "slug": "4e-section-belle-fontaine-ht0115-04"
+    },
+    "code": {
+      "id": "HT0115-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0115",
+      "level": 2,
+      "name": {
+        "local": "Kenscoff",
+        "en": "Kenscoff",
+        "slug": "kenscoff-ht0115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0115",
+        "level": 2,
+        "name": {
+          "local": "Kenscoff",
+          "en": "Kenscoff",
+          "slug": "kenscoff-ht0115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6150"
+    ],
+    "geo": {
+      "lat": "18.377",
+      "lon": "-72.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0115-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Grand Fond",
+      "en": "5e Section Grand Fond",
+      "slug": "5e-section-grand-fond-ht0115-05"
+    },
+    "code": {
+      "id": "HT0115-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0115",
+      "level": 2,
+      "name": {
+        "local": "Kenscoff",
+        "en": "Kenscoff",
+        "slug": "kenscoff-ht0115"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0115",
+        "level": 2,
+        "name": {
+          "local": "Kenscoff",
+          "en": "Kenscoff",
+          "slug": "kenscoff-ht0115"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6150"
+    ],
+    "geo": {
+      "lat": "18.427",
+      "lon": "-72.237"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

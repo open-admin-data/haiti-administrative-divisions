@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0613-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Cabral",
+      "en": "1re Section Cabral",
+      "slug": "1re-section-cabral-ht0613-01"
+    },
+    "code": {
+      "id": "HT0613-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0613",
+      "level": 2,
+      "name": {
+        "local": "Thomonde",
+        "en": "Thomonde",
+        "slug": "thomonde-ht0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0613",
+        "level": 2,
+        "name": {
+          "local": "Thomonde",
+          "en": "Thomonde",
+          "slug": "thomonde-ht0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5130"
+    ],
+    "geo": {
+      "lat": "18.997",
+      "lon": "-71.984"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0613-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Tierra Muscady",
+      "en": "2e Section Tierra Muscady",
+      "slug": "2e-section-tierra-muscady-ht0613-02"
+    },
+    "code": {
+      "id": "HT0613-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0613",
+      "level": 2,
+      "name": {
+        "local": "Thomonde",
+        "en": "Thomonde",
+        "slug": "thomonde-ht0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0613",
+        "level": 2,
+        "name": {
+          "local": "Thomonde",
+          "en": "Thomonde",
+          "slug": "thomonde-ht0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5130"
+    ],
+    "geo": {
+      "lat": "18.991",
+      "lon": "-71.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0613-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Baille Tourrible",
+      "en": "3e Section Baille Tourrible",
+      "slug": "3e-section-baille-tourrible-ht0613-03"
+    },
+    "code": {
+      "id": "HT0613-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0613",
+      "level": 2,
+      "name": {
+        "local": "Thomonde",
+        "en": "Thomonde",
+        "slug": "thomonde-ht0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0613",
+        "level": 2,
+        "name": {
+          "local": "Thomonde",
+          "en": "Thomonde",
+          "slug": "thomonde-ht0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5130"
+    ],
+    "geo": {
+      "lat": "19.021",
+      "lon": "-72.077"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0613-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "La Hoye",
+      "en": "La Hoye",
+      "slug": "la-hoye-ht0613-04"
+    },
+    "code": {
+      "id": "HT0613-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0613",
+      "level": 2,
+      "name": {
+        "local": "Thomonde",
+        "en": "Thomonde",
+        "slug": "thomonde-ht0613"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0613",
+        "level": 2,
+        "name": {
+          "local": "Thomonde",
+          "en": "Thomonde",
+          "slug": "thomonde-ht0613"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5310"
+    ],
+    "geo": {
+      "lat": "18.91",
+      "lon": "-71.95"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0713-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Fonds Palmiste",
+      "en": "1re Section Fonds Palmiste",
+      "slug": "1re-section-fonds-palmiste-ht0713-01"
+    },
+    "code": {
+      "id": "HT0713-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0713",
+      "level": 2,
+      "name": {
+        "local": "Chantal",
+        "en": "Chantal",
+        "slug": "chantal-ht0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0713",
+        "level": 2,
+        "name": {
+          "local": "Chantal",
+          "en": "Chantal",
+          "slug": "chantal-ht0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8122"
+    ],
+    "geo": {
+      "lat": "18.228",
+      "lon": "-73.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0713-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Melonière",
+      "en": "2e Section Meloniere",
+      "slug": "2e-section-meloniere-ht0713-02"
+    },
+    "code": {
+      "id": "HT0713-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0713",
+      "level": 2,
+      "name": {
+        "local": "Chantal",
+        "en": "Chantal",
+        "slug": "chantal-ht0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0713",
+        "level": 2,
+        "name": {
+          "local": "Chantal",
+          "en": "Chantal",
+          "slug": "chantal-ht0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8130"
+    ],
+    "geo": {
+      "lat": "18.213",
+      "lon": "-73.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0713-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Carrefour Canon",
+      "en": "3e Section Carrefour Canon",
+      "slug": "3e-section-carrefour-canon-ht0713-03"
+    },
+    "code": {
+      "id": "HT0713-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0713",
+      "level": 2,
+      "name": {
+        "local": "Chantal",
+        "en": "Chantal",
+        "slug": "chantal-ht0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0713",
+        "level": 2,
+        "name": {
+          "local": "Chantal",
+          "en": "Chantal",
+          "slug": "chantal-ht0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8411"
+    ],
+    "geo": {
+      "lat": "18.313",
+      "lon": "-73.983"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

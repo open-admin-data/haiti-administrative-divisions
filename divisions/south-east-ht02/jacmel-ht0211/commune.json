@@ -1,0 +1,49 @@
+{
+  "id": "HT0211",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Jacmel",
+    "en": "Jacmel",
+    "slug": "jacmel-ht0211"
+  },
+  "code": {
+    "id": "HT0211",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT02",
+    "level": 1,
+    "name": {
+      "local": "Sud-Est",
+      "en": "South-East",
+      "slug": "south-east-ht02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT02",
+      "level": 1,
+      "name": {
+        "local": "Sud-Est",
+        "en": "South-East",
+        "slug": "south-east-ht02"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 11
+  },
+  "zip_codes": [
+    "HT9110"
+  ],
+  "geo": {
+    "lat": "18.289",
+    "lon": "-72.553"
+  },
+  "metadata": {},
+  "source": {}
+}

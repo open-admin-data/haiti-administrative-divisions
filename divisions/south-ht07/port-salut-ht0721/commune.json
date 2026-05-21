@@ -1,0 +1,49 @@
+{
+  "id": "HT0721",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Port-Salut",
+    "en": "Port-Salut",
+    "slug": "port-salut-ht0721"
+  },
+  "code": {
+    "id": "HT0721",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT8210"
+  ],
+  "geo": {
+    "lat": "18.089",
+    "lon": "-73.898"
+  },
+  "metadata": {},
+  "source": {}
+}

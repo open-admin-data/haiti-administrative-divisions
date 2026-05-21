@@ -1,0 +1,31 @@
+# Haiti Administrative Divisions — Full Reference
+
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Per-Department Data Files
+
+- [Artibonite](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/artibonite-ht05.txt) — 15 communes, 63 communal sections
+- [Centre](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/centre-ht06.txt) — 12 communes, 35 communal sections
+- [Grande&#39;Anse](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/grandeanse-ht08.txt) — 12 communes, 47 communal sections
+- [Nippes](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/nippes-ht10.txt) — 11 communes, 37 communal sections
+- [North](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/north-ht03.txt) — 19 communes, 82 communal sections
+- [North-East](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/north-east-ht04.txt) — 13 communes, 36 communal sections
+- [North-West](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/north-west-ht09.txt) — 10 communes, 39 communal sections
+- [South](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/south-ht07.txt) — 18 communes, 69 communal sections
+- [South-East](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/south-east-ht02.txt) — 10 communes, 50 communal sections
+- [West](https://github.com/open-admin-data/haiti-administrative-divisions/blob/main/docs/llms-full/west-ht01.txt) — 20 communes, 112 communal sections
+
+## Summary
+
+| Department | Communes | Communal Sections | 
+|---|---|---|
+| Artibonite | 15 | 63 | 
+| Centre | 12 | 35 | 
+| Grande&#39;Anse | 12 | 47 | 
+| Nippes | 11 | 37 | 
+| North | 19 | 82 | 
+| North-East | 13 | 36 | 
+| North-West | 10 | 39 | 
+| South | 18 | 69 | 
+| South-East | 10 | 50 | 
+| West | 20 | 112 | 

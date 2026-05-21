@@ -1,0 +1,49 @@
+{
+  "id": "HT0934",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Jean Rabel",
+    "en": "Jean Rabel",
+    "slug": "jean-rabel-ht0934"
+  },
+  "code": {
+    "id": "HT0934",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT09",
+    "level": 1,
+    "name": {
+      "local": "Nord-Ouest",
+      "en": "North-West",
+      "slug": "north-west-ht09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 7
+  },
+  "zip_codes": [
+    "HT3340"
+  ],
+  "geo": {
+    "lat": "19.813",
+    "lon": "-73.141"
+  },
+  "metadata": {},
+  "source": {}
+}

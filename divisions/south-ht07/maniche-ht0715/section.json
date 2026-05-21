@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0715-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Maniche",
+      "en": "1re Section Maniche",
+      "slug": "1re-section-maniche-ht0715-01"
+    },
+    "code": {
+      "id": "HT0715-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0715",
+      "level": 2,
+      "name": {
+        "local": "Maniche",
+        "en": "Maniche",
+        "slug": "maniche-ht0715"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0715",
+        "level": 2,
+        "name": {
+          "local": "Maniche",
+          "en": "Maniche",
+          "slug": "maniche-ht0715"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8150"
+    ],
+    "geo": {
+      "lat": "18.333",
+      "lon": "-73.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0715-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Dory",
+      "en": "2e Section Dory",
+      "slug": "2e-section-dory-ht0715-02"
+    },
+    "code": {
+      "id": "HT0715-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0715",
+      "level": 2,
+      "name": {
+        "local": "Maniche",
+        "en": "Maniche",
+        "slug": "maniche-ht0715"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0715",
+        "level": 2,
+        "name": {
+          "local": "Maniche",
+          "en": "Maniche",
+          "slug": "maniche-ht0715"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8150"
+    ],
+    "geo": {
+      "lat": "18.383",
+      "lon": "-73.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0715-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Melon",
+      "en": "3e Section Melon",
+      "slug": "3e-section-melon-ht0715-03"
+    },
+    "code": {
+      "id": "HT0715-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0715",
+      "level": 2,
+      "name": {
+        "local": "Maniche",
+        "en": "Maniche",
+        "slug": "maniche-ht0715"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0715",
+        "level": 2,
+        "name": {
+          "local": "Maniche",
+          "en": "Maniche",
+          "slug": "maniche-ht0715"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8150"
+    ],
+    "geo": {
+      "lat": "18.385",
+      "lon": "-73.784"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

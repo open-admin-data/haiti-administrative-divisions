@@ -1,0 +1,933 @@
+[
+  {
+    "id": "HT0321",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Acul du Nord",
+      "en": "Acul du Nord",
+      "slug": "acul-du-nord-ht0321"
+    },
+    "code": {
+      "id": "HT0321",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT1310"
+    ],
+    "geo": {
+      "lat": "19.671",
+      "lon": "-72.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0332",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Bahon",
+      "en": "Bahon",
+      "slug": "bahon-ht0332"
+    },
+    "code": {
+      "id": "HT0332",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT1430"
+    ],
+    "geo": {
+      "lat": "19.45",
+      "lon": "-72.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0362",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Bas Limbé",
+      "en": "Bas Limbe",
+      "slug": "bas-limbe-ht0362"
+    },
+    "code": {
+      "id": "HT0362",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT1620"
+    ],
+    "geo": {
+      "lat": "19.762",
+      "lon": "-72.395"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0351",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Borgne",
+      "en": "Borgne",
+      "slug": "borgne-ht0351"
+    },
+    "code": {
+      "id": "HT0351",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 7
+    },
+    "zip_codes": [
+      "HT1522"
+    ],
+    "geo": {
+      "lat": "19.807",
+      "lon": "-72.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0311",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Cap-Haïtien",
+      "en": "Cap-Haitien",
+      "slug": "cap-haitien-ht0311"
+    },
+    "code": {
+      "id": "HT0311",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT1110"
+    ],
+    "geo": {
+      "lat": "19.749",
+      "lon": "-72.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0342",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Dondon",
+      "en": "Dondon",
+      "slug": "dondon-ht0342"
+    },
+    "code": {
+      "id": "HT0342",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT1420"
+    ],
+    "geo": {
+      "lat": "19.521",
+      "lon": "-72.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0331",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Grande Riviere Du Nord",
+      "en": "Grande Riviere Du Nord",
+      "slug": "grande-riviere-du-nord-ht0331"
+    },
+    "code": {
+      "id": "HT0331",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT1230"
+    ],
+    "geo": {
+      "lat": "19.558",
+      "lon": "-72.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0345",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "La Victoire",
+      "en": "La Victoire",
+      "slug": "la-victoire-ht0345"
+    },
+    "code": {
+      "id": "HT0345",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 1
+    },
+    "zip_codes": [
+      "HT1450"
+    ],
+    "geo": {
+      "lat": "19.352",
+      "lon": "-72.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0361",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Limbé",
+      "en": "Limbe",
+      "slug": "limbe-ht0361"
+    },
+    "code": {
+      "id": "HT0361",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT1611"
+    ],
+    "geo": {
+      "lat": "19.646",
+      "lon": "-72.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0313",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Limonade",
+      "en": "Limonade",
+      "slug": "limonade-ht0313"
+    },
+    "code": {
+      "id": "HT0313",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT1130"
+    ],
+    "geo": {
+      "lat": "19.671",
+      "lon": "-72.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0323",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Milot",
+      "en": "Milot",
+      "slug": "milot-ht0323"
+    },
+    "code": {
+      "id": "HT0323",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT1230"
+    ],
+    "geo": {
+      "lat": "19.647",
+      "lon": "-72.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0344",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Pignon",
+      "en": "Pignon",
+      "slug": "pignon-ht0344"
+    },
+    "code": {
+      "id": "HT0344",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT1440"
+    ],
+    "geo": {
+      "lat": "19.33",
+      "lon": "-72.086"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0372",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Pilate",
+      "en": "Pilate",
+      "slug": "pilate-ht0372"
+    },
+    "code": {
+      "id": "HT0372",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 8
+    },
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.687",
+      "lon": "-72.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0322",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Plaine du Nord",
+      "en": "Plaine du Nord",
+      "slug": "plaine-du-nord-ht0322"
+    },
+    "code": {
+      "id": "HT0322",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT1231"
+    ],
+    "geo": {
+      "lat": "19.671",
+      "lon": "-72.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0371",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Plaisance",
+      "en": "Plaisance",
+      "slug": "plaisance-ht0371"
+    },
+    "code": {
+      "id": "HT0371",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 8
+    },
+    "zip_codes": [
+      "HT1710"
+    ],
+    "geo": {
+      "lat": "19.6",
+      "lon": "-72.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0352",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Port-Margot",
+      "en": "Port-Margot",
+      "slug": "port-margot-ht0352"
+    },
+    "code": {
+      "id": "HT0352",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT1520"
+    ],
+    "geo": {
+      "lat": "19.749",
+      "lon": "-72.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0312",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Quartier Morin",
+      "en": "Quartier Morin",
+      "slug": "quartier-morin-ht0312"
+    },
+    "code": {
+      "id": "HT0312",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT1120"
+    ],
+    "geo": {
+      "lat": "19.677",
+      "lon": "-72.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0343",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ranquitte",
+      "en": "Ranquitte",
+      "slug": "ranquitte-ht0343"
+    },
+    "code": {
+      "id": "HT0343",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT1430"
+    ],
+    "geo": {
+      "lat": "19.404",
+      "lon": "-72.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0341",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Saint-Raphaël",
+      "en": "Saint-Raphael",
+      "slug": "saint-raphael-ht0341"
+    },
+    "code": {
+      "id": "HT0341",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT1410"
+    ],
+    "geo": {
+      "lat": "19.396",
+      "lon": "-72.182"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

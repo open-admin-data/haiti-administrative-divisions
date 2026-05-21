@@ -1,0 +1,562 @@
+[
+  {
+    "id": "HT0131-10",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "10e Section des Orangers",
+      "en": "10e Section des Orangers",
+      "slug": "10e-section-des-orangers-ht0131-10"
+    },
+    "code": {
+      "id": "HT0131-10",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6421"
+    ],
+    "geo": {
+      "lat": "18.737",
+      "lon": "-72.311"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section des Varreux",
+      "en": "1re Section des Varreux",
+      "slug": "1re-section-des-varreux-ht0131-01"
+    },
+    "code": {
+      "id": "HT0131-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6312"
+    ],
+    "geo": {
+      "lat": "18.64",
+      "lon": "-72.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section des Varreux",
+      "en": "2e Section des Varreux",
+      "slug": "2e-section-des-varreux-ht0131-02"
+    },
+    "code": {
+      "id": "HT0131-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6311"
+    ],
+    "geo": {
+      "lat": "18.617",
+      "lon": "-72.244"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Petit Bois",
+      "en": "3e Section Petit Bois",
+      "slug": "3e-section-petit-bois-ht0131-03"
+    },
+    "code": {
+      "id": "HT0131-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6310"
+    ],
+    "geo": {
+      "lat": "18.552",
+      "lon": "-72.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Petit Bois",
+      "en": "4e Section Petit Bois",
+      "slug": "4e-section-petit-bois-ht0131-04"
+    },
+    "code": {
+      "id": "HT0131-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6310"
+    ],
+    "geo": {
+      "lat": "18.548",
+      "lon": "-72.176"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Petit Bois",
+      "en": "5e Section Petit Bois",
+      "slug": "5e-section-petit-bois-ht0131-05"
+    },
+    "code": {
+      "id": "HT0131-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6310"
+    ],
+    "geo": {
+      "lat": "18.602",
+      "lon": "-72.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Belle Fontaine",
+      "en": "6e Section Belle Fontaine",
+      "slug": "6e-section-belle-fontaine-ht0131-06"
+    },
+    "code": {
+      "id": "HT0131-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6150"
+    ],
+    "geo": {
+      "lat": "18.383",
+      "lon": "-72.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Belle Fontaine",
+      "en": "7e Section Belle Fontaine",
+      "slug": "7e-section-belle-fontaine-ht0131-07"
+    },
+    "code": {
+      "id": "HT0131-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9311"
+    ],
+    "geo": {
+      "lat": "18.367",
+      "lon": "-72.032"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Belle Fontaine",
+      "en": "8e Section Belle Fontaine",
+      "slug": "8e-section-belle-fontaine-ht0131-08"
+    },
+    "code": {
+      "id": "HT0131-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.447",
+      "lon": "-72.138"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131-09",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "9e Section des Crochus",
+      "en": "9e Section des Crochus",
+      "slug": "9e-section-des-crochus-ht0131-09"
+    },
+    "code": {
+      "id": "HT0131-09",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0131",
+      "level": 2,
+      "name": {
+        "local": "Croix-Des-Bouquets",
+        "en": "Croix-Des-Bouquets",
+        "slug": "croix-des-bouquets-ht0131"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0131",
+        "level": 2,
+        "name": {
+          "local": "Croix-Des-Bouquets",
+          "en": "Croix-Des-Bouquets",
+          "slug": "croix-des-bouquets-ht0131"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6312"
+    ],
+    "geo": {
+      "lat": "18.721",
+      "lon": "-72.255"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

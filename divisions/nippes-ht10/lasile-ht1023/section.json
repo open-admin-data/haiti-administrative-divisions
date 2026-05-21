@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT1023-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section l'Asile ou Nan Paul",
+      "en": "1re Section l'Asile ou Nan Paul",
+      "slug": "1re-section-lasile-ou-nan-paul-ht1023-03"
+    },
+    "code": {
+      "id": "HT1023-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1023",
+      "level": 2,
+      "name": {
+        "local": "L'Asile",
+        "en": "L'Asile",
+        "slug": "lasile-ht1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1023",
+        "level": 2,
+        "name": {
+          "local": "L'Asile",
+          "en": "L'Asile",
+          "slug": "lasile-ht1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7540"
+    ],
+    "geo": {
+      "lat": "18.408",
+      "lon": "-73.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1023-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Changeux (Quartier de Changeux)",
+      "en": "2e Section Changeux (Quartier de Changeux)",
+      "slug": "2e-section-changeux-quartier-de-changeux-ht1023-02"
+    },
+    "code": {
+      "id": "HT1023-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1023",
+      "level": 2,
+      "name": {
+        "local": "L'Asile",
+        "en": "L'Asile",
+        "slug": "lasile-ht1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1023",
+        "level": 2,
+        "name": {
+          "local": "L'Asile",
+          "en": "L'Asile",
+          "slug": "lasile-ht1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7540"
+    ],
+    "geo": {
+      "lat": "18.357",
+      "lon": "-73.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1023-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Tournade (Quartier de Changeux)",
+      "en": "3e Section Tournade (Quartier de Changeux)",
+      "slug": "3e-section-tournade-quartier-de-changeux-ht1023-04"
+    },
+    "code": {
+      "id": "HT1023-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1023",
+      "level": 2,
+      "name": {
+        "local": "L'Asile",
+        "en": "L'Asile",
+        "slug": "lasile-ht1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1023",
+        "level": 2,
+        "name": {
+          "local": "L'Asile",
+          "en": "L'Asile",
+          "slug": "lasile-ht1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7540"
+    ],
+    "geo": {
+      "lat": "18.392",
+      "lon": "-73.358"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1023-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Morisseau",
+      "en": "4e Section Morisseau",
+      "slug": "4e-section-morisseau-ht1023-01"
+    },
+    "code": {
+      "id": "HT1023-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1023",
+      "level": 2,
+      "name": {
+        "local": "L'Asile",
+        "en": "L'Asile",
+        "slug": "lasile-ht1023"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1023",
+        "level": 2,
+        "name": {
+          "local": "L'Asile",
+          "en": "L'Asile",
+          "slug": "lasile-ht1023"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7540"
+    ],
+    "geo": {
+      "lat": "18.361",
+      "lon": "-73.383"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

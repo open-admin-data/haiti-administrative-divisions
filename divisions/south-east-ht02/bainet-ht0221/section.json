@@ -1,0 +1,506 @@
+[
+  {
+    "id": "HT0221-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bresilienne",
+      "en": "1re Section Bresilienne",
+      "slug": "1re-section-bresilienne-ht0221-01"
+    },
+    "code": {
+      "id": "HT0221-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0221",
+      "level": 2,
+      "name": {
+        "local": "Bainet",
+        "en": "Bainet",
+        "slug": "bainet-ht0221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0221",
+        "level": 2,
+        "name": {
+          "local": "Bainet",
+          "en": "Bainet",
+          "slug": "bainet-ht0221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9140"
+    ],
+    "geo": {
+      "lat": "18.22",
+      "lon": "-72.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0221-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Trou Mahot",
+      "en": "2e Section Trou Mahot",
+      "slug": "2e-section-trou-mahot-ht0221-02"
+    },
+    "code": {
+      "id": "HT0221-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0221",
+      "level": 2,
+      "name": {
+        "local": "Bainet",
+        "en": "Bainet",
+        "slug": "bainet-ht0221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0221",
+        "level": 2,
+        "name": {
+          "local": "Bainet",
+          "en": "Bainet",
+          "slug": "bainet-ht0221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9210"
+    ],
+    "geo": {
+      "lat": "18.221",
+      "lon": "-72.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0221-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section La Vallee de Bainet",
+      "en": "3e Section La Vallee de Bainet",
+      "slug": "3e-section-la-vallee-de-bainet-ht0221-03"
+    },
+    "code": {
+      "id": "HT0221-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0221",
+      "level": 2,
+      "name": {
+        "local": "Bainet",
+        "en": "Bainet",
+        "slug": "bainet-ht0221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0221",
+        "level": 2,
+        "name": {
+          "local": "Bainet",
+          "en": "Bainet",
+          "slug": "bainet-ht0221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9210"
+    ],
+    "geo": {
+      "lat": "18.234",
+      "lon": "-72.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0221-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Haut Grandou",
+      "en": "4e Section Haut Grandou",
+      "slug": "4e-section-haut-grandou-ht0221-04"
+    },
+    "code": {
+      "id": "HT0221-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0221",
+      "level": 2,
+      "name": {
+        "local": "Bainet",
+        "en": "Bainet",
+        "slug": "bainet-ht0221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0221",
+        "level": 2,
+        "name": {
+          "local": "Bainet",
+          "en": "Bainet",
+          "slug": "bainet-ht0221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9210"
+    ],
+    "geo": {
+      "lat": "18.256",
+      "lon": "-72.778"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0221-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Bas de Grandou",
+      "en": "5e Section Bas de Grandou",
+      "slug": "5e-section-bas-de-grandou-ht0221-05"
+    },
+    "code": {
+      "id": "HT0221-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0221",
+      "level": 2,
+      "name": {
+        "local": "Bainet",
+        "en": "Bainet",
+        "slug": "bainet-ht0221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0221",
+        "level": 2,
+        "name": {
+          "local": "Bainet",
+          "en": "Bainet",
+          "slug": "bainet-ht0221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9210"
+    ],
+    "geo": {
+      "lat": "18.219",
+      "lon": "-72.789"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0221-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Bas de Lacroix",
+      "en": "6e Section Bas de Lacroix",
+      "slug": "6e-section-bas-de-lacroix-ht0221-06"
+    },
+    "code": {
+      "id": "HT0221-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0221",
+      "level": 2,
+      "name": {
+        "local": "Bainet",
+        "en": "Bainet",
+        "slug": "bainet-ht0221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0221",
+        "level": 2,
+        "name": {
+          "local": "Bainet",
+          "en": "Bainet",
+          "slug": "bainet-ht0221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6121"
+    ],
+    "geo": {
+      "lat": "18.27",
+      "lon": "-72.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0221-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Bras Gauche",
+      "en": "7e Section Bras Gauche",
+      "slug": "7e-section-bras-gauche-ht0221-07"
+    },
+    "code": {
+      "id": "HT0221-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0221",
+      "level": 2,
+      "name": {
+        "local": "Bainet",
+        "en": "Bainet",
+        "slug": "bainet-ht0221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0221",
+        "level": 2,
+        "name": {
+          "local": "Bainet",
+          "en": "Bainet",
+          "slug": "bainet-ht0221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9220"
+    ],
+    "geo": {
+      "lat": "18.246",
+      "lon": "-72.878"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0221-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Oranger",
+      "en": "8e Section Oranger",
+      "slug": "8e-section-oranger-ht0221-08"
+    },
+    "code": {
+      "id": "HT0221-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0221",
+      "level": 2,
+      "name": {
+        "local": "Bainet",
+        "en": "Bainet",
+        "slug": "bainet-ht0221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0221",
+        "level": 2,
+        "name": {
+          "local": "Bainet",
+          "en": "Bainet",
+          "slug": "bainet-ht0221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9210"
+    ],
+    "geo": {
+      "lat": "18.232",
+      "lon": "-72.843"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0221-09",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "9e Section Bas des Gris Gris",
+      "en": "9e Section Bas des Gris Gris",
+      "slug": "9e-section-bas-des-gris-gris-ht0221-09"
+    },
+    "code": {
+      "id": "HT0221-09",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0221",
+      "level": 2,
+      "name": {
+        "local": "Bainet",
+        "en": "Bainet",
+        "slug": "bainet-ht0221"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0221",
+        "level": 2,
+        "name": {
+          "local": "Bainet",
+          "en": "Bainet",
+          "slug": "bainet-ht0221"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9210"
+    ],
+    "geo": {
+      "lat": "18.176",
+      "lon": "-72.834"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

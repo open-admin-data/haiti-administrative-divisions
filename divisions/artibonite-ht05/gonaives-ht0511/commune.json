@@ -1,0 +1,49 @@
+{
+  "id": "HT0511",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Gonaïves",
+    "en": "Gonaives",
+    "slug": "gonaives-ht0511"
+  },
+  "code": {
+    "id": "HT0511",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 5
+  },
+  "zip_codes": [
+    "HT4110"
+  ],
+  "geo": {
+    "lat": "19.493",
+    "lon": "-72.684"
+  },
+  "metadata": {},
+  "source": {}
+}

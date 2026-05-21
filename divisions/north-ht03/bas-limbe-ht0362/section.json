@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0362-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Garde Champètre (Bas Limbe)",
+      "en": "1re Section Garde Champetre (Bas Limbe)",
+      "slug": "1re-section-garde-champetre-bas-limbe-ht0362-01"
+    },
+    "code": {
+      "id": "HT0362-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0362",
+      "level": 2,
+      "name": {
+        "local": "Bas Limbé",
+        "en": "Bas Limbe",
+        "slug": "bas-limbe-ht0362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0362",
+        "level": 2,
+        "name": {
+          "local": "Bas Limbé",
+          "en": "Bas Limbe",
+          "slug": "bas-limbe-ht0362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1610"
+    ],
+    "geo": {
+      "lat": "19.724",
+      "lon": "-72.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0362-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Petit Howars (la Fange)",
+      "en": "2e Section Petit Howars (la Fange)",
+      "slug": "2e-section-petit-howars-la-fange-ht0362-02"
+    },
+    "code": {
+      "id": "HT0362-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0362",
+      "level": 2,
+      "name": {
+        "local": "Bas Limbé",
+        "en": "Bas Limbe",
+        "slug": "bas-limbe-ht0362"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0362",
+        "level": 2,
+        "name": {
+          "local": "Bas Limbé",
+          "en": "Bas Limbe",
+          "slug": "bas-limbe-ht0362"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1620"
+    ],
+    "geo": {
+      "lat": "19.775",
+      "lon": "-72.386"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

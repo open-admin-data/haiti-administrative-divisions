@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0632-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Renthe Mathe",
+      "en": "1re Section Renthe Mathe",
+      "slug": "1re-section-renthe-mathe-ht0632-01"
+    },
+    "code": {
+      "id": "HT0632-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0632",
+      "level": 2,
+      "name": {
+        "local": "Belladère",
+        "en": "Belladere",
+        "slug": "belladere-ht0632"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0632",
+        "level": 2,
+        "name": {
+          "local": "Belladère",
+          "en": "Belladere",
+          "slug": "belladere-ht0632"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5320"
+    ],
+    "geo": {
+      "lat": "18.846",
+      "lon": "-71.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0632-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Roye-Sec",
+      "en": "2e Section Roye-Sec",
+      "slug": "2e-section-roye-sec-ht0632-02"
+    },
+    "code": {
+      "id": "HT0632-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0632",
+      "level": 2,
+      "name": {
+        "local": "Belladère",
+        "en": "Belladere",
+        "slug": "belladere-ht0632"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0632",
+        "level": 2,
+        "name": {
+          "local": "Belladère",
+          "en": "Belladere",
+          "slug": "belladere-ht0632"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5320"
+    ],
+    "geo": {
+      "lat": "18.907",
+      "lon": "-71.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0632-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Riaribes",
+      "en": "3e Section Riaribes",
+      "slug": "3e-section-riaribes-ht0632-03"
+    },
+    "code": {
+      "id": "HT0632-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0632",
+      "level": 2,
+      "name": {
+        "local": "Belladère",
+        "en": "Belladere",
+        "slug": "belladere-ht0632"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0632",
+        "level": 2,
+        "name": {
+          "local": "Belladère",
+          "en": "Belladere",
+          "slug": "belladere-ht0632"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5321"
+    ],
+    "geo": {
+      "lat": "18.827",
+      "lon": "-71.844"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0332-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bois Pin",
+      "en": "1re Section Bois Pin",
+      "slug": "1re-section-bois-pin-ht0332-01"
+    },
+    "code": {
+      "id": "HT0332-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0332",
+      "level": 2,
+      "name": {
+        "local": "Bahon",
+        "en": "Bahon",
+        "slug": "bahon-ht0332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0332",
+        "level": 2,
+        "name": {
+          "local": "Bahon",
+          "en": "Bahon",
+          "slug": "bahon-ht0332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2321"
+    ],
+    "geo": {
+      "lat": "19.482",
+      "lon": "-72.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0332-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bailly ou Bailla",
+      "en": "2e Section Bailly ou Bailla",
+      "slug": "2e-section-bailly-ou-bailla-ht0332-02"
+    },
+    "code": {
+      "id": "HT0332-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0332",
+      "level": 2,
+      "name": {
+        "local": "Bahon",
+        "en": "Bahon",
+        "slug": "bahon-ht0332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0332",
+        "level": 2,
+        "name": {
+          "local": "Bahon",
+          "en": "Bahon",
+          "slug": "bahon-ht0332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1430"
+    ],
+    "geo": {
+      "lat": "19.438",
+      "lon": "-72.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0332-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Montagne Noire",
+      "en": "3e Section Montagne Noire",
+      "slug": "3e-section-montagne-noire-ht0332-03"
+    },
+    "code": {
+      "id": "HT0332-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0332",
+      "level": 2,
+      "name": {
+        "local": "Bahon",
+        "en": "Bahon",
+        "slug": "bahon-ht0332"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0332",
+        "level": 2,
+        "name": {
+          "local": "Bahon",
+          "en": "Bahon",
+          "slug": "bahon-ht0332"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1410"
+    ],
+    "geo": {
+      "lat": "19.486",
+      "lon": "-72.155"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

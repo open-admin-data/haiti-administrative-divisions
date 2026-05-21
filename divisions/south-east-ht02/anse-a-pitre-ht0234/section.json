@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0234-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Boucan Guillaume",
+      "en": "1re Section Boucan Guillaume",
+      "slug": "1re-section-boucan-guillaume-ht0234-01"
+    },
+    "code": {
+      "id": "HT0234-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0234",
+      "level": 2,
+      "name": {
+        "local": "Anse-à-Pître",
+        "en": "Anse-a-Pitre",
+        "slug": "anse-a-pitre-ht0234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0234",
+        "level": 2,
+        "name": {
+          "local": "Anse-à-Pître",
+          "en": "Anse-a-Pitre",
+          "slug": "anse-a-pitre-ht0234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9341"
+    ],
+    "geo": {
+      "lat": "18.119",
+      "lon": "-71.795"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0234-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bois d'Orme",
+      "en": "2e Section Bois d'Orme",
+      "slug": "2e-section-bois-dorme-ht0234-02"
+    },
+    "code": {
+      "id": "HT0234-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0234",
+      "level": 2,
+      "name": {
+        "local": "Anse-à-Pître",
+        "en": "Anse-a-Pitre",
+        "slug": "anse-a-pitre-ht0234"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0234",
+        "level": 2,
+        "name": {
+          "local": "Anse-à-Pître",
+          "en": "Anse-a-Pitre",
+          "slug": "anse-a-pitre-ht0234"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9330"
+    ],
+    "geo": {
+      "lat": "18.235",
+      "lon": "-71.781"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

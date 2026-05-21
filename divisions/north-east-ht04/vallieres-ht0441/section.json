@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0441-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Trois Palmistes",
+      "en": "1re Section Trois Palmistes",
+      "slug": "1re-section-trois-palmistes-ht0441-01"
+    },
+    "code": {
+      "id": "HT0441-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0441",
+      "level": 2,
+      "name": {
+        "local": "Vallières",
+        "en": "Vallieres",
+        "slug": "vallieres-ht0441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0441",
+        "level": 2,
+        "name": {
+          "local": "Vallières",
+          "en": "Vallieres",
+          "slug": "vallieres-ht0441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2410"
+    ],
+    "geo": {
+      "lat": "19.428",
+      "lon": "-71.919"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0441-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Ecrevisse ou Grosse Roche",
+      "en": "2e Section Ecrevisse ou Grosse Roche",
+      "slug": "2e-section-ecrevisse-ou-grosse-roche-ht0441-02"
+    },
+    "code": {
+      "id": "HT0441-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0441",
+      "level": 2,
+      "name": {
+        "local": "Vallières",
+        "en": "Vallieres",
+        "slug": "vallieres-ht0441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0441",
+        "level": 2,
+        "name": {
+          "local": "Vallières",
+          "en": "Vallieres",
+          "slug": "vallieres-ht0441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2321"
+    ],
+    "geo": {
+      "lat": "19.483",
+      "lon": "-71.989"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0441-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Corosse",
+      "en": "3e Section Corosse",
+      "slug": "3e-section-corosse-ht0441-03"
+    },
+    "code": {
+      "id": "HT0441-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0441",
+      "level": 2,
+      "name": {
+        "local": "Vallières",
+        "en": "Vallieres",
+        "slug": "vallieres-ht0441"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0441",
+        "level": 2,
+        "name": {
+          "local": "Vallières",
+          "en": "Vallieres",
+          "slug": "vallieres-ht0441"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2430"
+    ],
+    "geo": {
+      "lat": "19.427",
+      "lon": "-71.997"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

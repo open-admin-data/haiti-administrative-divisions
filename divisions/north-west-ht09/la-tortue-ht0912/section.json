@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0912-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Pointe des Oiseaux",
+      "en": "1re Section Pointe des Oiseaux",
+      "slug": "1re-section-pointe-des-oiseaux-ht0912-01"
+    },
+    "code": {
+      "id": "HT0912-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0912",
+      "level": 2,
+      "name": {
+        "local": "La Tortue",
+        "en": "La Tortue",
+        "slug": "la-tortue-ht0912"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0912",
+        "level": 2,
+        "name": {
+          "local": "La Tortue",
+          "en": "La Tortue",
+          "slug": "la-tortue-ht0912"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3121"
+    ],
+    "geo": {
+      "lat": "20.03",
+      "lon": "-72.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0912-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Mare Rouge",
+      "en": "2e Section Mare Rouge",
+      "slug": "2e-section-mare-rouge-ht0912-02"
+    },
+    "code": {
+      "id": "HT0912-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0912",
+      "level": 2,
+      "name": {
+        "local": "La Tortue",
+        "en": "La Tortue",
+        "slug": "la-tortue-ht0912"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0912",
+        "level": 2,
+        "name": {
+          "local": "La Tortue",
+          "en": "La Tortue",
+          "slug": "la-tortue-ht0912"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3122"
+    ],
+    "geo": {
+      "lat": "20.052",
+      "lon": "-72.847"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

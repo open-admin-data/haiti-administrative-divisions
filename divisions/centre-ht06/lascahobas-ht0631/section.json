@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0631-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Petit Fond",
+      "en": "1re Section Petit Fond",
+      "slug": "1re-section-petit-fond-ht0631-01"
+    },
+    "code": {
+      "id": "HT0631-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0631",
+      "level": 2,
+      "name": {
+        "local": "Lascahobas",
+        "en": "Lascahobas",
+        "slug": "lascahobas-ht0631"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0631",
+        "level": 2,
+        "name": {
+          "local": "Lascahobas",
+          "en": "Lascahobas",
+          "slug": "lascahobas-ht0631"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5310"
+    ],
+    "geo": {
+      "lat": "18.859",
+      "lon": "-71.99"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0631-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Juampas",
+      "en": "2e Section Juampas",
+      "slug": "2e-section-juampas-ht0631-02"
+    },
+    "code": {
+      "id": "HT0631-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0631",
+      "level": 2,
+      "name": {
+        "local": "Lascahobas",
+        "en": "Lascahobas",
+        "slug": "lascahobas-ht0631"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0631",
+        "level": 2,
+        "name": {
+          "local": "Lascahobas",
+          "en": "Lascahobas",
+          "slug": "lascahobas-ht0631"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5310"
+    ],
+    "geo": {
+      "lat": "18.814",
+      "lon": "-71.922"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0323-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Perches-de-Bonnet",
+      "en": "1re Section Perches-de-Bonnet",
+      "slug": "1re-section-perches-de-bonnet-ht0323-01"
+    },
+    "code": {
+      "id": "HT0323-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0323",
+      "level": 2,
+      "name": {
+        "local": "Milot",
+        "en": "Milot",
+        "slug": "milot-ht0323"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0323",
+        "level": 2,
+        "name": {
+          "local": "Milot",
+          "en": "Milot",
+          "slug": "milot-ht0323"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1230"
+    ],
+    "geo": {
+      "lat": "19.642",
+      "lon": "-72.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0323-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bonnet à l'Evêque",
+      "en": "2e Section Bonnet a l'Eveque",
+      "slug": "2e-section-bonnet-a-leveque-ht0323-02"
+    },
+    "code": {
+      "id": "HT0323-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0323",
+      "level": 2,
+      "name": {
+        "local": "Milot",
+        "en": "Milot",
+        "slug": "milot-ht0323"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0323",
+        "level": 2,
+        "name": {
+          "local": "Milot",
+          "en": "Milot",
+          "slug": "milot-ht0323"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1230"
+    ],
+    "geo": {
+      "lat": "19.598",
+      "lon": "-72.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0323-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Genipailler",
+      "en": "3e Section Genipailler",
+      "slug": "3e-section-genipailler-ht0323-03"
+    },
+    "code": {
+      "id": "HT0323-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0323",
+      "level": 2,
+      "name": {
+        "local": "Milot",
+        "en": "Milot",
+        "slug": "milot-ht0323"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0323",
+        "level": 2,
+        "name": {
+          "local": "Milot",
+          "en": "Milot",
+          "slug": "milot-ht0323"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1231"
+    ],
+    "geo": {
+      "lat": "19.692",
+      "lon": "-72.213"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

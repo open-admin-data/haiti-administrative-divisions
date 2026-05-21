@@ -1,0 +1,49 @@
+{
+  "id": "HT0434",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Caracol",
+    "en": "Caracol",
+    "slug": "caracol-ht0434"
+  },
+  "code": {
+    "id": "HT0434",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT04",
+    "level": 1,
+    "name": {
+      "local": "Nord-Est",
+      "en": "North-East",
+      "slug": "north-east-ht04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT2340"
+  ],
+  "geo": {
+    "lat": "19.687",
+    "lon": "-72.01"
+  },
+  "metadata": {},
+  "source": {}
+}

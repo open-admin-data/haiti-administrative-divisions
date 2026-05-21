@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,zip_codes,geo.lat,geo.lon
+HT0411-01,1re Section Dumas,1re Section Dumas,1re-section-dumas-ht0411-01,HT0411-01,HT2111,19.628,-71.813
+HT0411-02,2e Section Bayaha,2e Section Bayaha,2e-section-bayaha-ht0411-02,HT0411-02,HT2110,19.613,-71.867
+HT0411-03,3e Section Loiseau,3e Section Loiseau,3e-section-loiseau-ht0411-03,HT0411-03,HT2112,19.49,-71.859
+HT0411-04,4e Section Haut Madeleine,4e Section Haut Madeleine,4e-section-haut-madeleine-ht0411-04,HT0411-04,HT2130,19.48,-71.912

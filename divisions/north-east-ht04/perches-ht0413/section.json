@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0413-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Haut des Perches",
+      "en": "1re Section Haut des Perches",
+      "slug": "1re-section-haut-des-perches-ht0413-01"
+    },
+    "code": {
+      "id": "HT0413-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0413",
+      "level": 2,
+      "name": {
+        "local": "Perches",
+        "en": "Perches",
+        "slug": "perches-ht0413"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0413",
+        "level": 2,
+        "name": {
+          "local": "Perches",
+          "en": "Perches",
+          "slug": "perches-ht0413"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2130"
+    ],
+    "geo": {
+      "lat": "19.5",
+      "lon": "-71.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0413-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bas des Perches",
+      "en": "2e Section Bas des Perches",
+      "slug": "2e-section-bas-des-perches-ht0413-02"
+    },
+    "code": {
+      "id": "HT0413-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0413",
+      "level": 2,
+      "name": {
+        "local": "Perches",
+        "en": "Perches",
+        "slug": "perches-ht0413"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0413",
+        "level": 2,
+        "name": {
+          "local": "Perches",
+          "en": "Perches",
+          "slug": "perches-ht0413"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2130"
+    ],
+    "geo": {
+      "lat": "19.528",
+      "lon": "-71.932"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "HT0542",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Petite Rivière de l'Artibonite",
+    "en": "Petite Riviere de l'Artibonite",
+    "slug": "petite-riviere-de-lartibonite-ht0542"
+  },
+  "code": {
+    "id": "HT0542",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 6
+  },
+  "zip_codes": [
+    "HT4421"
+  ],
+  "geo": {
+    "lat": "19.07",
+    "lon": "-72.34"
+  },
+  "metadata": {},
+  "source": {}
+}

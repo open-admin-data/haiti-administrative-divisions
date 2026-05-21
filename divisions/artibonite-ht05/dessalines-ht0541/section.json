@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0541-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Villars",
+      "en": "1re Section Villars",
+      "slug": "1re-section-villars-ht0541-01"
+    },
+    "code": {
+      "id": "HT0541-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0541",
+      "level": 2,
+      "name": {
+        "local": "Dessalines",
+        "en": "Dessalines",
+        "slug": "dessalines-ht0541"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0541",
+        "level": 2,
+        "name": {
+          "local": "Dessalines",
+          "en": "Dessalines",
+          "slug": "dessalines-ht0541"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4410"
+    ],
+    "geo": {
+      "lat": "19.193",
+      "lon": "-72.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0541-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Fosse Naboth ou Duvallon",
+      "en": "2e Section Fosse Naboth ou Duvallon",
+      "slug": "2e-section-fosse-naboth-ou-duvallon-ht0541-02"
+    },
+    "code": {
+      "id": "HT0541-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0541",
+      "level": 2,
+      "name": {
+        "local": "Dessalines",
+        "en": "Dessalines",
+        "slug": "dessalines-ht0541"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0541",
+        "level": 2,
+        "name": {
+          "local": "Dessalines",
+          "en": "Dessalines",
+          "slug": "dessalines-ht0541"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4130"
+    ],
+    "geo": {
+      "lat": "19.257",
+      "lon": "-72.586"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0541-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Oge",
+      "en": "3e Section Oge",
+      "slug": "3e-section-oge-ht0541-03"
+    },
+    "code": {
+      "id": "HT0541-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0541",
+      "level": 2,
+      "name": {
+        "local": "Dessalines",
+        "en": "Dessalines",
+        "slug": "dessalines-ht0541"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0541",
+        "level": 2,
+        "name": {
+          "local": "Dessalines",
+          "en": "Dessalines",
+          "slug": "dessalines-ht0541"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4130"
+    ],
+    "geo": {
+      "lat": "19.257",
+      "lon": "-72.533"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0541-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Poste Pierrot",
+      "en": "4e Section Poste Pierrot",
+      "slug": "4e-section-poste-pierrot-ht0541-04"
+    },
+    "code": {
+      "id": "HT0541-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0541",
+      "level": 2,
+      "name": {
+        "local": "Dessalines",
+        "en": "Dessalines",
+        "slug": "dessalines-ht0541"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0541",
+        "level": 2,
+        "name": {
+          "local": "Dessalines",
+          "en": "Dessalines",
+          "slug": "dessalines-ht0541"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4111"
+    ],
+    "geo": {
+      "lat": "19.209",
+      "lon": "-72.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0541-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Fiefe ou Petit Cahos",
+      "en": "5e Section Fiefe ou Petit Cahos",
+      "slug": "5e-section-fiefe-ou-petit-cahos-ht0541-05"
+    },
+    "code": {
+      "id": "HT0541-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0541",
+      "level": 2,
+      "name": {
+        "local": "Dessalines",
+        "en": "Dessalines",
+        "slug": "dessalines-ht0541"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0541",
+        "level": 2,
+        "name": {
+          "local": "Dessalines",
+          "en": "Dessalines",
+          "slug": "dessalines-ht0541"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4111"
+    ],
+    "geo": {
+      "lat": "19.147",
+      "lon": "-72.349"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0541-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section la Croix ou Grand Cahos",
+      "en": "6e Section la Croix ou Grand Cahos",
+      "slug": "6e-section-la-croix-ou-grand-cahos-ht0541-06"
+    },
+    "code": {
+      "id": "HT0541-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0541",
+      "level": 2,
+      "name": {
+        "local": "Dessalines",
+        "en": "Dessalines",
+        "slug": "dessalines-ht0541"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0541",
+        "level": 2,
+        "name": {
+          "local": "Dessalines",
+          "en": "Dessalines",
+          "slug": "dessalines-ht0541"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4111"
+    ],
+    "geo": {
+      "lat": "19.201",
+      "lon": "-72.348"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

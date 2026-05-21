@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT1024-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Baconnois-Barreau",
+      "en": "1re Section Baconnois-Barreau",
+      "slug": "1re-section-baconnois-barreau-ht1024-01"
+    },
+    "code": {
+      "id": "HT1024-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1024",
+      "level": 2,
+      "name": {
+        "local": "Arnaud",
+        "en": "Arnaud",
+        "slug": "arnaud-ht1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1024",
+        "level": 2,
+        "name": {
+          "local": "Arnaud",
+          "en": "Arnaud",
+          "slug": "arnaud-ht1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7540"
+    ],
+    "geo": {
+      "lat": "18.473",
+      "lon": "-73.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1024-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Baquet",
+      "en": "2e Section Baquet",
+      "slug": "2e-section-baquet-ht1024-02"
+    },
+    "code": {
+      "id": "HT1024-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1024",
+      "level": 2,
+      "name": {
+        "local": "Arnaud",
+        "en": "Arnaud",
+        "slug": "arnaud-ht1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1024",
+        "level": 2,
+        "name": {
+          "local": "Arnaud",
+          "en": "Arnaud",
+          "slug": "arnaud-ht1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7540"
+    ],
+    "geo": {
+      "lat": "18.441",
+      "lon": "-73.356"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1024-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Arnaud (Morcou)",
+      "en": "3e Section Arnaud (Morcou)",
+      "slug": "3e-section-arnaud-morcou-ht1024-03"
+    },
+    "code": {
+      "id": "HT1024-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1024",
+      "level": 2,
+      "name": {
+        "local": "Arnaud",
+        "en": "Arnaud",
+        "slug": "arnaud-ht1024"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1024",
+        "level": 2,
+        "name": {
+          "local": "Arnaud",
+          "en": "Arnaud",
+          "slug": "arnaud-ht1024"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7540"
+    ],
+    "geo": {
+      "lat": "18.424",
+      "lon": "-73.391"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

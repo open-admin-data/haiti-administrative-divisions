@@ -1,0 +1,674 @@
+[
+  {
+    "id": "HT0122-10",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "10e Section des Palmes",
+      "en": "10e Section des Palmes",
+      "slug": "10e-section-des-palmes-ht0122-10"
+    },
+    "code": {
+      "id": "HT0122-10",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6121"
+    ],
+    "geo": {
+      "lat": "18.32",
+      "lon": "-72.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-11",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "11e Section Ravine Sèche",
+      "en": "11e Section Ravine Seche",
+      "slug": "11e-section-ravine-seche-ht0122-11"
+    },
+    "code": {
+      "id": "HT0122-11",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6121"
+    ],
+    "geo": {
+      "lat": "18.39",
+      "lon": "-72.871"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-12",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "12e Section des Fourques",
+      "en": "12e Section des Fourques",
+      "slug": "12e-section-des-fourques-ht0122-12"
+    },
+    "code": {
+      "id": "HT0122-12",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6121"
+    ],
+    "geo": {
+      "lat": "18.396",
+      "lon": "-72.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bino",
+      "en": "1re Section Bino",
+      "slug": "1re-section-bino-ht0122-01"
+    },
+    "code": {
+      "id": "HT0122-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6220"
+    ],
+    "geo": {
+      "lat": "18.407",
+      "lon": "-72.94"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Delatre",
+      "en": "2e Section Delatre",
+      "slug": "2e-section-delatre-ht0122-02"
+    },
+    "code": {
+      "id": "HT0122-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6220"
+    ],
+    "geo": {
+      "lat": "18.417",
+      "lon": "-73.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Trou Chouchou",
+      "en": "3e Section Trou Chouchou",
+      "slug": "3e-section-trou-chouchou-ht0122-03"
+    },
+    "code": {
+      "id": "HT0122-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6220"
+    ],
+    "geo": {
+      "lat": "18.453",
+      "lon": "-72.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Fond Arabie",
+      "en": "4e Section Fond Arabie",
+      "slug": "4e-section-fond-arabie-ht0122-04"
+    },
+    "code": {
+      "id": "HT0122-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6220"
+    ],
+    "geo": {
+      "lat": "18.357",
+      "lon": "-72.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Trou Canari",
+      "en": "5e Section Trou Canari",
+      "slug": "5e-section-trou-canari-ht0122-05"
+    },
+    "code": {
+      "id": "HT0122-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6220"
+    ],
+    "geo": {
+      "lat": "18.376",
+      "lon": "-72.946"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Trou Canari",
+      "en": "6e Section Trou Canari",
+      "slug": "6e-section-trou-canari-ht0122-06"
+    },
+    "code": {
+      "id": "HT0122-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6220"
+    ],
+    "geo": {
+      "lat": "18.332",
+      "lon": "-72.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section des Platons",
+      "en": "7e Section des Platons",
+      "slug": "7e-section-des-platons-ht0122-07"
+    },
+    "code": {
+      "id": "HT0122-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6220"
+    ],
+    "geo": {
+      "lat": "18.378",
+      "lon": "-72.911"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section des Platons",
+      "en": "8e Section des Platons",
+      "slug": "8e-section-des-platons-ht0122-08"
+    },
+    "code": {
+      "id": "HT0122-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6220"
+    ],
+    "geo": {
+      "lat": "18.32",
+      "lon": "-72.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122-09",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "9e Section des Palmes",
+      "en": "9e Section des Palmes",
+      "slug": "9e-section-des-palmes-ht0122-09"
+    },
+    "code": {
+      "id": "HT0122-09",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0122",
+      "level": 2,
+      "name": {
+        "local": "Petit-Goâve",
+        "en": "Petit-Goave",
+        "slug": "petit-goave-ht0122"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0122",
+        "level": 2,
+        "name": {
+          "local": "Petit-Goâve",
+          "en": "Petit-Goave",
+          "slug": "petit-goave-ht0122"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6121"
+    ],
+    "geo": {
+      "lat": "18.3",
+      "lon": "-72.884"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

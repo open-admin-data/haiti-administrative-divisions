@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0914-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Chansolme",
+      "en": "1re Section Chansolme",
+      "slug": "1re-section-chansolme-ht0914-01"
+    },
+    "code": {
+      "id": "HT0914-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0914",
+      "level": 2,
+      "name": {
+        "local": "Chamsolme",
+        "en": "Chamsolme",
+        "slug": "chamsolme-ht0914"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0914",
+        "level": 2,
+        "name": {
+          "local": "Chamsolme",
+          "en": "Chamsolme",
+          "slug": "chamsolme-ht0914"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3140"
+    ],
+    "geo": {
+      "lat": "19.872",
+      "lon": "-72.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0914-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Source Beauvoir",
+      "en": "2e Source Beauvoir",
+      "slug": "2e-source-beauvoir-ht0914-02"
+    },
+    "code": {
+      "id": "HT0914-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0914",
+      "level": 2,
+      "name": {
+        "local": "Chamsolme",
+        "en": "Chamsolme",
+        "slug": "chamsolme-ht0914"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0914",
+        "level": 2,
+        "name": {
+          "local": "Chamsolme",
+          "en": "Chamsolme",
+          "slug": "chamsolme-ht0914"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3140"
+    ],
+    "geo": {
+      "lat": "19.841",
+      "lon": "-72.806"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

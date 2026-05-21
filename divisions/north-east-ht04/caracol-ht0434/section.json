@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0434-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Champin",
+      "en": "1re Section Champin",
+      "slug": "1re-section-champin-ht0434-01"
+    },
+    "code": {
+      "id": "HT0434-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0434",
+      "level": 2,
+      "name": {
+        "local": "Caracol",
+        "en": "Caracol",
+        "slug": "caracol-ht0434"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0434",
+        "level": 2,
+        "name": {
+          "local": "Caracol",
+          "en": "Caracol",
+          "slug": "caracol-ht0434"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2340"
+    ],
+    "geo": {
+      "lat": "19.67",
+      "lon": "-72.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0434-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Glaudine ou \"Jacquesil\"",
+      "en": "2e Section Glaudine ou \"Jacquesil\"",
+      "slug": "2e-section-glaudine-ou-jacquesil-ht0434-02"
+    },
+    "code": {
+      "id": "HT0434-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0434",
+      "level": 2,
+      "name": {
+        "local": "Caracol",
+        "en": "Caracol",
+        "slug": "caracol-ht0434"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0434",
+        "level": 2,
+        "name": {
+          "local": "Caracol",
+          "en": "Caracol",
+          "slug": "caracol-ht0434"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2340"
+    ],
+    "geo": {
+      "lat": "19.686",
+      "lon": "-71.983"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

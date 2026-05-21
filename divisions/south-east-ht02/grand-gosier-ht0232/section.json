@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HT0232-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Colline des Chênes ou Bodarie",
+      "en": "1re Section Colline des Chenes ou Bodarie",
+      "slug": "1re-section-colline-des-chenes-ou-bodarie-ht0232-01"
+    },
+    "code": {
+      "id": "HT0232-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0232",
+      "level": 2,
+      "name": {
+        "local": "Grand Gosier",
+        "en": "Grand Gosier",
+        "slug": "grand-gosier-ht0232"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0232",
+        "level": 2,
+        "name": {
+          "local": "Grand Gosier",
+          "en": "Grand Gosier",
+          "slug": "grand-gosier-ht0232"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9321"
+    ],
+    "geo": {
+      "lat": "18.255",
+      "lon": "-71.901"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0723-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Lazarre",
+      "en": "1re Section Lazarre",
+      "slug": "1re-section-lazarre-ht0723-01"
+    },
+    "code": {
+      "id": "HT0723-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0723",
+      "level": 2,
+      "name": {
+        "local": "Arniquet",
+        "en": "Arniquet",
+        "slug": "arniquet-ht0723"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0723",
+        "level": 2,
+        "name": {
+          "local": "Arniquet",
+          "en": "Arniquet",
+          "slug": "arniquet-ht0723"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8130"
+    ],
+    "geo": {
+      "lat": "18.179",
+      "lon": "-73.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0723-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Anse à Drick",
+      "en": "2e Section Anse a Drick",
+      "slug": "2e-section-anse-a-drick-ht0723-02"
+    },
+    "code": {
+      "id": "HT0723-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0723",
+      "level": 2,
+      "name": {
+        "local": "Arniquet",
+        "en": "Arniquet",
+        "slug": "arniquet-ht0723"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0723",
+        "level": 2,
+        "name": {
+          "local": "Arniquet",
+          "en": "Arniquet",
+          "slug": "arniquet-ht0723"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8230"
+    ],
+    "geo": {
+      "lat": "18.145",
+      "lon": "-73.927"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0723-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section d'Arniquet",
+      "en": "3e Section d'Arniquet",
+      "slug": "3e-section-darniquet-ht0723-03"
+    },
+    "code": {
+      "id": "HT0723-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0723",
+      "level": 2,
+      "name": {
+        "local": "Arniquet",
+        "en": "Arniquet",
+        "slug": "arniquet-ht0723"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0723",
+        "level": 2,
+        "name": {
+          "local": "Arniquet",
+          "en": "Arniquet",
+          "slug": "arniquet-ht0723"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8230"
+    ],
+    "geo": {
+      "lat": "18.142",
+      "lon": "-73.894"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

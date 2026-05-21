@@ -1,0 +1,49 @@
+{
+  "id": "HT0541",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Dessalines",
+    "en": "Dessalines",
+    "slug": "dessalines-ht0541"
+  },
+  "code": {
+    "id": "HT0541",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 6
+  },
+  "zip_codes": [
+    "HT4111"
+  ],
+  "geo": {
+    "lat": "19.224",
+    "lon": "-72.44"
+  },
+  "metadata": {},
+  "source": {}
+}

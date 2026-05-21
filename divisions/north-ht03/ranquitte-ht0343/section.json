@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0343-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bac à Soude",
+      "en": "1re Section Bac a Soude",
+      "slug": "1re-section-bac-a-soude-ht0343-01"
+    },
+    "code": {
+      "id": "HT0343-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0343",
+      "level": 2,
+      "name": {
+        "local": "Ranquitte",
+        "en": "Ranquitte",
+        "slug": "ranquitte-ht0343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0343",
+        "level": 2,
+        "name": {
+          "local": "Ranquitte",
+          "en": "Ranquitte",
+          "slug": "ranquitte-ht0343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1430"
+    ],
+    "geo": {
+      "lat": "19.401",
+      "lon": "-72.089"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0343-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bois de Lance",
+      "en": "2e Section Bois de Lance",
+      "slug": "2e-section-bois-de-lance-ht0343-02"
+    },
+    "code": {
+      "id": "HT0343-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0343",
+      "level": 2,
+      "name": {
+        "local": "Ranquitte",
+        "en": "Ranquitte",
+        "slug": "ranquitte-ht0343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0343",
+        "level": 2,
+        "name": {
+          "local": "Ranquitte",
+          "en": "Ranquitte",
+          "slug": "ranquitte-ht0343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1430"
+    ],
+    "geo": {
+      "lat": "19.417",
+      "lon": "-72.055"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0343-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Cracaraille",
+      "en": "3e Section Cracaraille",
+      "slug": "3e-section-cracaraille-ht0343-03"
+    },
+    "code": {
+      "id": "HT0343-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0343",
+      "level": 2,
+      "name": {
+        "local": "Ranquitte",
+        "en": "Ranquitte",
+        "slug": "ranquitte-ht0343"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0343",
+        "level": 2,
+        "name": {
+          "local": "Ranquitte",
+          "en": "Ranquitte",
+          "slug": "ranquitte-ht0343"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1450"
+    ],
+    "geo": {
+      "lat": "19.381",
+      "lon": "-72.027"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HT0135-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Fonds-Verrettes",
+      "en": "1re Section Fonds-Verrettes",
+      "slug": "1re-section-fonds-verrettes-ht0135-01"
+    },
+    "code": {
+      "id": "HT0135-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0135",
+      "level": 2,
+      "name": {
+        "local": "Fonds-Verrettes",
+        "en": "Fonds-Verrettes",
+        "slug": "fonds-verrettes-ht0135"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0135",
+        "level": 2,
+        "name": {
+          "local": "Fonds-Verrettes",
+          "en": "Fonds-Verrettes",
+          "slug": "fonds-verrettes-ht0135"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6340"
+    ],
+    "geo": {
+      "lat": "18.361",
+      "lon": "-71.839"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

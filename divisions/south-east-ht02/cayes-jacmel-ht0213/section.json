@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0213-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Ravine Normande",
+      "en": "1re Section Ravine Normande",
+      "slug": "1re-section-ravine-normande-ht0213-01"
+    },
+    "code": {
+      "id": "HT0213-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0213",
+      "level": 2,
+      "name": {
+        "local": "Cayes-Jacmel",
+        "en": "Cayes-Jacmel",
+        "slug": "cayes-jacmel-ht0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0213",
+        "level": 2,
+        "name": {
+          "local": "Cayes-Jacmel",
+          "en": "Cayes-Jacmel",
+          "slug": "cayes-jacmel-ht0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9130"
+    ],
+    "geo": {
+      "lat": "18.244",
+      "lon": "-72.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0213-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Fond Melon Michineau",
+      "en": "2e Section Fond Melon Michineau",
+      "slug": "2e-section-fond-melon-michineau-ht0213-04"
+    },
+    "code": {
+      "id": "HT0213-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0213",
+      "level": 2,
+      "name": {
+        "local": "Cayes-Jacmel",
+        "en": "Cayes-Jacmel",
+        "slug": "cayes-jacmel-ht0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0213",
+        "level": 2,
+        "name": {
+          "local": "Cayes-Jacmel",
+          "en": "Cayes-Jacmel",
+          "slug": "cayes-jacmel-ht0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9121"
+    ],
+    "geo": {
+      "lat": "18.309",
+      "lon": "-72.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0213-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Gaillard",
+      "en": "2e Section Gaillard",
+      "slug": "2e-section-gaillard-ht0213-02"
+    },
+    "code": {
+      "id": "HT0213-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0213",
+      "level": 2,
+      "name": {
+        "local": "Cayes-Jacmel",
+        "en": "Cayes-Jacmel",
+        "slug": "cayes-jacmel-ht0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0213",
+        "level": 2,
+        "name": {
+          "local": "Cayes-Jacmel",
+          "en": "Cayes-Jacmel",
+          "slug": "cayes-jacmel-ht0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9121"
+    ],
+    "geo": {
+      "lat": "18.268",
+      "lon": "-72.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0213-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Haut Cap Rouge",
+      "en": "3e Section Haut Cap Rouge",
+      "slug": "3e-section-haut-cap-rouge-ht0213-03"
+    },
+    "code": {
+      "id": "HT0213-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0213",
+      "level": 2,
+      "name": {
+        "local": "Cayes-Jacmel",
+        "en": "Cayes-Jacmel",
+        "slug": "cayes-jacmel-ht0213"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0213",
+        "level": 2,
+        "name": {
+          "local": "Cayes-Jacmel",
+          "en": "Cayes-Jacmel",
+          "slug": "cayes-jacmel-ht0213"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9130"
+    ],
+    "geo": {
+      "lat": "18.278",
+      "lon": "-72.428"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

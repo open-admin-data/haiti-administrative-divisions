@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0552-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Crête à Pins",
+      "en": "1re Section Crete a Pins",
+      "slug": "1re-section-crete-a-pins-ht0552-01"
+    },
+    "code": {
+      "id": "HT0552-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0552",
+      "level": 2,
+      "name": {
+        "local": "Marmelade",
+        "en": "Marmelade",
+        "slug": "marmelade-ht0552"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0552",
+        "level": 2,
+        "name": {
+          "local": "Marmelade",
+          "en": "Marmelade",
+          "slug": "marmelade-ht0552"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4510"
+    ],
+    "geo": {
+      "lat": "19.518",
+      "lon": "-72.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0552-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bassin ou Billier",
+      "en": "2e Section Bassin ou Billier",
+      "slug": "2e-section-bassin-ou-billier-ht0552-02"
+    },
+    "code": {
+      "id": "HT0552-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0552",
+      "level": 2,
+      "name": {
+        "local": "Marmelade",
+        "en": "Marmelade",
+        "slug": "marmelade-ht0552"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0552",
+        "level": 2,
+        "name": {
+          "local": "Marmelade",
+          "en": "Marmelade",
+          "slug": "marmelade-ht0552"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4510"
+    ],
+    "geo": {
+      "lat": "19.553",
+      "lon": "-72.394"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0552-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Platon",
+      "en": "3e Section Platon",
+      "slug": "3e-section-platon-ht0552-03"
+    },
+    "code": {
+      "id": "HT0552-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0552",
+      "level": 2,
+      "name": {
+        "local": "Marmelade",
+        "en": "Marmelade",
+        "slug": "marmelade-ht0552"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0552",
+        "level": 2,
+        "name": {
+          "local": "Marmelade",
+          "en": "Marmelade",
+          "slug": "marmelade-ht0552"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4510"
+    ],
+    "geo": {
+      "lat": "19.499",
+      "lon": "-72.394"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

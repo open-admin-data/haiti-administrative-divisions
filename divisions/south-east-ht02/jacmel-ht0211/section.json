@@ -1,0 +1,618 @@
+[
+  {
+    "id": "HT0211-10",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "10e Section La Vanneau",
+      "en": "10e Section La Vanneau",
+      "slug": "10e-section-la-vanneau-ht0211-10"
+    },
+    "code": {
+      "id": "HT0211-10",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9110"
+    ],
+    "geo": {
+      "lat": "18.264",
+      "lon": "-72.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-11",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "11e Section La Montagne",
+      "en": "11e Section La Montagne",
+      "slug": "11e-section-la-montagne-ht0211-11"
+    },
+    "code": {
+      "id": "HT0211-11",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9110"
+    ],
+    "geo": {
+      "lat": "18.217",
+      "lon": "-72.599"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bas Cap Rouge",
+      "en": "1re Section Bas Cap Rouge",
+      "slug": "1re-section-bas-cap-rouge-ht0211-01"
+    },
+    "code": {
+      "id": "HT0211-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9110"
+    ],
+    "geo": {
+      "lat": "18.261",
+      "lon": "-72.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Fond Melon (Selles)",
+      "en": "2e Section Fond Melon (Selles)",
+      "slug": "2e-section-fond-melon-selles-ht0211-02"
+    },
+    "code": {
+      "id": "HT0211-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9111"
+    ],
+    "geo": {
+      "lat": "18.323",
+      "lon": "-72.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Cochon Gras",
+      "en": "3e Section Cochon Gras",
+      "slug": "3e-section-cochon-gras-ht0211-03"
+    },
+    "code": {
+      "id": "HT0211-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9111"
+    ],
+    "geo": {
+      "lat": "18.329",
+      "lon": "-72.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section La Gosseline",
+      "en": "4e Section La Gosseline",
+      "slug": "4e-section-la-gosseline-ht0211-04"
+    },
+    "code": {
+      "id": "HT0211-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9111"
+    ],
+    "geo": {
+      "lat": "18.359",
+      "lon": "-72.4"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Marbial",
+      "en": "5e Section Marbial",
+      "slug": "5e-section-marbial-ht0211-05"
+    },
+    "code": {
+      "id": "HT0211-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9111"
+    ],
+    "geo": {
+      "lat": "18.353",
+      "lon": "-72.449"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Montagne La Voûte",
+      "en": "6e Section Montagne La Voûte",
+      "slug": "6e-section-montagne-la-vote-ht0211-06"
+    },
+    "code": {
+      "id": "HT0211-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9110"
+    ],
+    "geo": {
+      "lat": "18.286",
+      "lon": "-72.541"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Grande Rivière de Jacmel",
+      "en": "7e Section Grande Riviere de Jacmel",
+      "slug": "7e-section-grande-riviere-de-jacmel-ht0211-07"
+    },
+    "code": {
+      "id": "HT0211-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9111"
+    ],
+    "geo": {
+      "lat": "18.369",
+      "lon": "-72.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Bas Coq Chante",
+      "en": "8e Section Bas Coq Chante",
+      "slug": "8e-section-bas-coq-chante-ht0211-08"
+    },
+    "code": {
+      "id": "HT0211-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6211"
+    ],
+    "geo": {
+      "lat": "18.328",
+      "lon": "-72.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0211-09",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "9e Section Haut Coq Chante",
+      "en": "9e Section Haut Coq Chante",
+      "slug": "9e-section-haut-coq-chante-ht0211-09"
+    },
+    "code": {
+      "id": "HT0211-09",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0211",
+      "level": 2,
+      "name": {
+        "local": "Jacmel",
+        "en": "Jacmel",
+        "slug": "jacmel-ht0211"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0211",
+        "level": 2,
+        "name": {
+          "local": "Jacmel",
+          "en": "Jacmel",
+          "slug": "jacmel-ht0211"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9140"
+    ],
+    "geo": {
+      "lat": "18.307",
+      "lon": "-72.608"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

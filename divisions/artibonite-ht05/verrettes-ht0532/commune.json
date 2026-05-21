@@ -1,0 +1,49 @@
+{
+  "id": "HT0532",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Verrettes",
+    "en": "Verrettes",
+    "slug": "verrettes-ht0532"
+  },
+  "code": {
+    "id": "HT0532",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 6
+  },
+  "zip_codes": [
+    "HT4322"
+  ],
+  "geo": {
+    "lat": "19.037",
+    "lon": "-72.502"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,49 @@
+{
+  "id": "HT0422",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Capotille",
+    "en": "Capotille",
+    "slug": "capotille-ht0422"
+  },
+  "code": {
+    "id": "HT0422",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT04",
+    "level": 1,
+    "name": {
+      "local": "Nord-Est",
+      "en": "North-East",
+      "slug": "north-east-ht04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT2220"
+  ],
+  "geo": {
+    "lat": "19.462",
+    "lon": "-71.707"
+  },
+  "metadata": {},
+  "source": {}
+}

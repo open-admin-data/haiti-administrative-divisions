@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0132-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Grande Plaine",
+      "en": "1re Section Grande Plaine",
+      "slug": "1re-section-grande-plaine-ht0132-01"
+    },
+    "code": {
+      "id": "HT0132-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0132",
+      "level": 2,
+      "name": {
+        "local": "Thomazeau",
+        "en": "Thomazeau",
+        "slug": "thomazeau-ht0132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0132",
+        "level": 2,
+        "name": {
+          "local": "Thomazeau",
+          "en": "Thomazeau",
+          "slug": "thomazeau-ht0132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6320"
+    ],
+    "geo": {
+      "lat": "18.648",
+      "lon": "-72.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0132-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Grande Plaine",
+      "en": "2e Section Grande Plaine",
+      "slug": "2e-section-grande-plaine-ht0132-02"
+    },
+    "code": {
+      "id": "HT0132-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0132",
+      "level": 2,
+      "name": {
+        "local": "Thomazeau",
+        "en": "Thomazeau",
+        "slug": "thomazeau-ht0132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0132",
+        "level": 2,
+        "name": {
+          "local": "Thomazeau",
+          "en": "Thomazeau",
+          "slug": "thomazeau-ht0132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6320"
+    ],
+    "geo": {
+      "lat": "18.599",
+      "lon": "-72.12"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0132-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Trou d'Eau",
+      "en": "3e Section Trou d'Eau",
+      "slug": "3e-section-trou-deau-ht0132-03"
+    },
+    "code": {
+      "id": "HT0132-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0132",
+      "level": 2,
+      "name": {
+        "local": "Thomazeau",
+        "en": "Thomazeau",
+        "slug": "thomazeau-ht0132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0132",
+        "level": 2,
+        "name": {
+          "local": "Thomazeau",
+          "en": "Thomazeau",
+          "slug": "thomazeau-ht0132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6320"
+    ],
+    "geo": {
+      "lat": "18.707",
+      "lon": "-72.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0132-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section des Crochus",
+      "en": "4e Section des Crochus",
+      "slug": "4e-section-des-crochus-ht0132-04"
+    },
+    "code": {
+      "id": "HT0132-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0132",
+      "level": 2,
+      "name": {
+        "local": "Thomazeau",
+        "en": "Thomazeau",
+        "slug": "thomazeau-ht0132"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0132",
+        "level": 2,
+        "name": {
+          "local": "Thomazeau",
+          "en": "Thomazeau",
+          "slug": "thomazeau-ht0132"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6312"
+    ],
+    "geo": {
+      "lat": "18.711",
+      "lon": "-72.206"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

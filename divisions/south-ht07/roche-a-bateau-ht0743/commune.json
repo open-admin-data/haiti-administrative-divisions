@@ -1,0 +1,49 @@
+{
+  "id": "HT0743",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Roche à Bâteau",
+    "en": "Roche a Bateau",
+    "slug": "roche-a-bateau-ht0743"
+  },
+  "code": {
+    "id": "HT0743",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT8430"
+  ],
+  "geo": {
+    "lat": "18.198",
+    "lon": "-73.97"
+  },
+  "metadata": {},
+  "source": {}
+}

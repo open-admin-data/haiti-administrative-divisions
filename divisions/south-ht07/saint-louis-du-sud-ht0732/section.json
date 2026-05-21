@@ -1,0 +1,450 @@
+[
+  {
+    "id": "HT0732-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Grand Fonds",
+      "en": "1re Section Grand Fonds",
+      "slug": "1re-section-grand-fonds-ht0732-01"
+    },
+    "code": {
+      "id": "HT0732-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0732",
+      "level": 2,
+      "name": {
+        "local": "Saint Louis du Sud",
+        "en": "Saint Louis du Sud",
+        "slug": "saint-louis-du-sud-ht0732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0732",
+        "level": 2,
+        "name": {
+          "local": "Saint Louis du Sud",
+          "en": "Saint Louis du Sud",
+          "slug": "saint-louis-du-sud-ht0732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8320"
+    ],
+    "geo": {
+      "lat": "18.307",
+      "lon": "-73.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0732-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Baie Dumesle",
+      "en": "2e Section Baie Dumesle",
+      "slug": "2e-section-baie-dumesle-ht0732-02"
+    },
+    "code": {
+      "id": "HT0732-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0732",
+      "level": 2,
+      "name": {
+        "local": "Saint Louis du Sud",
+        "en": "Saint Louis du Sud",
+        "slug": "saint-louis-du-sud-ht0732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0732",
+        "level": 2,
+        "name": {
+          "local": "Saint Louis du Sud",
+          "en": "Saint Louis du Sud",
+          "slug": "saint-louis-du-sud-ht0732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8320"
+    ],
+    "geo": {
+      "lat": "18.245",
+      "lon": "-73.587"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0732-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Grenodière",
+      "en": "3e Section Grenodiere",
+      "slug": "3e-section-grenodiere-ht0732-03"
+    },
+    "code": {
+      "id": "HT0732-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0732",
+      "level": 2,
+      "name": {
+        "local": "Saint Louis du Sud",
+        "en": "Saint Louis du Sud",
+        "slug": "saint-louis-du-sud-ht0732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0732",
+        "level": 2,
+        "name": {
+          "local": "Saint Louis du Sud",
+          "en": "Saint Louis du Sud",
+          "slug": "saint-louis-du-sud-ht0732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8320"
+    ],
+    "geo": {
+      "lat": "18.259",
+      "lon": "-73.518"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0732-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Zanglais",
+      "en": "4e Section Zanglais",
+      "slug": "4e-section-zanglais-ht0732-04"
+    },
+    "code": {
+      "id": "HT0732-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0732",
+      "level": 2,
+      "name": {
+        "local": "Saint Louis du Sud",
+        "en": "Saint Louis du Sud",
+        "slug": "saint-louis-du-sud-ht0732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0732",
+        "level": 2,
+        "name": {
+          "local": "Saint Louis du Sud",
+          "en": "Saint Louis du Sud",
+          "slug": "saint-louis-du-sud-ht0732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8310"
+    ],
+    "geo": {
+      "lat": "18.273",
+      "lon": "-73.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0732-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Sucrerie Henri",
+      "en": "5e Section Sucrerie Henri",
+      "slug": "5e-section-sucrerie-henri-ht0732-05"
+    },
+    "code": {
+      "id": "HT0732-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0732",
+      "level": 2,
+      "name": {
+        "local": "Saint Louis du Sud",
+        "en": "Saint Louis du Sud",
+        "slug": "saint-louis-du-sud-ht0732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0732",
+        "level": 2,
+        "name": {
+          "local": "Saint Louis du Sud",
+          "en": "Saint Louis du Sud",
+          "slug": "saint-louis-du-sud-ht0732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8320"
+    ],
+    "geo": {
+      "lat": "18.3",
+      "lon": "-73.573"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0732-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Solon",
+      "en": "6e Section Solon",
+      "slug": "6e-section-solon-ht0732-06"
+    },
+    "code": {
+      "id": "HT0732-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0732",
+      "level": 2,
+      "name": {
+        "local": "Saint Louis du Sud",
+        "en": "Saint Louis du Sud",
+        "slug": "saint-louis-du-sud-ht0732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0732",
+        "level": 2,
+        "name": {
+          "local": "Saint Louis du Sud",
+          "en": "Saint Louis du Sud",
+          "slug": "saint-louis-du-sud-ht0732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8330"
+    ],
+    "geo": {
+      "lat": "18.264",
+      "lon": "-73.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0732-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Cherette",
+      "en": "7e Section Cherette",
+      "slug": "7e-section-cherette-ht0732-07"
+    },
+    "code": {
+      "id": "HT0732-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0732",
+      "level": 2,
+      "name": {
+        "local": "Saint Louis du Sud",
+        "en": "Saint Louis du Sud",
+        "slug": "saint-louis-du-sud-ht0732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0732",
+        "level": 2,
+        "name": {
+          "local": "Saint Louis du Sud",
+          "en": "Saint Louis du Sud",
+          "slug": "saint-louis-du-sud-ht0732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8320"
+    ],
+    "geo": {
+      "lat": "18.312",
+      "lon": "-73.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0732-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Corail-Henri",
+      "en": "8e Section Corail-Henri",
+      "slug": "8e-section-corail-henri-ht0732-08"
+    },
+    "code": {
+      "id": "HT0732-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0732",
+      "level": 2,
+      "name": {
+        "local": "Saint Louis du Sud",
+        "en": "Saint Louis du Sud",
+        "slug": "saint-louis-du-sud-ht0732"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0732",
+        "level": 2,
+        "name": {
+          "local": "Saint Louis du Sud",
+          "en": "Saint Louis du Sud",
+          "slug": "saint-louis-du-sud-ht0732"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8320"
+    ],
+    "geo": {
+      "lat": "18.313",
+      "lon": "-73.54"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "HT0361",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Limbé",
+    "en": "Limbe",
+    "slug": "limbe-ht0361"
+  },
+  "code": {
+    "id": "HT0361",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 6
+  },
+  "zip_codes": [
+    "HT1611"
+  ],
+  "geo": {
+    "lat": "19.646",
+    "lon": "-72.417"
+  },
+  "metadata": {},
+  "source": {}
+}

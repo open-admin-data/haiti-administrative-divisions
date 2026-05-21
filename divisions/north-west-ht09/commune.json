@@ -1,0 +1,492 @@
+[
+  {
+    "id": "HT0922",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Anse-à-Foleur",
+      "en": "Anse-a-Foleur",
+      "slug": "anse-a-foleur-ht0922"
+    },
+    "code": {
+      "id": "HT0922",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT3220"
+    ],
+    "geo": {
+      "lat": "19.86",
+      "lon": "-72.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0932",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Baie de Henne",
+      "en": "Baie de Henne",
+      "slug": "baie-de-henne-ht0932"
+    },
+    "code": {
+      "id": "HT0932",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT3330"
+    ],
+    "geo": {
+      "lat": "19.709",
+      "lon": "-73.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0913",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Bassin Bleu",
+      "en": "Bassin Bleu",
+      "slug": "bassin-bleu-ht0913"
+    },
+    "code": {
+      "id": "HT0913",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT3140"
+    ],
+    "geo": {
+      "lat": "19.787",
+      "lon": "-72.849"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0933",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Bombardopolis",
+      "en": "Bombardopolis",
+      "slug": "bombardopolis-ht0933"
+    },
+    "code": {
+      "id": "HT0933",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT3320"
+    ],
+    "geo": {
+      "lat": "19.697",
+      "lon": "-73.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0914",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Chamsolme",
+      "en": "Chamsolme",
+      "slug": "chamsolme-ht0914"
+    },
+    "code": {
+      "id": "HT0914",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT3140"
+    ],
+    "geo": {
+      "lat": "19.859",
+      "lon": "-72.812"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0934",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Jean Rabel",
+      "en": "Jean Rabel",
+      "slug": "jean-rabel-ht0934"
+    },
+    "code": {
+      "id": "HT0934",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 7
+    },
+    "zip_codes": [
+      "HT3340"
+    ],
+    "geo": {
+      "lat": "19.813",
+      "lon": "-73.141"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0912",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "La Tortue",
+      "en": "La Tortue",
+      "slug": "la-tortue-ht0912"
+    },
+    "code": {
+      "id": "HT0912",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT3122"
+    ],
+    "geo": {
+      "lat": "20.04",
+      "lon": "-72.784"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0931",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Môle Saint Nicolas",
+      "en": "Mole Saint Nicolas",
+      "slug": "mole-saint-nicolas-ht0931"
+    },
+    "code": {
+      "id": "HT0931",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT3320"
+    ],
+    "geo": {
+      "lat": "19.771",
+      "lon": "-73.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0911",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Port-de-Paix",
+      "en": "Port-de-Paix",
+      "slug": "port-de-paix-ht0911"
+    },
+    "code": {
+      "id": "HT0911",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT3408"
+    ],
+    "geo": {
+      "lat": "19.837",
+      "lon": "-72.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0921",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Saint-Louis du Nord",
+      "en": "Saint-Louis du Nord",
+      "slug": "saint-louis-du-nord-ht0921"
+    },
+    "code": {
+      "id": "HT0921",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT3212"
+    ],
+    "geo": {
+      "lat": "19.876",
+      "lon": "-72.705"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

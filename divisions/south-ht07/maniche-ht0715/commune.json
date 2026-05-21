@@ -1,0 +1,49 @@
+{
+  "id": "HT0715",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Maniche",
+    "en": "Maniche",
+    "slug": "maniche-ht0715"
+  },
+  "code": {
+    "id": "HT0715",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT8150"
+  ],
+  "geo": {
+    "lat": "18.368",
+    "lon": "-73.752"
+  },
+  "metadata": {},
+  "source": {}
+}

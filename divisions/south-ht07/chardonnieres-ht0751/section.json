@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0751-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Randel",
+      "en": "1re Section Randel",
+      "slug": "1re-section-randel-ht0751-01"
+    },
+    "code": {
+      "id": "HT0751-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0751",
+      "level": 2,
+      "name": {
+        "local": "Chardonnières",
+        "en": "Chardonnieres",
+        "slug": "chardonnieres-ht0751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0751",
+        "level": 2,
+        "name": {
+          "local": "Chardonnières",
+          "en": "Chardonnieres",
+          "slug": "chardonnieres-ht0751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8511"
+    ],
+    "geo": {
+      "lat": "18.355",
+      "lon": "-74.075"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0751-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Dejoie",
+      "en": "2e Section Dejoie",
+      "slug": "2e-section-dejoie-ht0751-02"
+    },
+    "code": {
+      "id": "HT0751-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0751",
+      "level": 2,
+      "name": {
+        "local": "Chardonnières",
+        "en": "Chardonnieres",
+        "slug": "chardonnieres-ht0751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0751",
+        "level": 2,
+        "name": {
+          "local": "Chardonnières",
+          "en": "Chardonnieres",
+          "slug": "chardonnieres-ht0751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8511"
+    ],
+    "geo": {
+      "lat": "18.33",
+      "lon": "-74.132"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0751-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Bony",
+      "en": "3e Section Bony",
+      "slug": "3e-section-bony-ht0751-03"
+    },
+    "code": {
+      "id": "HT0751-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0751",
+      "level": 2,
+      "name": {
+        "local": "Chardonnières",
+        "en": "Chardonnieres",
+        "slug": "chardonnieres-ht0751"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0751",
+        "level": 2,
+        "name": {
+          "local": "Chardonnières",
+          "en": "Chardonnieres",
+          "slug": "chardonnieres-ht0751"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8510"
+    ],
+    "geo": {
+      "lat": "18.287",
+      "lon": "-74.151"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

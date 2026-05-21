@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0118-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Bellevue",
+      "en": "3e Section Bellevue",
+      "slug": "3e-section-bellevue-ht0118-03"
+    },
+    "code": {
+      "id": "HT0118-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0118",
+      "level": 2,
+      "name": {
+        "local": "Tabarre",
+        "en": "Tabarre",
+        "slug": "tabarre-ht0118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0118",
+        "level": 2,
+        "name": {
+          "local": "Tabarre",
+          "en": "Tabarre",
+          "slug": "tabarre-ht0118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6125"
+    ],
+    "geo": {
+      "lat": "18.585",
+      "lon": "-72.275"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0118-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Bellevue",
+      "en": "4e Section Bellevue",
+      "slug": "4e-section-bellevue-ht0118-04"
+    },
+    "code": {
+      "id": "HT0118-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0118",
+      "level": 2,
+      "name": {
+        "local": "Tabarre",
+        "en": "Tabarre",
+        "slug": "tabarre-ht0118"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0118",
+        "level": 2,
+        "name": {
+          "local": "Tabarre",
+          "en": "Tabarre",
+          "slug": "tabarre-ht0118"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6310"
+    ],
+    "geo": {
+      "lat": "18.559",
+      "lon": "-72.251"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

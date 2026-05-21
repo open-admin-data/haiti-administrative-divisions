@@ -1,0 +1,13 @@
+id,name.local,name.en,name.slug,code.id,children_count.section,zip_codes,geo.lat,geo.lon
+HT0632,Belladère,Belladere,belladere-ht0632,HT0632,3,HT5320,18.866,-71.813
+HT0623,Boucan Carré,Boucan Carre,boucan-carre-ht0623,HT0623,3,HT5230,18.961,-72.152
+HT0614,Cerca Carvajal,Cerca Carvajal,cerca-carvajal-ht0614,HT0614,1,HT5140,19.26,-71.922
+HT0641,Cerca La Source,Cerca La Source,cerca-la-source-ht0641,HT0641,3,HT5410,19.167,-71.74
+HT0611,Hinche,Hinche,hinche-ht0611,HT0611,4,HT5111,19.164,-71.975
+HT0631,Lascahobas,Lascahobas,lascahobas-ht0631,HT0631,2,HT5310,18.838,-71.956
+HT0612,Maïssade,Maissade,maissade-ht0612,HT0612,3,HT5120,19.189,-72.173
+HT0621,Mirebalais,Mirebalais,mirebalais-ht0621,HT0621,4,HT5210,18.8,-72.067
+HT0622,Saut d'Eau,Saut d'Eau,saut-deau-ht0622,HT0622,4,HT5210,18.826,-72.242
+HT0633,Savanette,Savanette,savanette-ht0633,HT0633,2,HT5330,18.742,-71.848
+HT0642,Thomassique,Thomassique,thomassique-ht0642,HT0642,2,HT5420,19.083,-71.827
+HT0613,Thomonde,Thomonde,thomonde-ht0613,HT0613,4,HT5130,18.958,-71.976

@@ -1,0 +1,49 @@
+{
+  "id": "HT0142",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Cabaret",
+    "en": "Cabaret",
+    "slug": "cabaret-ht0142"
+  },
+  "code": {
+    "id": "HT0142",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT01",
+    "level": 1,
+    "name": {
+      "local": "Ouest",
+      "en": "West",
+      "slug": "west-ht01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT6420"
+  ],
+  "geo": {
+    "lat": "18.769",
+    "lon": "-72.418"
+  },
+  "metadata": {},
+  "source": {}
+}

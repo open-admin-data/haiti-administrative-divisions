@@ -1,0 +1,49 @@
+{
+  "id": "HT0116",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Gressier",
+    "en": "Gressier",
+    "slug": "gressier-ht0116"
+  },
+  "code": {
+    "id": "HT0116",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT01",
+    "level": 1,
+    "name": {
+      "local": "Ouest",
+      "en": "West",
+      "slug": "west-ht01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT6120"
+  ],
+  "geo": {
+    "lat": "18.511",
+    "lon": "-72.515"
+  },
+  "metadata": {},
+  "source": {}
+}

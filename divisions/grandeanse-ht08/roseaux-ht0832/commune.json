@@ -1,0 +1,49 @@
+{
+  "id": "HT0832",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Roseaux",
+    "en": "Roseaux",
+    "slug": "roseaux-ht0832"
+  },
+  "code": {
+    "id": "HT0832",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT08",
+    "level": 1,
+    "name": {
+      "local": "Grande'Anse",
+      "en": "Grande'Anse",
+      "slug": "grandeanse-ht08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT08",
+      "level": 1,
+      "name": {
+        "local": "Grande'Anse",
+        "en": "Grande'Anse",
+        "slug": "grandeanse-ht08"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT7320"
+  ],
+  "geo": {
+    "lat": "18.502",
+    "lon": "-74.064"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0812-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Anse du Clerc",
+      "en": "1re Section Anse du Clerc",
+      "slug": "1re-section-anse-du-clerc-ht0812-01"
+    },
+    "code": {
+      "id": "HT0812-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0812",
+      "level": 2,
+      "name": {
+        "local": "Abricots",
+        "en": "Abricots",
+        "slug": "abricots-ht0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0812",
+        "level": 2,
+        "name": {
+          "local": "Abricots",
+          "en": "Abricots",
+          "slug": "abricots-ht0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7120"
+    ],
+    "geo": {
+      "lat": "18.629",
+      "lon": "-74.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0812-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Balisiers",
+      "en": "2e Section Balisiers",
+      "slug": "2e-section-balisiers-ht0812-02"
+    },
+    "code": {
+      "id": "HT0812-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0812",
+      "level": 2,
+      "name": {
+        "local": "Abricots",
+        "en": "Abricots",
+        "slug": "abricots-ht0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0812",
+        "level": 2,
+        "name": {
+          "local": "Abricots",
+          "en": "Abricots",
+          "slug": "abricots-ht0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7120"
+    ],
+    "geo": {
+      "lat": "18.614",
+      "lon": "-74.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0812-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Danglise",
+      "en": "3e Section Danglise",
+      "slug": "3e-section-danglise-ht0812-03"
+    },
+    "code": {
+      "id": "HT0812-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0812",
+      "level": 2,
+      "name": {
+        "local": "Abricots",
+        "en": "Abricots",
+        "slug": "abricots-ht0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0812",
+        "level": 2,
+        "name": {
+          "local": "Abricots",
+          "en": "Abricots",
+          "slug": "abricots-ht0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7221"
+    ],
+    "geo": {
+      "lat": "18.601",
+      "lon": "-74.332"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0812-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section la Seringue",
+      "en": "4e Section la Seringue",
+      "slug": "4e-section-la-seringue-ht0812-04"
+    },
+    "code": {
+      "id": "HT0812-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0812",
+      "level": 2,
+      "name": {
+        "local": "Abricots",
+        "en": "Abricots",
+        "slug": "abricots-ht0812"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0812",
+        "level": 2,
+        "name": {
+          "local": "Abricots",
+          "en": "Abricots",
+          "slug": "abricots-ht0812"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7221"
+    ],
+    "geo": {
+      "lat": "18.622",
+      "lon": "-74.357"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

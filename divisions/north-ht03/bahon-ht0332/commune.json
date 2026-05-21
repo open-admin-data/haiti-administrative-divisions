@@ -1,0 +1,49 @@
+{
+  "id": "HT0332",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Bahon",
+    "en": "Bahon",
+    "slug": "bahon-ht0332"
+  },
+  "code": {
+    "id": "HT0332",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT1430"
+  ],
+  "geo": {
+    "lat": "19.45",
+    "lon": "-72.12"
+  },
+  "metadata": {},
+  "source": {}
+}

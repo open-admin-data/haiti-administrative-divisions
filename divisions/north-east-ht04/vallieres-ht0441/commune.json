@@ -1,0 +1,49 @@
+{
+  "id": "HT0441",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Vallières",
+    "en": "Vallieres",
+    "slug": "vallieres-ht0441"
+  },
+  "code": {
+    "id": "HT0441",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT04",
+    "level": 1,
+    "name": {
+      "local": "Nord-Est",
+      "en": "North-East",
+      "slug": "north-east-ht04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT2410"
+  ],
+  "geo": {
+    "lat": "19.441",
+    "lon": "-71.949"
+  },
+  "metadata": {},
+  "source": {}
+}

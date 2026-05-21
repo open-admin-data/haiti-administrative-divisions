@@ -1,0 +1,49 @@
+{
+  "id": "HT0614",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Cerca Carvajal",
+    "en": "Cerca Carvajal",
+    "slug": "cerca-carvajal-ht0614"
+  },
+  "code": {
+    "id": "HT0614",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT06",
+    "level": 1,
+    "name": {
+      "local": "Centre",
+      "en": "Centre",
+      "slug": "centre-ht06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 1
+  },
+  "zip_codes": [
+    "HT5140"
+  ],
+  "geo": {
+    "lat": "19.26",
+    "lon": "-71.922"
+  },
+  "metadata": {},
+  "source": {}
+}

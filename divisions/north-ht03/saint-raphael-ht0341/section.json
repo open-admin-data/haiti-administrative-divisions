@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0341-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bois Neuf",
+      "en": "1re Section Bois Neuf",
+      "slug": "1re-section-bois-neuf-ht0341-01"
+    },
+    "code": {
+      "id": "HT0341-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0341",
+      "level": 2,
+      "name": {
+        "local": "Saint-Raphaël",
+        "en": "Saint-Raphael",
+        "slug": "saint-raphael-ht0341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0341",
+        "level": 2,
+        "name": {
+          "local": "Saint-Raphaël",
+          "en": "Saint-Raphael",
+          "slug": "saint-raphael-ht0341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1410"
+    ],
+    "geo": {
+      "lat": "19.453",
+      "lon": "-72.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0341-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Mathurin",
+      "en": "2e Section Mathurin",
+      "slug": "2e-section-mathurin-ht0341-02"
+    },
+    "code": {
+      "id": "HT0341-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0341",
+      "level": 2,
+      "name": {
+        "local": "Saint-Raphaël",
+        "en": "Saint-Raphael",
+        "slug": "saint-raphael-ht0341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0341",
+        "level": 2,
+        "name": {
+          "local": "Saint-Raphaël",
+          "en": "Saint-Raphael",
+          "slug": "saint-raphael-ht0341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1410"
+    ],
+    "geo": {
+      "lat": "19.45",
+      "lon": "-72.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0341-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Bouyaha",
+      "en": "3e Section Bouyaha",
+      "slug": "3e-section-bouyaha-ht0341-03"
+    },
+    "code": {
+      "id": "HT0341-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0341",
+      "level": 2,
+      "name": {
+        "local": "Saint-Raphaël",
+        "en": "Saint-Raphael",
+        "slug": "saint-raphael-ht0341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0341",
+        "level": 2,
+        "name": {
+          "local": "Saint-Raphaël",
+          "en": "Saint-Raphael",
+          "slug": "saint-raphael-ht0341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1410"
+    ],
+    "geo": {
+      "lat": "19.404",
+      "lon": "-72.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0341-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section San-Yago",
+      "en": "4e Section San-Yago",
+      "slug": "4e-section-san-yago-ht0341-04"
+    },
+    "code": {
+      "id": "HT0341-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0341",
+      "level": 2,
+      "name": {
+        "local": "Saint-Raphaël",
+        "en": "Saint-Raphael",
+        "slug": "saint-raphael-ht0341"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0341",
+        "level": 2,
+        "name": {
+          "local": "Saint-Raphaël",
+          "en": "Saint-Raphael",
+          "slug": "saint-raphael-ht0341"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1410"
+    ],
+    "geo": {
+      "lat": "19.367",
+      "lon": "-72.205"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0442-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bois Camelle",
+      "en": "1re Section Bois Camelle",
+      "slug": "1re-section-bois-camelle-ht0442-01"
+    },
+    "code": {
+      "id": "HT0442-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0442",
+      "level": 2,
+      "name": {
+        "local": "Carice",
+        "en": "Carice",
+        "slug": "carice-ht0442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0442",
+        "level": 2,
+        "name": {
+          "local": "Carice",
+          "en": "Carice",
+          "slug": "carice-ht0442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2420"
+    ],
+    "geo": {
+      "lat": "19.396",
+      "lon": "-71.857"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0442-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Rose Bonite",
+      "en": "2e Section Rose Bonite",
+      "slug": "2e-section-rose-bonite-ht0442-02"
+    },
+    "code": {
+      "id": "HT0442-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0442",
+      "level": 2,
+      "name": {
+        "local": "Carice",
+        "en": "Carice",
+        "slug": "carice-ht0442"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0442",
+        "level": 2,
+        "name": {
+          "local": "Carice",
+          "en": "Carice",
+          "slug": "carice-ht0442"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2420"
+    ],
+    "geo": {
+      "lat": "19.328",
+      "lon": "-71.796"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

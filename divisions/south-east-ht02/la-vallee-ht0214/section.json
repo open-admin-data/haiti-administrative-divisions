@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0214-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section La Vallee de Jacmel ou Muzac",
+      "en": "1re Section La Vallee de Jacmel ou Muzac",
+      "slug": "1re-section-la-vallee-de-jacmel-ou-muzac-ht0214-01"
+    },
+    "code": {
+      "id": "HT0214-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0214",
+      "level": 2,
+      "name": {
+        "local": "La Vallée",
+        "en": "La Vallee",
+        "slug": "la-vallee-ht0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0214",
+        "level": 2,
+        "name": {
+          "local": "La Vallée",
+          "en": "La Vallee",
+          "slug": "la-vallee-ht0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9140"
+    ],
+    "geo": {
+      "lat": "18.267",
+      "lon": "-72.665"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0214-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section La Vallee de Bainet ou Ternier",
+      "en": "2e Section La Vallee de Bainet ou Ternier",
+      "slug": "2e-section-la-vallee-de-bainet-ou-ternier-ht0214-02"
+    },
+    "code": {
+      "id": "HT0214-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0214",
+      "level": 2,
+      "name": {
+        "local": "La Vallée",
+        "en": "La Vallee",
+        "slug": "la-vallee-ht0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0214",
+        "level": 2,
+        "name": {
+          "local": "La Vallée",
+          "en": "La Vallee",
+          "slug": "la-vallee-ht0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9140"
+    ],
+    "geo": {
+      "lat": "18.291",
+      "lon": "-72.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0214-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Morne à Brûler",
+      "en": "3e Section Morne a Brûler",
+      "slug": "3e-section-morne-a-brler-ht0214-03"
+    },
+    "code": {
+      "id": "HT0214-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0214",
+      "level": 2,
+      "name": {
+        "local": "La Vallée",
+        "en": "La Vallee",
+        "slug": "la-vallee-ht0214"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0214",
+        "level": 2,
+        "name": {
+          "local": "La Vallée",
+          "en": "La Vallee",
+          "slug": "la-vallee-ht0214"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9140"
+    ],
+    "geo": {
+      "lat": "18.31",
+      "lon": "-72.667"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

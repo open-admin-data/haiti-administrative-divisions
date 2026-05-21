@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0141-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Boucassin",
+      "en": "1re Section Boucassin",
+      "slug": "1re-section-boucassin-ht0141-01"
+    },
+    "code": {
+      "id": "HT0141-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0141",
+      "level": 2,
+      "name": {
+        "local": "Arcahaie",
+        "en": "Arcahaie",
+        "slug": "arcahaie-ht0141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0141",
+        "level": 2,
+        "name": {
+          "local": "Arcahaie",
+          "en": "Arcahaie",
+          "slug": "arcahaie-ht0141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6410"
+    ],
+    "geo": {
+      "lat": "18.787",
+      "lon": "-72.493"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0141-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Fonds Baptiste",
+      "en": "2e Section Fonds Baptiste",
+      "slug": "2e-section-fonds-baptiste-ht0141-02"
+    },
+    "code": {
+      "id": "HT0141-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0141",
+      "level": 2,
+      "name": {
+        "local": "Arcahaie",
+        "en": "Arcahaie",
+        "slug": "arcahaie-ht0141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0141",
+        "level": 2,
+        "name": {
+          "local": "Arcahaie",
+          "en": "Arcahaie",
+          "slug": "arcahaie-ht0141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6411"
+    ],
+    "geo": {
+      "lat": "18.904",
+      "lon": "-72.56"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0141-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section des Vases",
+      "en": "3e Section des Vases",
+      "slug": "3e-section-des-vases-ht0141-03"
+    },
+    "code": {
+      "id": "HT0141-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0141",
+      "level": 2,
+      "name": {
+        "local": "Arcahaie",
+        "en": "Arcahaie",
+        "slug": "arcahaie-ht0141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0141",
+        "level": 2,
+        "name": {
+          "local": "Arcahaie",
+          "en": "Arcahaie",
+          "slug": "arcahaie-ht0141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6411"
+    ],
+    "geo": {
+      "lat": "18.81",
+      "lon": "-72.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0141-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Montrouis",
+      "en": "4e Section Montrouis",
+      "slug": "4e-section-montrouis-ht0141-04"
+    },
+    "code": {
+      "id": "HT0141-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0141",
+      "level": 2,
+      "name": {
+        "local": "Arcahaie",
+        "en": "Arcahaie",
+        "slug": "arcahaie-ht0141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0141",
+        "level": 2,
+        "name": {
+          "local": "Arcahaie",
+          "en": "Arcahaie",
+          "slug": "arcahaie-ht0141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6411"
+    ],
+    "geo": {
+      "lat": "18.925",
+      "lon": "-72.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0141-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Delices",
+      "en": "5e Section Delices",
+      "slug": "5e-section-delices-ht0141-05"
+    },
+    "code": {
+      "id": "HT0141-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0141",
+      "level": 2,
+      "name": {
+        "local": "Arcahaie",
+        "en": "Arcahaie",
+        "slug": "arcahaie-ht0141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0141",
+        "level": 2,
+        "name": {
+          "local": "Arcahaie",
+          "en": "Arcahaie",
+          "slug": "arcahaie-ht0141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6421"
+    ],
+    "geo": {
+      "lat": "18.849",
+      "lon": "-72.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0141-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Matheux",
+      "en": "6e Section Matheux",
+      "slug": "6e-section-matheux-ht0141-06"
+    },
+    "code": {
+      "id": "HT0141-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0141",
+      "level": 2,
+      "name": {
+        "local": "Arcahaie",
+        "en": "Arcahaie",
+        "slug": "arcahaie-ht0141"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0141",
+        "level": 2,
+        "name": {
+          "local": "Arcahaie",
+          "en": "Arcahaie",
+          "slug": "arcahaie-ht0141"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6411"
+    ],
+    "geo": {
+      "lat": "18.899",
+      "lon": "-72.488"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

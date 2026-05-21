@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0814-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Anote ou 1re Tapion",
+      "en": "1re Section Anote ou 1re Tapion",
+      "slug": "1re-section-anote-ou-1re-tapion-ht0814-01"
+    },
+    "code": {
+      "id": "HT0814-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0814",
+      "level": 2,
+      "name": {
+        "local": "Moron",
+        "en": "Moron",
+        "slug": "moron-ht0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0814",
+        "level": 2,
+        "name": {
+          "local": "Moron",
+          "en": "Moron",
+          "slug": "moron-ht0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7140"
+    ],
+    "geo": {
+      "lat": "18.567",
+      "lon": "-74.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0814-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Sources Chaudes",
+      "en": "2e Section Sources Chaudes",
+      "slug": "2e-section-sources-chaudes-ht0814-02"
+    },
+    "code": {
+      "id": "HT0814-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0814",
+      "level": 2,
+      "name": {
+        "local": "Moron",
+        "en": "Moron",
+        "slug": "moron-ht0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0814",
+        "level": 2,
+        "name": {
+          "local": "Moron",
+          "en": "Moron",
+          "slug": "moron-ht0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7141"
+    ],
+    "geo": {
+      "lat": "18.473",
+      "lon": "-74.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0814-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section l'Assise ou Chameau",
+      "en": "3e Section l'Assise ou Chameau",
+      "slug": "3e-section-lassise-ou-chameau-ht0814-03"
+    },
+    "code": {
+      "id": "HT0814-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0814",
+      "level": 2,
+      "name": {
+        "local": "Moron",
+        "en": "Moron",
+        "slug": "moron-ht0814"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0814",
+        "level": 2,
+        "name": {
+          "local": "Moron",
+          "en": "Moron",
+          "slug": "moron-ht0814"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7141"
+    ],
+    "geo": {
+      "lat": "18.469",
+      "lon": "-74.297"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

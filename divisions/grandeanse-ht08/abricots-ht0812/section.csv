@@ -1,0 +1,5 @@
+id,name.local,name.en,name.slug,code.id,zip_codes,geo.lat,geo.lon
+HT0812-01,1re Section Anse du Clerc,1re Section Anse du Clerc,1re-section-anse-du-clerc-ht0812-01,HT0812-01,HT7120,18.629,-74.271
+HT0812-02,2e Section Balisiers,2e Section Balisiers,2e-section-balisiers-ht0812-02,HT0812-02,HT7120,18.614,-74.301
+HT0812-03,3e Section Danglise,3e Section Danglise,3e-section-danglise-ht0812-03,HT0812-03,HT7221,18.601,-74.332
+HT0812-04,4e Section la Seringue,4e Section la Seringue,4e-section-la-seringue-ht0812-04,HT0812-04,HT7221,18.622,-74.357

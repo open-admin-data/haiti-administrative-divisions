@@ -1,0 +1,557 @@
+# West — Haiti Administrative Divisions
+
+> 20 communes, 112 communal sections
+> Code: HT01
+> Coordinates: 18.618, -72.176
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Communes
+
+### Anse à Galets (Anse a Galets)
+
+Code: HT0151, Coordinates: 18.812, -72.917
+Communal Sections: 6
+
+#### 1re Section Palma
+
+Code: HT0151-01, Postal: HT6510, Coordinates: 18.786, -72.868
+
+#### 2e Section Petite Source
+
+Code: HT0151-02, Postal: HT6510, Coordinates: 18.803, -72.917
+
+#### 3e Section Grande Source
+
+Code: HT0151-03, Postal: HT6510, Coordinates: 18.806, -72.973
+
+#### 4e Section Grand Lagon
+
+Code: HT0151-04, Postal: HT6510, Coordinates: 18.866, -73.044
+
+#### 5e Section Picmy
+
+Code: HT0151-05, Postal: HT5220, Coordinates: 18.742, -72.88
+
+#### 6e Section Petite Anse
+
+Code: HT0151-06, Postal: HT5220, Coordinates: 18.742, -72.822
+
+### Arcahaie
+
+Code: HT0141, Coordinates: 18.871, -72.494
+Communal Sections: 6
+
+#### 1re Section Boucassin
+
+Code: HT0141-01, Postal: HT6410, Coordinates: 18.787, -72.493
+
+#### 2e Section Fonds Baptiste
+
+Code: HT0141-02, Postal: HT6411, Coordinates: 18.904, -72.56
+
+#### 3e Section des Vases
+
+Code: HT0141-03, Postal: HT6411, Coordinates: 18.81, -72.532
+
+#### 4e Section Montrouis
+
+Code: HT0141-04, Postal: HT6411, Coordinates: 18.925, -72.627
+
+#### 5e Section Delices
+
+Code: HT0141-05, Postal: HT6421, Coordinates: 18.849, -72.43
+
+#### 6e Section Matheux
+
+Code: HT0141-06, Postal: HT6411, Coordinates: 18.899, -72.488
+
+### Cabaret
+
+Code: HT0142, Coordinates: 18.769, -72.418
+Communal Sections: 4
+
+#### 1re Section Boucassin
+
+Code: HT0142-01, Postal: HT6420, Coordinates: 18.742, -72.412
+
+#### 2e Section Boucassin
+
+Code: HT0142-02, Postal: HT6420, Coordinates: 18.757, -72.452
+
+#### 3e Section Source Matelas
+
+Code: HT0142-03, Postal: HT6420, Coordinates: 18.717, -72.366
+
+#### 4e Section Fonds des Blancs (Casale)
+
+Code: HT0142-04, Postal: HT6421, Coordinates: 18.809, -72.394
+
+### Carrefour
+
+Code: HT0113, Coordinates: 18.465, -72.42
+Communal Sections: 13
+
+#### 10e Section Thor
+
+Code: HT0113-10, Postal: HT6130, Coordinates: 18.529, -72.396
+
+#### 11e Section Rivière Froide (11e Section Riviere Froide)
+
+Code: HT0113-11, Postal: HT6136, Coordinates: 18.532, -72.434
+
+#### 12e Section Malanga
+
+Code: HT0113-12, Postal: HT9111, Coordinates: 18.409, -72.42
+
+#### 13e Section Corail Thor
+
+Code: HT0113-13, Postal: HT6120, Coordinates: 18.498, -72.453
+
+#### 1re Section Morne Chandelle
+
+Code: HT0113-01, Postal: HT6135, Coordinates: 18.495, -72.436
+
+#### 2e Section Platon Dufrene
+
+Code: HT0113-02, Postal: HT6131, Coordinates: 18.499, -72.397
+
+#### 3e Section Taïfer (3e Section Taifer)
+
+Code: HT0113-03, Postal: HT6135, Coordinates: 18.489, -72.421
+
+#### 4e Section Procy
+
+Code: HT0113-04, Postal: HT6131, Coordinates: 18.461, -72.388
+
+#### 5e Section Coupeau
+
+Code: HT0113-05, Postal: HT6120, Coordinates: 18.45, -72.448
+
+#### 6e Section Bouvier
+
+Code: HT0113-06, Postal: HT6135, Coordinates: 18.437, -72.432
+
+#### 7e Section Lavalle
+
+Code: HT0113-07, Postal: HT6135, Coordinates: 18.457, -72.416
+
+#### 8e Section Berly
+
+Code: HT0113-08, Postal: HT9111, Coordinates: 18.405, -72.385
+
+#### 9e Section Bizoton
+
+Code: HT0113-09, Postal: HT6131, Coordinates: 18.515, -72.376
+
+### Cité Soleil (Cite Soleil)
+
+Code: HT0117, Coordinates: 18.595, -72.316
+Communal Sections: 2
+
+#### 1re Section des Varreux
+
+Code: HT0117-02, Postal: HT6125, Coordinates: 18.594, -72.305
+
+#### 2e Section des Varreux
+
+Code: HT0117-01, Postal: HT6122, Coordinates: 18.595, -72.33
+
+### Cornillon / Grand Bois
+
+Code: HT0134, Coordinates: 18.687, -71.931
+Communal Sections: 5
+
+#### 1re Section Plaine Céleste (1re Section Plaine Celeste)
+
+Code: HT0134-01, Postal: HT6330, Coordinates: 18.672, -72.008
+
+#### 2e Section Plaine Céleste (2e Section Plaine Celeste)
+
+Code: HT0134-02, Postal: HT6330, Coordinates: 18.679, -71.933
+
+#### 3e Section Boucan Bois Pin
+
+Code: HT0134-03, Postal: HT5330, Coordinates: 18.681, -71.844
+
+#### 4e Section Boucan Bois Pin
+
+Code: HT0134-04, Postal: HT6330, Coordinates: 18.657, -71.895
+
+#### 5e Section Génipailler
+
+Code: HT0134-05, Postal: HT6330, Coordinates: 18.716, -71.929
+
+### Croix-Des-Bouquets
+
+Code: HT0131, Coordinates: 18.566, -72.194
+Communal Sections: 10
+
+#### 10e Section des Orangers
+
+Code: HT0131-10, Postal: HT6421, Coordinates: 18.737, -72.311
+
+#### 1re Section des Varreux
+
+Code: HT0131-01, Postal: HT6312, Coordinates: 18.64, -72.305
+
+#### 2e Section des Varreux
+
+Code: HT0131-02, Postal: HT6311, Coordinates: 18.617, -72.244
+
+#### 3e Section Petit Bois
+
+Code: HT0131-03, Postal: HT6310, Coordinates: 18.552, -72.215
+
+#### 4e Section Petit Bois
+
+Code: HT0131-04, Postal: HT6310, Coordinates: 18.548, -72.176
+
+#### 5e Section Petit Bois
+
+Code: HT0131-05, Postal: HT6310, Coordinates: 18.602, -72.187
+
+#### 6e Section Belle Fontaine
+
+Code: HT0131-06, Postal: HT6150, Coordinates: 18.383, -72.169
+
+#### 7e Section Belle Fontaine
+
+Code: HT0131-07, Postal: HT9311, Coordinates: 18.367, -72.032
+
+#### 8e Section Belle Fontaine
+
+Code: HT0131-08, Postal: HT6330, Coordinates: 18.447, -72.138
+
+#### 9e Section des Crochus
+
+Code: HT0131-09, Postal: HT6312, Coordinates: 18.721, -72.255
+
+### Delmas
+
+Code: HT0112, Coordinates: 18.551, -72.287
+Communal Sections: 1
+
+#### 1re Section St Martin
+
+Code: HT0112-01, Postal: HT6140, Coordinates: 18.551, -72.287
+
+### Fonds-Verrettes
+
+Code: HT0135, Coordinates: 18.361, -71.839
+Communal Sections: 1
+
+#### 1re Section Fonds-Verrettes
+
+Code: HT0135-01, Postal: HT6340, Coordinates: 18.361, -71.839
+
+### Ganthier
+
+Code: HT0133, Coordinates: 18.484, -72.017
+Communal Sections: 5
+
+#### 1re Section Galette Chambon
+
+Code: HT0133-01, Postal: HT6330, Coordinates: 18.53, -72.115
+
+#### 2e Section Balan
+
+Code: HT0133-02, Postal: HT6331, Coordinates: 18.575, -72.025
+
+#### 3e Section Fond Parisien
+
+Code: HT0133-03, Postal: HT6340, Coordinates: 18.463, -71.938
+
+#### 4e Section Mare Roseaux
+
+Code: HT0133-05, Postal: HT6330, Coordinates: 18.476, -72.085
+
+#### 5e Section Pays Pourri
+
+Code: HT0133-04, Postal: HT6330, Coordinates: 18.464, -72.007
+
+### Grand-Goâve (Grand-Goave)
+
+Code: HT0123, Coordinates: 18.355, -72.75
+Communal Sections: 7
+
+#### 1re Section Tête-à-Boeuf (1re Section Tete-a-Boeuf)
+
+Code: HT0123-01, Postal: HT6230, Coordinates: 18.403, -72.786
+
+#### 2e Section Tête-à-Boeuf (2e Section Tete-a-Boeuf)
+
+Code: HT0123-02, Postal: HT6121, Coordinates: 18.335, -72.806
+
+#### 3e Section Moussambe
+
+Code: HT0123-03, Postal: HT9210, Coordinates: 18.29, -72.781
+
+#### 4e Section Moussambe
+
+Code: HT0123-04, Postal: HT6230, Coordinates: 18.329, -72.754
+
+#### 5e Section Grande Colline
+
+Code: HT0123-05, Postal: HT6211, Coordinates: 18.352, -72.703
+
+#### 6e Section Grande Colline
+
+Code: HT0123-06, Postal: HT9140, Coordinates: 18.324, -72.732
+
+#### 7e Section Gerard
+
+Code: HT0123-07, Postal: HT6230, Coordinates: 18.397, -72.724
+
+### Gressier
+
+Code: HT0116, Coordinates: 18.511, -72.515
+Communal Sections: 3
+
+#### 1re Section Morne à Bateau (1re Section Morne a Bateau)
+
+Code: HT0116-01, Postal: HT6120, Coordinates: 18.528, -72.477
+
+#### 2e Section Morne Chandelle
+
+Code: HT0116-02, Postal: HT6120, Coordinates: 18.511, -72.49
+
+#### 3e Section Petit Boucan
+
+Code: HT0116-03, Postal: HT6160, Coordinates: 18.511, -72.544
+
+### Kenscoff
+
+Code: HT0115, Coordinates: 18.412, -72.293
+Communal Sections: 5
+
+#### 1re Section Nouvelle Touraine
+
+Code: HT0115-01, Postal: HT6150, Coordinates: 18.368, -72.328
+
+#### 2e Section Bongars
+
+Code: HT0115-02, Postal: HT6150, Coordinates: 18.426, -72.352
+
+#### 3e Section Sourcailles
+
+Code: HT0115-03, Postal: HT6150, Coordinates: 18.428, -72.286
+
+#### 4e Section Belle Fontaine
+
+Code: HT0115-04, Postal: HT6150, Coordinates: 18.377, -72.238
+
+#### 5e Section Grand Fond
+
+Code: HT0115-05, Postal: HT6150, Coordinates: 18.427, -72.237
+
+### Léogâne (Leogane)
+
+Code: HT0121, Coordinates: 18.444, -72.574
+Communal Sections: 13
+
+#### 10e Section Fond d&#39;Oie
+
+Code: HT0121-10, Postal: HT6212, Coordinates: 18.381, -72.563
+
+#### 11e Section Gros Morne
+
+Code: HT0121-11, Postal: HT6212, Coordinates: 18.434, -72.59
+
+#### 12e Section Cormiers
+
+Code: HT0121-12, Postal: HT6211, Coordinates: 18.414, -72.624
+
+#### 13e Section Petit Harpon
+
+Code: HT0121-13, Postal: HT6211, Coordinates: 18.354, -72.612
+
+#### 1re Section Dessources
+
+Code: HT0121-01, Postal: HT6210, Coordinates: 18.477, -72.639
+
+#### 2e Section Petite Rivière (2e Section Petite Riviere)
+
+Code: HT0121-02, Postal: HT6210, Coordinates: 18.535, -72.597
+
+#### 3e Section Grande Rivère (3e Section Grande Rivere)
+
+Code: HT0121-03, Postal: HT6210, Coordinates: 18.493, -72.59
+
+#### 4e Section Fond de Boudin
+
+Code: HT0121-04, Postal: HT6211, Coordinates: 18.362, -72.655
+
+#### 5e Section Palmiste à Vin (5e Section Palmiste a Vin)
+
+Code: HT0121-05, Postal: HT6211, Coordinates: 18.414, -72.666
+
+#### 6e Section Orangers
+
+Code: HT0121-06, Postal: HT6212, Coordinates: 18.446, -72.522
+
+#### 7e Section Parques
+
+Code: HT0121-07, Postal: HT6212, Coordinates: 18.448, -72.481
+
+#### 8e Section Beausejour
+
+Code: HT0121-08, Postal: HT6212, Coordinates: 18.418, -72.481
+
+#### 9e Section Citronniers
+
+Code: HT0121-09, Postal: HT6212, Coordinates: 18.44, -72.55
+
+### Pétion-Ville (Petion-Ville)
+
+Code: HT0114, Coordinates: 18.484, -72.24
+Communal Sections: 5
+
+#### 1re Section Montagne Noire
+
+Code: HT0114-01, Postal: HT6146, Coordinates: 18.468, -72.312
+
+#### 2e Section Aux Cadets
+
+Code: HT0114-02, Postal: HT6150, Coordinates: 18.459, -72.196
+
+#### 3e Section Etang du Jonc
+
+Code: HT0114-03, Postal: HT6142, Coordinates: 18.492, -72.318
+
+#### 4e Section Bellevue la Montagne
+
+Code: HT0114-04, Postal: HT6143, Coordinates: 18.484, -72.255
+
+#### 5e Section Bellevue Chardonnière (5e Section Bellevue Chardonniere)
+
+Code: HT0114-05, Postal: HT6140, Coordinates: 18.523, -72.247
+
+### Petit-Goâve (Petit-Goave)
+
+Code: HT0122, Coordinates: 18.363, -72.922
+Communal Sections: 12
+
+#### 10e Section des Palmes
+
+Code: HT0122-10, Postal: HT6121, Coordinates: 18.32, -72.845
+
+#### 11e Section Ravine Sèche (11e Section Ravine Seche)
+
+Code: HT0122-11, Postal: HT6121, Coordinates: 18.39, -72.871
+
+#### 12e Section des Fourques
+
+Code: HT0122-12, Postal: HT6121, Coordinates: 18.396, -72.829
+
+#### 1re Section Bino
+
+Code: HT0122-01, Postal: HT6220, Coordinates: 18.407, -72.94
+
+#### 2e Section Delatre
+
+Code: HT0122-02, Postal: HT6220, Coordinates: 18.417, -73.011
+
+#### 3e Section Trou Chouchou
+
+Code: HT0122-03, Postal: HT6220, Coordinates: 18.453, -72.985
+
+#### 4e Section Fond Arabie
+
+Code: HT0122-04, Postal: HT6220, Coordinates: 18.357, -72.987
+
+#### 5e Section Trou Canari
+
+Code: HT0122-05, Postal: HT6220, Coordinates: 18.376, -72.946
+
+#### 6e Section Trou Canari
+
+Code: HT0122-06, Postal: HT6220, Coordinates: 18.332, -72.952
+
+#### 7e Section des Platons
+
+Code: HT0122-07, Postal: HT6220, Coordinates: 18.378, -72.911
+
+#### 8e Section des Platons
+
+Code: HT0122-08, Postal: HT6220, Coordinates: 18.32, -72.929
+
+#### 9e Section des Palmes
+
+Code: HT0122-09, Postal: HT6121, Coordinates: 18.3, -72.884
+
+### Pointe à Raquette (Pointe a Raquette)
+
+Code: HT0152, Coordinates: 18.857, -73.181
+Communal Sections: 5
+
+#### 1re Section la Source
+
+Code: HT0152-02, Postal: HT6510, Coordinates: 18.884, -73.233
+
+#### 2e Section Grand Vide
+
+Code: HT0152-03, Postal: HT6510, Coordinates: 18.858, -73.164
+
+#### 3e Section Trou Louis
+
+Code: HT0152-04, Postal: HT6510, Coordinates: 18.797, -73.039
+
+#### 4e Section Pointe à Raquette (4e Section Pointe a Raquette)
+
+Code: HT0152-05, Postal: HT6510, Coordinates: 18.91, -73.143
+
+#### 5e Section Gros Mangle
+
+Code: HT0152-01, Postal: HT6510, Coordinates: 18.939, -73.222
+
+### Port-au-Prince
+
+Code: HT0111, Coordinates: 18.531, -72.333
+Communal Sections: 3
+
+#### 1re Section Turgeau
+
+Code: HT0111-01, Postal: HT6114, Coordinates: 18.537, -72.323
+
+#### 2e Section Morne l&#39;Hopital
+
+Code: HT0111-02, Postal: HT6116, Coordinates: 18.514, -72.337
+
+#### 3e Section Martissant
+
+Code: HT0111-03, Postal: HT6118, Coordinates: 18.518, -72.36
+
+### Tabarre
+
+Code: HT0118, Coordinates: 18.573, -72.269
+Communal Sections: 2
+
+#### 3e Section Bellevue
+
+Code: HT0118-03, Postal: HT6125, Coordinates: 18.585, -72.275
+
+#### 4e Section Bellevue
+
+Code: HT0118-04, Postal: HT6310, Coordinates: 18.559, -72.251
+
+### Thomazeau
+
+Code: HT0132, Coordinates: 18.668, -72.147
+Communal Sections: 4
+
+#### 1re Section Grande Plaine
+
+Code: HT0132-01, Postal: HT6320, Coordinates: 18.648, -72.109
+
+#### 2e Section Grande Plaine
+
+Code: HT0132-02, Postal: HT6320, Coordinates: 18.599, -72.12
+
+#### 3e Section Trou d&#39;Eau
+
+Code: HT0132-03, Postal: HT6320, Coordinates: 18.707, -72.066
+
+#### 4e Section des Crochus
+
+Code: HT0132-04, Postal: HT6312, Coordinates: 18.711, -72.206
+

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HT0112-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section St Martin",
+      "en": "1re Section St Martin",
+      "slug": "1re-section-st-martin-ht0112-01"
+    },
+    "code": {
+      "id": "HT0112-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0112",
+      "level": 2,
+      "name": {
+        "local": "Delmas",
+        "en": "Delmas",
+        "slug": "delmas-ht0112"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0112",
+        "level": 2,
+        "name": {
+          "local": "Delmas",
+          "en": "Delmas",
+          "slug": "delmas-ht0112"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6140"
+    ],
+    "geo": {
+      "lat": "18.551",
+      "lon": "-72.287"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

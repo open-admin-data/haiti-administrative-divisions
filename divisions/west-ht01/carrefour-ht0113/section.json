@@ -1,0 +1,730 @@
+[
+  {
+    "id": "HT0113-10",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "10e Section Thor",
+      "en": "10e Section Thor",
+      "slug": "10e-section-thor-ht0113-10"
+    },
+    "code": {
+      "id": "HT0113-10",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6130"
+    ],
+    "geo": {
+      "lat": "18.529",
+      "lon": "-72.396"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-11",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "11e Section Rivière Froide",
+      "en": "11e Section Riviere Froide",
+      "slug": "11e-section-riviere-froide-ht0113-11"
+    },
+    "code": {
+      "id": "HT0113-11",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6136"
+    ],
+    "geo": {
+      "lat": "18.532",
+      "lon": "-72.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-12",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "12e Section Malanga",
+      "en": "12e Section Malanga",
+      "slug": "12e-section-malanga-ht0113-12"
+    },
+    "code": {
+      "id": "HT0113-12",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9111"
+    ],
+    "geo": {
+      "lat": "18.409",
+      "lon": "-72.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-13",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "13e Section Corail Thor",
+      "en": "13e Section Corail Thor",
+      "slug": "13e-section-corail-thor-ht0113-13"
+    },
+    "code": {
+      "id": "HT0113-13",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6120"
+    ],
+    "geo": {
+      "lat": "18.498",
+      "lon": "-72.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Morne Chandelle",
+      "en": "1re Section Morne Chandelle",
+      "slug": "1re-section-morne-chandelle-ht0113-01"
+    },
+    "code": {
+      "id": "HT0113-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6135"
+    ],
+    "geo": {
+      "lat": "18.495",
+      "lon": "-72.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Platon Dufrene",
+      "en": "2e Section Platon Dufrene",
+      "slug": "2e-section-platon-dufrene-ht0113-02"
+    },
+    "code": {
+      "id": "HT0113-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6131"
+    ],
+    "geo": {
+      "lat": "18.499",
+      "lon": "-72.397"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Taïfer",
+      "en": "3e Section Taifer",
+      "slug": "3e-section-taifer-ht0113-03"
+    },
+    "code": {
+      "id": "HT0113-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6135"
+    ],
+    "geo": {
+      "lat": "18.489",
+      "lon": "-72.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Procy",
+      "en": "4e Section Procy",
+      "slug": "4e-section-procy-ht0113-04"
+    },
+    "code": {
+      "id": "HT0113-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6131"
+    ],
+    "geo": {
+      "lat": "18.461",
+      "lon": "-72.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Coupeau",
+      "en": "5e Section Coupeau",
+      "slug": "5e-section-coupeau-ht0113-05"
+    },
+    "code": {
+      "id": "HT0113-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6120"
+    ],
+    "geo": {
+      "lat": "18.45",
+      "lon": "-72.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Bouvier",
+      "en": "6e Section Bouvier",
+      "slug": "6e-section-bouvier-ht0113-06"
+    },
+    "code": {
+      "id": "HT0113-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6135"
+    ],
+    "geo": {
+      "lat": "18.437",
+      "lon": "-72.432"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Lavalle",
+      "en": "7e Section Lavalle",
+      "slug": "7e-section-lavalle-ht0113-07"
+    },
+    "code": {
+      "id": "HT0113-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6135"
+    ],
+    "geo": {
+      "lat": "18.457",
+      "lon": "-72.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Berly",
+      "en": "8e Section Berly",
+      "slug": "8e-section-berly-ht0113-08"
+    },
+    "code": {
+      "id": "HT0113-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9111"
+    ],
+    "geo": {
+      "lat": "18.405",
+      "lon": "-72.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113-09",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "9e Section Bizoton",
+      "en": "9e Section Bizoton",
+      "slug": "9e-section-bizoton-ht0113-09"
+    },
+    "code": {
+      "id": "HT0113-09",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0113",
+      "level": 2,
+      "name": {
+        "local": "Carrefour",
+        "en": "Carrefour",
+        "slug": "carrefour-ht0113"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0113",
+        "level": 2,
+        "name": {
+          "local": "Carrefour",
+          "en": "Carrefour",
+          "slug": "carrefour-ht0113"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6131"
+    ],
+    "geo": {
+      "lat": "18.515",
+      "lon": "-72.376"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "HT0311",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Cap-Haïtien",
+    "en": "Cap-Haitien",
+    "slug": "cap-haitien-ht0311"
+  },
+  "code": {
+    "id": "HT0311",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT1110"
+  ],
+  "geo": {
+    "lat": "19.749",
+    "lon": "-72.229"
+  },
+  "metadata": {},
+  "source": {}
+}

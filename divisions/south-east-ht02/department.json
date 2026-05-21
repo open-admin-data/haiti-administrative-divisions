@@ -1,0 +1,30 @@
+{
+  "id": "HT02",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Sud-Est",
+    "en": "South-East",
+    "slug": "south-east-ht02"
+  },
+  "code": {
+    "id": "HT02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 10,
+    "section": 50
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.219",
+    "lon": "-72.782"
+  },
+  "metadata": {},
+  "source": {}
+}

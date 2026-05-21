@@ -1,0 +1,49 @@
+{
+  "id": "HT0521",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Gros Morne",
+    "en": "Gros Morne",
+    "slug": "gros-morne-ht0521"
+  },
+  "code": {
+    "id": "HT0521",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 8
+  },
+  "zip_codes": [
+    "HT4210"
+  ],
+  "geo": {
+    "lat": "19.706",
+    "lon": "-72.716"
+  },
+  "metadata": {},
+  "source": {}
+}

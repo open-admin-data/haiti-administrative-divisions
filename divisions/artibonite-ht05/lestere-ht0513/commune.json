@@ -1,0 +1,49 @@
+{
+  "id": "HT0513",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "L'Estère",
+    "en": "L'Estere",
+    "slug": "lestere-ht0513"
+  },
+  "code": {
+    "id": "HT0513",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT4130"
+  ],
+  "geo": {
+    "lat": "19.364",
+    "lon": "-72.631"
+  },
+  "metadata": {},
+  "source": {}
+}

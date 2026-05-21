@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0611-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Juanaria",
+      "en": "1re Section Juanaria",
+      "slug": "1re-section-juanaria-ht0611-01"
+    },
+    "code": {
+      "id": "HT0611-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0611",
+      "level": 2,
+      "name": {
+        "local": "Hinche",
+        "en": "Hinche",
+        "slug": "hinche-ht0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0611",
+        "level": 2,
+        "name": {
+          "local": "Hinche",
+          "en": "Hinche",
+          "slug": "hinche-ht0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5120"
+    ],
+    "geo": {
+      "lat": "19.094",
+      "lon": "-72.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0611-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Marmont",
+      "en": "2e Section Marmont",
+      "slug": "2e-section-marmont-ht0611-02"
+    },
+    "code": {
+      "id": "HT0611-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0611",
+      "level": 2,
+      "name": {
+        "local": "Hinche",
+        "en": "Hinche",
+        "slug": "hinche-ht0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0611",
+        "level": 2,
+        "name": {
+          "local": "Hinche",
+          "en": "Hinche",
+          "slug": "hinche-ht0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5130"
+    ],
+    "geo": {
+      "lat": "19.074",
+      "lon": "-71.977"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0611-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Aguahedionde (Rive Droite)",
+      "en": "3e Section Aguahedionde (Rive Droite)",
+      "slug": "3e-section-aguahedionde-rive-droite-ht0611-03"
+    },
+    "code": {
+      "id": "HT0611-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0611",
+      "level": 2,
+      "name": {
+        "local": "Hinche",
+        "en": "Hinche",
+        "slug": "hinche-ht0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0611",
+        "level": 2,
+        "name": {
+          "local": "Hinche",
+          "en": "Hinche",
+          "slug": "hinche-ht0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5111"
+    ],
+    "geo": {
+      "lat": "19.16",
+      "lon": "-71.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0611-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Aguahedionde (Rive Gauche)",
+      "en": "4e Section Aguahedionde (Rive Gauche)",
+      "slug": "4e-section-aguahedionde-rive-gauche-ht0611-04"
+    },
+    "code": {
+      "id": "HT0611-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0611",
+      "level": 2,
+      "name": {
+        "local": "Hinche",
+        "en": "Hinche",
+        "slug": "hinche-ht0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0611",
+        "level": 2,
+        "name": {
+          "local": "Hinche",
+          "en": "Hinche",
+          "slug": "hinche-ht0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5110"
+    ],
+    "geo": {
+      "lat": "19.227",
+      "lon": "-72.04"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

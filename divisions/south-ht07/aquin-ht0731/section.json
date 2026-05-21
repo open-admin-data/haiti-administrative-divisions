@@ -1,0 +1,562 @@
+[
+  {
+    "id": "HT0731-10",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "10e Section Guirand",
+      "en": "10e Section Guirand",
+      "slug": "10e-section-guirand-ht0731-10"
+    },
+    "code": {
+      "id": "HT0731-10",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7411"
+    ],
+    "geo": {
+      "lat": "18.34",
+      "lon": "-73.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0731-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Macéan",
+      "en": "1re Section Macean",
+      "slug": "1re-section-macean-ht0731-01"
+    },
+    "code": {
+      "id": "HT0731-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8311"
+    ],
+    "geo": {
+      "lat": "18.268",
+      "lon": "-73.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0731-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bellevue",
+      "en": "2e Section Bellevue",
+      "slug": "2e-section-bellevue-ht0731-02"
+    },
+    "code": {
+      "id": "HT0731-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8311"
+    ],
+    "geo": {
+      "lat": "18.322",
+      "lon": "-73.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0731-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Brodequin",
+      "en": "3e Section Brodequin",
+      "slug": "3e-section-brodequin-ht0731-03"
+    },
+    "code": {
+      "id": "HT0731-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8310"
+    ],
+    "geo": {
+      "lat": "18.296",
+      "lon": "-73.429"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0731-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Flamands",
+      "en": "4e Section Flamands",
+      "slug": "4e-section-flamands-ht0731-04"
+    },
+    "code": {
+      "id": "HT0731-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8313"
+    ],
+    "geo": {
+      "lat": "18.237",
+      "lon": "-73.21"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0731-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Mare à Coiffe",
+      "en": "5e Section Mare a Coiffe",
+      "slug": "5e-section-mare-a-coiffe-ht0731-05"
+    },
+    "code": {
+      "id": "HT0731-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8310"
+    ],
+    "geo": {
+      "lat": "18.315",
+      "lon": "-73.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0731-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section La Colline",
+      "en": "6e Section La Colline",
+      "slug": "6e-section-la-colline-ht0731-06"
+    },
+    "code": {
+      "id": "HT0731-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8313"
+    ],
+    "geo": {
+      "lat": "18.309",
+      "lon": "-73.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0731-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Frangipane",
+      "en": "7e Section Frangipane",
+      "slug": "7e-section-frangipane-ht0731-07"
+    },
+    "code": {
+      "id": "HT0731-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9220"
+    ],
+    "geo": {
+      "lat": "18.264",
+      "lon": "-73.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0731-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Colline à Mongons",
+      "en": "8e Section Colline a Mongons",
+      "slug": "8e-section-colline-a-mongons-ht0731-08"
+    },
+    "code": {
+      "id": "HT0731-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8313"
+    ],
+    "geo": {
+      "lat": "18.35",
+      "lon": "-73.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0731-09",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "9e Section Fond des Blancs",
+      "en": "9e Section Fond des Blancs",
+      "slug": "9e-section-fond-des-blancs-ht0731-09"
+    },
+    "code": {
+      "id": "HT0731-09",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0731",
+      "level": 2,
+      "name": {
+        "local": "Aquin",
+        "en": "Aquin",
+        "slug": "aquin-ht0731"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0731",
+        "level": 2,
+        "name": {
+          "local": "Aquin",
+          "en": "Aquin",
+          "slug": "aquin-ht0731"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7411"
+    ],
+    "geo": {
+      "lat": "18.287",
+      "lon": "-73.131"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

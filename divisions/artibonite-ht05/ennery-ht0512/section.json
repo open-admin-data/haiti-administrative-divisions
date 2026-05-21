@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0512-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Savane Carree",
+      "en": "1re Section Savane Carree",
+      "slug": "1re-section-savane-carree-ht0512-01"
+    },
+    "code": {
+      "id": "HT0512-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0512",
+      "level": 2,
+      "name": {
+        "local": "Ennery",
+        "en": "Ennery",
+        "slug": "ennery-ht0512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0512",
+        "level": 2,
+        "name": {
+          "local": "Ennery",
+          "en": "Ennery",
+          "slug": "ennery-ht0512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4120"
+    ],
+    "geo": {
+      "lat": "19.438",
+      "lon": "-72.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0512-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Passe-Reine ou Bas d'Ennery",
+      "en": "2e Section Passe-Reine ou Bas d'Ennery",
+      "slug": "2e-section-passe-reine-ou-bas-dennery-ht0512-02"
+    },
+    "code": {
+      "id": "HT0512-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0512",
+      "level": 2,
+      "name": {
+        "local": "Ennery",
+        "en": "Ennery",
+        "slug": "ennery-ht0512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0512",
+        "level": 2,
+        "name": {
+          "local": "Ennery",
+          "en": "Ennery",
+          "slug": "ennery-ht0512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4120"
+    ],
+    "geo": {
+      "lat": "19.484",
+      "lon": "-72.507"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0512-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Chemin Neuf",
+      "en": "3e Section Chemin Neuf",
+      "slug": "3e-section-chemin-neuf-ht0512-03"
+    },
+    "code": {
+      "id": "HT0512-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0512",
+      "level": 2,
+      "name": {
+        "local": "Ennery",
+        "en": "Ennery",
+        "slug": "ennery-ht0512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0512",
+        "level": 2,
+        "name": {
+          "local": "Ennery",
+          "en": "Ennery",
+          "slug": "ennery-ht0512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4120"
+    ],
+    "geo": {
+      "lat": "19.541",
+      "lon": "-72.532"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0512-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Puilboreau",
+      "en": "4e Section Puilboreau",
+      "slug": "4e-section-puilboreau-ht0512-04"
+    },
+    "code": {
+      "id": "HT0512-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0512",
+      "level": 2,
+      "name": {
+        "local": "Ennery",
+        "en": "Ennery",
+        "slug": "ennery-ht0512"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0512",
+        "level": 2,
+        "name": {
+          "local": "Ennery",
+          "en": "Ennery",
+          "slug": "ennery-ht0512"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4120"
+    ],
+    "geo": {
+      "lat": "19.497",
+      "lon": "-72.456"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

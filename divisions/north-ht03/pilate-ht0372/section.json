@@ -1,0 +1,450 @@
+[
+  {
+    "id": "HT0372-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Ballon",
+      "en": "1re Section Ballon",
+      "slug": "1re-section-ballon-ht0372-01"
+    },
+    "code": {
+      "id": "HT0372-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0372",
+      "level": 2,
+      "name": {
+        "local": "Pilate",
+        "en": "Pilate",
+        "slug": "pilate-ht0372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0372",
+        "level": 2,
+        "name": {
+          "local": "Pilate",
+          "en": "Pilate",
+          "slug": "pilate-ht0372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.665",
+      "lon": "-72.555"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0372-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Baudin",
+      "en": "2e Section Baudin",
+      "slug": "2e-section-baudin-ht0372-02"
+    },
+    "code": {
+      "id": "HT0372-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0372",
+      "level": 2,
+      "name": {
+        "local": "Pilate",
+        "en": "Pilate",
+        "slug": "pilate-ht0372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0372",
+        "level": 2,
+        "name": {
+          "local": "Pilate",
+          "en": "Pilate",
+          "slug": "pilate-ht0372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.634",
+      "lon": "-72.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0372-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Ravine Trompette",
+      "en": "3e Section Ravine Trompette",
+      "slug": "3e-section-ravine-trompette-ht0372-03"
+    },
+    "code": {
+      "id": "HT0372-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0372",
+      "level": 2,
+      "name": {
+        "local": "Pilate",
+        "en": "Pilate",
+        "slug": "pilate-ht0372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0372",
+        "level": 2,
+        "name": {
+          "local": "Pilate",
+          "en": "Pilate",
+          "slug": "pilate-ht0372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.693",
+      "lon": "-72.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0372-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Joly",
+      "en": "4e Section Joly",
+      "slug": "4e-section-joly-ht0372-04"
+    },
+    "code": {
+      "id": "HT0372-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0372",
+      "level": 2,
+      "name": {
+        "local": "Pilate",
+        "en": "Pilate",
+        "slug": "pilate-ht0372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0372",
+        "level": 2,
+        "name": {
+          "local": "Pilate",
+          "en": "Pilate",
+          "slug": "pilate-ht0372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.711",
+      "lon": "-72.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0372-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Dubourg",
+      "en": "5e Section Dubourg",
+      "slug": "5e-section-dubourg-ht0372-05"
+    },
+    "code": {
+      "id": "HT0372-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0372",
+      "level": 2,
+      "name": {
+        "local": "Pilate",
+        "en": "Pilate",
+        "slug": "pilate-ht0372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0372",
+        "level": 2,
+        "name": {
+          "local": "Pilate",
+          "en": "Pilate",
+          "slug": "pilate-ht0372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.714",
+      "lon": "-72.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0372-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Piment",
+      "en": "6e Section Piment",
+      "slug": "6e-section-piment-ht0372-06"
+    },
+    "code": {
+      "id": "HT0372-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0372",
+      "level": 2,
+      "name": {
+        "local": "Pilate",
+        "en": "Pilate",
+        "slug": "pilate-ht0372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0372",
+        "level": 2,
+        "name": {
+          "local": "Pilate",
+          "en": "Pilate",
+          "slug": "pilate-ht0372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.711",
+      "lon": "-72.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0372-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Rivière Laporte",
+      "en": "7e Section Riviere Laporte",
+      "slug": "7e-section-riviere-laporte-ht0372-07"
+    },
+    "code": {
+      "id": "HT0372-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0372",
+      "level": 2,
+      "name": {
+        "local": "Pilate",
+        "en": "Pilate",
+        "slug": "pilate-ht0372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0372",
+        "level": 2,
+        "name": {
+          "local": "Pilate",
+          "en": "Pilate",
+          "slug": "pilate-ht0372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1522"
+    ],
+    "geo": {
+      "lat": "19.74",
+      "lon": "-72.588"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0372-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Margot",
+      "en": "8e Section Margot",
+      "slug": "8e-section-margot-ht0372-08"
+    },
+    "code": {
+      "id": "HT0372-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0372",
+      "level": 2,
+      "name": {
+        "local": "Pilate",
+        "en": "Pilate",
+        "slug": "pilate-ht0372"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0372",
+        "level": 2,
+        "name": {
+          "local": "Pilate",
+          "en": "Pilate",
+          "slug": "pilate-ht0372"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.679",
+      "lon": "-72.503"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

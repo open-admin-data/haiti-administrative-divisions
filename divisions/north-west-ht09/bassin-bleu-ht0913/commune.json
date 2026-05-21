@@ -1,0 +1,49 @@
+{
+  "id": "HT0913",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Bassin Bleu",
+    "en": "Bassin Bleu",
+    "slug": "bassin-bleu-ht0913"
+  },
+  "code": {
+    "id": "HT0913",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT09",
+    "level": 1,
+    "name": {
+      "local": "Nord-Ouest",
+      "en": "North-West",
+      "slug": "north-west-ht09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT3140"
+  ],
+  "geo": {
+    "lat": "19.787",
+    "lon": "-72.849"
+  },
+  "metadata": {},
+  "source": {}
+}

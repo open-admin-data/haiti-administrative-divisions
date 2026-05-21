@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0753-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Blactote",
+      "en": "1re Section Blactote",
+      "slug": "1re-section-blactote-ht0753-01"
+    },
+    "code": {
+      "id": "HT0753-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0753",
+      "level": 2,
+      "name": {
+        "local": "Tiburon",
+        "en": "Tiburon",
+        "slug": "tiburon-ht0753"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0753",
+        "level": 2,
+        "name": {
+          "local": "Tiburon",
+          "en": "Tiburon",
+          "slug": "tiburon-ht0753"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8530"
+    ],
+    "geo": {
+      "lat": "18.311",
+      "lon": "-74.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0753-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Nan Sevre",
+      "en": "2e Section Nan Sevre",
+      "slug": "2e-section-nan-sevre-ht0753-02"
+    },
+    "code": {
+      "id": "HT0753-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0753",
+      "level": 2,
+      "name": {
+        "local": "Tiburon",
+        "en": "Tiburon",
+        "slug": "tiburon-ht0753"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0753",
+        "level": 2,
+        "name": {
+          "local": "Tiburon",
+          "en": "Tiburon",
+          "slug": "tiburon-ht0753"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8520"
+    ],
+    "geo": {
+      "lat": "18.36",
+      "lon": "-74.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0753-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Loby",
+      "en": "3e Section Loby",
+      "slug": "3e-section-loby-ht0753-03"
+    },
+    "code": {
+      "id": "HT0753-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0753",
+      "level": 2,
+      "name": {
+        "local": "Tiburon",
+        "en": "Tiburon",
+        "slug": "tiburon-ht0753"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0753",
+        "level": 2,
+        "name": {
+          "local": "Tiburon",
+          "en": "Tiburon",
+          "slug": "tiburon-ht0753"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8530"
+    ],
+    "geo": {
+      "lat": "18.342",
+      "lon": "-74.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0753-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Dalmette",
+      "en": "4e Section Dalmette",
+      "slug": "4e-section-dalmette-ht0753-04"
+    },
+    "code": {
+      "id": "HT0753-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0753",
+      "level": 2,
+      "name": {
+        "local": "Tiburon",
+        "en": "Tiburon",
+        "slug": "tiburon-ht0753"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0753",
+        "level": 2,
+        "name": {
+          "local": "Tiburon",
+          "en": "Tiburon",
+          "slug": "tiburon-ht0753"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8520"
+    ],
+    "geo": {
+      "lat": "18.318",
+      "lon": "-74.267"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

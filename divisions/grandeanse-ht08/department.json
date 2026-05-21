@@ -1,0 +1,30 @@
+{
+  "id": "HT08",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Grande'Anse",
+    "en": "Grande'Anse",
+    "slug": "grandeanse-ht08"
+  },
+  "code": {
+    "id": "HT08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 12,
+    "section": 47
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.516",
+    "lon": "-74.098"
+  },
+  "metadata": {},
+  "source": {}
+}

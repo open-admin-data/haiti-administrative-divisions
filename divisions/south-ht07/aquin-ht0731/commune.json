@@ -1,0 +1,49 @@
+{
+  "id": "HT0731",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Aquin",
+    "en": "Aquin",
+    "slug": "aquin-ht0731"
+  },
+  "code": {
+    "id": "HT0731",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 10
+  },
+  "zip_codes": [
+    "HT8313"
+  ],
+  "geo": {
+    "lat": "18.276",
+    "lon": "-73.215"
+  },
+  "metadata": {},
+  "source": {}
+}

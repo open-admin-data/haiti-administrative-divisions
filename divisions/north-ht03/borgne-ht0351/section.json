@@ -1,0 +1,394 @@
+[
+  {
+    "id": "HT0351-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Margot",
+      "en": "1re Section Margot",
+      "slug": "1re-section-margot-ht0351-01"
+    },
+    "code": {
+      "id": "HT0351-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0351",
+      "level": 2,
+      "name": {
+        "local": "Borgne",
+        "en": "Borgne",
+        "slug": "borgne-ht0351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0351",
+        "level": 2,
+        "name": {
+          "local": "Borgne",
+          "en": "Borgne",
+          "slug": "borgne-ht0351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1522"
+    ],
+    "geo": {
+      "lat": "19.815",
+      "lon": "-72.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0351-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Boucan Michel",
+      "en": "2e Section Boucan Michel",
+      "slug": "2e-section-boucan-michel-ht0351-02"
+    },
+    "code": {
+      "id": "HT0351-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0351",
+      "level": 2,
+      "name": {
+        "local": "Borgne",
+        "en": "Borgne",
+        "slug": "borgne-ht0351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0351",
+        "level": 2,
+        "name": {
+          "local": "Borgne",
+          "en": "Borgne",
+          "slug": "borgne-ht0351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1522"
+    ],
+    "geo": {
+      "lat": "19.758",
+      "lon": "-72.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0351-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Petit Bourgde Borgne",
+      "en": "3e Section Petit Bourgde Borgne",
+      "slug": "3e-section-petit-bourgde-borgne-ht0351-03"
+    },
+    "code": {
+      "id": "HT0351-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0351",
+      "level": 2,
+      "name": {
+        "local": "Borgne",
+        "en": "Borgne",
+        "slug": "borgne-ht0351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0351",
+        "level": 2,
+        "name": {
+          "local": "Borgne",
+          "en": "Borgne",
+          "slug": "borgne-ht0351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1522"
+    ],
+    "geo": {
+      "lat": "19.802",
+      "lon": "-72.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0351-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Trou d'Enfer",
+      "en": "4e Section Trou d'Enfer",
+      "slug": "4e-section-trou-denfer-ht0351-04"
+    },
+    "code": {
+      "id": "HT0351-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0351",
+      "level": 2,
+      "name": {
+        "local": "Borgne",
+        "en": "Borgne",
+        "slug": "borgne-ht0351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0351",
+        "level": 2,
+        "name": {
+          "local": "Borgne",
+          "en": "Borgne",
+          "slug": "borgne-ht0351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1522"
+    ],
+    "geo": {
+      "lat": "19.774",
+      "lon": "-72.603"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0351-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Champagne",
+      "en": "5e Section Champagne",
+      "slug": "5e-section-champagne-ht0351-05"
+    },
+    "code": {
+      "id": "HT0351-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0351",
+      "level": 2,
+      "name": {
+        "local": "Borgne",
+        "en": "Borgne",
+        "slug": "borgne-ht0351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0351",
+        "level": 2,
+        "name": {
+          "local": "Borgne",
+          "en": "Borgne",
+          "slug": "borgne-ht0351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1522"
+    ],
+    "geo": {
+      "lat": "19.79",
+      "lon": "-72.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0351-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Molas",
+      "en": "6e Section Molas",
+      "slug": "6e-section-molas-ht0351-06"
+    },
+    "code": {
+      "id": "HT0351-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0351",
+      "level": 2,
+      "name": {
+        "local": "Borgne",
+        "en": "Borgne",
+        "slug": "borgne-ht0351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0351",
+        "level": 2,
+        "name": {
+          "local": "Borgne",
+          "en": "Borgne",
+          "slug": "borgne-ht0351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3220"
+    ],
+    "geo": {
+      "lat": "19.805",
+      "lon": "-72.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0351-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Cote de Feret Fond Lagrange",
+      "en": "7e Section Cote de Feret Fond Lagrange",
+      "slug": "7e-section-cote-de-feret-fond-lagrange-ht0351-07"
+    },
+    "code": {
+      "id": "HT0351-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0351",
+      "level": 2,
+      "name": {
+        "local": "Borgne",
+        "en": "Borgne",
+        "slug": "borgne-ht0351"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0351",
+        "level": 2,
+        "name": {
+          "local": "Borgne",
+          "en": "Borgne",
+          "slug": "borgne-ht0351"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1510"
+    ],
+    "geo": {
+      "lat": "19.835",
+      "lon": "-72.512"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

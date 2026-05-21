@@ -1,0 +1,30 @@
+{
+  "id": "HT01",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Ouest",
+    "en": "West",
+    "slug": "west-ht01"
+  },
+  "code": {
+    "id": "HT01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 20,
+    "section": 112
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.618",
+    "lon": "-72.176"
+  },
+  "metadata": {},
+  "source": {}
+}

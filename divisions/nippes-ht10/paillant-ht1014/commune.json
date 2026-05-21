@@ -1,0 +1,49 @@
+{
+  "id": "HT1014",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Paillant",
+    "en": "Paillant",
+    "slug": "paillant-ht1014"
+  },
+  "code": {
+    "id": "HT1014",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT10",
+    "level": 1,
+    "name": {
+      "local": "Nippes",
+      "en": "Nippes",
+      "slug": "nippes-ht10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT7412"
+  ],
+  "geo": {
+    "lat": "18.417",
+    "lon": "-73.182"
+  },
+  "metadata": {},
+  "source": {}
+}

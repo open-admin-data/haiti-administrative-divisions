@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0313-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Basse Plaine",
+      "en": "1re Section Basse Plaine",
+      "slug": "1re-section-basse-plaine-ht0313-01"
+    },
+    "code": {
+      "id": "HT0313-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0313",
+      "level": 2,
+      "name": {
+        "local": "Limonade",
+        "en": "Limonade",
+        "slug": "limonade-ht0313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0313",
+        "level": 2,
+        "name": {
+          "local": "Limonade",
+          "en": "Limonade",
+          "slug": "limonade-ht0313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1130"
+    ],
+    "geo": {
+      "lat": "19.709",
+      "lon": "-72.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0313-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bois de Lance",
+      "en": "2e Section Bois de Lance",
+      "slug": "2e-section-bois-de-lance-ht0313-02"
+    },
+    "code": {
+      "id": "HT0313-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0313",
+      "level": 2,
+      "name": {
+        "local": "Limonade",
+        "en": "Limonade",
+        "slug": "limonade-ht0313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0313",
+        "level": 2,
+        "name": {
+          "local": "Limonade",
+          "en": "Limonade",
+          "slug": "limonade-ht0313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1130"
+    ],
+    "geo": {
+      "lat": "19.629",
+      "lon": "-72.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0313-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Roucou",
+      "en": "3e Section Roucou",
+      "slug": "3e-section-roucou-ht0313-03"
+    },
+    "code": {
+      "id": "HT0313-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0313",
+      "level": 2,
+      "name": {
+        "local": "Limonade",
+        "en": "Limonade",
+        "slug": "limonade-ht0313"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0313",
+        "level": 2,
+        "name": {
+          "local": "Limonade",
+          "en": "Limonade",
+          "slug": "limonade-ht0313"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1130"
+    ],
+    "geo": {
+      "lat": "19.657",
+      "lon": "-72.097"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

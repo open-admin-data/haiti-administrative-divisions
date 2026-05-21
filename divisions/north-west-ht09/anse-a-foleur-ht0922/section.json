@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0922-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bas de Sainte Anne",
+      "en": "1re Section Bas de Sainte Anne",
+      "slug": "1re-section-bas-de-sainte-anne-ht0922-01"
+    },
+    "code": {
+      "id": "HT0922-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0922",
+      "level": 2,
+      "name": {
+        "local": "Anse-à-Foleur",
+        "en": "Anse-a-Foleur",
+        "slug": "anse-a-foleur-ht0922"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0922",
+        "level": 2,
+        "name": {
+          "local": "Anse-à-Foleur",
+          "en": "Anse-a-Foleur",
+          "slug": "anse-a-foleur-ht0922"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3220"
+    ],
+    "geo": {
+      "lat": "19.835",
+      "lon": "-72.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0922-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Mayance",
+      "en": "2e Section Mayance",
+      "slug": "2e-section-mayance-ht0922-02"
+    },
+    "code": {
+      "id": "HT0922-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0922",
+      "level": 2,
+      "name": {
+        "local": "Anse-à-Foleur",
+        "en": "Anse-a-Foleur",
+        "slug": "anse-a-foleur-ht0922"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0922",
+        "level": 2,
+        "name": {
+          "local": "Anse-à-Foleur",
+          "en": "Anse-a-Foleur",
+          "slug": "anse-a-foleur-ht0922"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3220"
+    ],
+    "geo": {
+      "lat": "19.879",
+      "lon": "-72.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0922-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Cotes de Fer",
+      "en": "3e Section Cotes de Fer",
+      "slug": "3e-section-cotes-de-fer-ht0922-03"
+    },
+    "code": {
+      "id": "HT0922-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0922",
+      "level": 2,
+      "name": {
+        "local": "Anse-à-Foleur",
+        "en": "Anse-a-Foleur",
+        "slug": "anse-a-foleur-ht0922"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0922",
+        "level": 2,
+        "name": {
+          "local": "Anse-à-Foleur",
+          "en": "Anse-a-Foleur",
+          "slug": "anse-a-foleur-ht0922"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3220"
+    ],
+    "geo": {
+      "lat": "19.869",
+      "lon": "-72.594"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

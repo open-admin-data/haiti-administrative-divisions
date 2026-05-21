@@ -1,0 +1,212 @@
+# Nippes — Haiti Administrative Divisions
+
+> 11 communes, 37 communal sections
+> Code: HT10
+> Coordinates: 18.405, -73.308
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Communes
+
+### Anse-à-Veau (Anse-a-Veau)
+
+Code: HT1021, Coordinates: 18.463, -73.318
+Communal Sections: 3
+
+#### 1re Section Baconnois-Grand-Fond
+
+Code: HT1021-01, Postal: HT7530, Coordinates: 18.505, -73.397
+
+#### 2e Section Grande-Rivière-Joly (2e Section Grande-Riviere-Joly)
+
+Code: HT1021-02, Postal: HT7420, Coordinates: 18.463, -73.333
+
+#### 3e Section Saut du Baril
+
+Code: HT1021-03, Postal: HT7420, Coordinates: 18.445, -73.286
+
+### Arnaud
+
+Code: HT1024, Coordinates: 18.448, -73.386
+Communal Sections: 3
+
+#### 1re Section Baconnois-Barreau
+
+Code: HT1024-01, Postal: HT7540, Coordinates: 18.473, -73.397
+
+#### 2e Section Baquet
+
+Code: HT1024-02, Postal: HT7540, Coordinates: 18.441, -73.356
+
+#### 3e Section Arnaud (Morcou)
+
+Code: HT1024-03, Postal: HT7540, Coordinates: 18.424, -73.391
+
+### Baradères (Baraderes)
+
+Code: HT1031, Coordinates: 18.474, -73.672
+Communal Sections: 5
+
+#### 1re Section Gerin ou Mouton
+
+Code: HT1031-01, Postal: HT7520, Coordinates: 18.474, -73.619
+
+#### 2e Section Tête d&#39;Eau (2e Section Tete d&#39;Eau)
+
+Code: HT1031-02, Postal: HT8150, Coordinates: 18.428, -73.726
+
+#### 3e Section Fond Tortue
+
+Code: HT1031-03, Postal: HT7520, Coordinates: 18.458, -73.723
+
+#### 4e Section la Plaine
+
+Code: HT1031-04, Postal: HT7520, Coordinates: 18.472, -73.659
+
+#### 5e Section Rivière Salee (5e Section Riviere Salee)
+
+Code: HT1031-05, Postal: HT7520, Coordinates: 18.515, -73.713
+
+### Fonds des Nègres (Fonds des Negres)
+
+Code: HT1013, Coordinates: 18.386, -73.247
+Communal Sections: 4
+
+#### 1er Section Bouzi
+
+Code: HT1013-01, Postal: HT8311, Coordinates: 18.391, -73.316
+
+#### 2e Section Fond-des-Nègres ou Morne Brice (2e Section Fond-des-Negres ou Morne Brice)
+
+Code: HT1013-02, Postal: HT8313, Coordinates: 18.38, -73.243
+
+#### 3e Section Pemerle
+
+Code: HT1013-03, Postal: HT7412, Coordinates: 18.376, -73.188
+
+#### 4e Section Cocoyers-Ducheine
+
+Code: HT1013-04, Postal: HT8313, Coordinates: 18.387, -73.278
+
+### Grand-Boucan
+
+Code: HT1032, Coordinates: 18.568, -73.647
+Communal Sections: 2
+
+#### 1re Section Grand-Boucan
+
+Code: HT1032-01, Postal: HT7521, Coordinates: 18.571, -73.623
+
+#### 2e Section Eaux Basses
+
+Code: HT1032-02, Postal: HT7340, Coordinates: 18.561, -73.707
+
+### L&#39;Asile
+
+Code: HT1023, Coordinates: 18.394, -73.389
+Communal Sections: 4
+
+#### 1re Section l&#39;Asile ou Nan Paul
+
+Code: HT1023-03, Postal: HT7540, Coordinates: 18.408, -73.428
+
+#### 2e Section Changeux (Quartier de Changeux)
+
+Code: HT1023-02, Postal: HT7540, Coordinates: 18.357, -73.492
+
+#### 3e Section Tournade (Quartier de Changeux)
+
+Code: HT1023-04, Postal: HT7540, Coordinates: 18.392, -73.358
+
+#### 4e Section Morisseau
+
+Code: HT1023-01, Postal: HT7540, Coordinates: 18.361, -73.383
+
+### Miragoâne (Miragoane)
+
+Code: HT1011, Coordinates: 18.341, -73.054
+Communal Sections: 4
+
+#### 1re Section Chalon
+
+Code: HT1011-01, Postal: HT7410, Coordinates: 18.419, -73.081
+
+#### 2e Section Belle Rivière (2e Section Belle Riviere)
+
+Code: HT1011-02, Postal: HT7411, Coordinates: 18.349, -73.065
+
+#### 3e Section Dessources
+
+Code: HT1011-03, Postal: HT9220, Coordinates: 18.297, -73.023
+
+#### 4e Section St-Michel
+
+Code: HT1011-04, Postal: HT7411, Coordinates: 18.378, -73.127
+
+### Paillant
+
+Code: HT1014, Coordinates: 18.417, -73.182
+Communal Sections: 2
+
+#### 1re Section Salagnac
+
+Code: HT1014-01, Postal: HT7412, Coordinates: 18.415, -73.205
+
+#### 2e Section Bezin II
+
+Code: HT1014-02, Postal: HT7412, Coordinates: 18.416, -73.134
+
+### Petit Trou de Nippes
+
+Code: HT1022, Coordinates: 18.453, -73.474
+Communal Sections: 3
+
+#### 1re Section Raymond
+
+Code: HT1022-01, Postal: HT7530, Coordinates: 18.488, -73.473
+
+#### 2e Section Tiby
+
+Code: HT1022-02, Postal: HT7510, Coordinates: 18.481, -73.547
+
+#### 3e Section Liève ou Vigny (3e Section Lieve ou Vigny)
+
+Code: HT1022-03, Postal: HT7540, Coordinates: 18.414, -73.478
+
+### Petite Rivière de Nippes (Petite Riviere de Nippes)
+
+Code: HT1012, Coordinates: 18.449, -73.192
+Communal Sections: 4
+
+#### 1re Section Fond des Lianes
+
+Code: HT1012-01, Postal: HT7420, Coordinates: 18.447, -73.254
+
+#### 2e Section Cholette
+
+Code: HT1012-02, Postal: HT7420, Coordinates: 18.448, -73.233
+
+#### 3e Section Silègue (3e Section Silegue)
+
+Code: HT1012-03, Postal: HT7420, Coordinates: 18.463, -73.195
+
+#### 4e Section Bezin
+
+Code: HT1012-04, Postal: HT7412, Coordinates: 18.459, -73.141
+
+### Plaisance du Sud
+
+Code: HT1025, Coordinates: 18.425, -73.558
+Communal Sections: 3
+
+#### 1re Section Plaisance du Sud (ou ti François)
+
+Code: HT1025-01, Postal: HT7520, Coordinates: 18.44, -73.614
+
+#### 2e Section Anse aux Pins
+
+Code: HT1025-02, Postal: HT7510, Coordinates: 18.443, -73.553
+
+#### 3e Section Vassal Labiche
+
+Code: HT1025-03, Postal: HT7510, Coordinates: 18.405, -73.535
+

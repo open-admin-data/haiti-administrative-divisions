@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0742-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Paricot",
+      "en": "1re Section Paricot",
+      "slug": "1re-section-paricot-ht0742-01"
+    },
+    "code": {
+      "id": "HT0742-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0742",
+      "level": 2,
+      "name": {
+        "local": "Port-à-Piment",
+        "en": "Port-a-Piment",
+        "slug": "port-a-piment-ht0742"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0742",
+        "level": 2,
+        "name": {
+          "local": "Port-à-Piment",
+          "en": "Port-a-Piment",
+          "slug": "port-a-piment-ht0742"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8420"
+    ],
+    "geo": {
+      "lat": "18.268",
+      "lon": "-74.072"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0742-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Balais",
+      "en": "2e Section Balais",
+      "slug": "2e-section-balais-ht0742-02"
+    },
+    "code": {
+      "id": "HT0742-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0742",
+      "level": 2,
+      "name": {
+        "local": "Port-à-Piment",
+        "en": "Port-a-Piment",
+        "slug": "port-a-piment-ht0742"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0742",
+        "level": 2,
+        "name": {
+          "local": "Port-à-Piment",
+          "en": "Port-a-Piment",
+          "slug": "port-a-piment-ht0742"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8511"
+    ],
+    "geo": {
+      "lat": "18.297",
+      "lon": "-74.069"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "id": "HT06",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Centre",
+    "en": "Centre",
+    "slug": "centre-ht06"
+  },
+  "code": {
+    "id": "HT06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 12,
+    "section": 35
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.01",
+    "lon": "-72.016"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,49 @@
+{
+  "id": "HT0232",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Grand Gosier",
+    "en": "Grand Gosier",
+    "slug": "grand-gosier-ht0232"
+  },
+  "code": {
+    "id": "HT0232",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT02",
+    "level": 1,
+    "name": {
+      "local": "Sud-Est",
+      "en": "South-East",
+      "slug": "south-east-ht02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT02",
+      "level": 1,
+      "name": {
+        "local": "Sud-Est",
+        "en": "South-East",
+        "slug": "south-east-ht02"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 1
+  },
+  "zip_codes": [
+    "HT9321"
+  ],
+  "geo": {
+    "lat": "18.255",
+    "lon": "-71.901"
+  },
+  "metadata": {},
+  "source": {}
+}

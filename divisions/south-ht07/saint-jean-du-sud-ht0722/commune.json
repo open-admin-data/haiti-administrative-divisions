@@ -1,0 +1,49 @@
+{
+  "id": "HT0722",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Saint Jean du Sud",
+    "en": "Saint Jean du Sud",
+    "slug": "saint-jean-du-sud-ht0722"
+  },
+  "code": {
+    "id": "HT0722",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT8220"
+  ],
+  "geo": {
+    "lat": "18.072",
+    "lon": "-73.845"
+  },
+  "metadata": {},
+  "source": {}
+}

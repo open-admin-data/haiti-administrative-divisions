@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0311-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bande du Nord",
+      "en": "1re Section Bande du Nord",
+      "slug": "1re-section-bande-du-nord-ht0311-01"
+    },
+    "code": {
+      "id": "HT0311-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0311",
+      "level": 2,
+      "name": {
+        "local": "Cap-Haïtien",
+        "en": "Cap-Haitien",
+        "slug": "cap-haitien-ht0311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0311",
+        "level": 2,
+        "name": {
+          "local": "Cap-Haïtien",
+          "en": "Cap-Haitien",
+          "slug": "cap-haitien-ht0311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1110"
+    ],
+    "geo": {
+      "lat": "19.769",
+      "lon": "-72.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0311-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Haut du Cap",
+      "en": "2e Section Haut du Cap",
+      "slug": "2e-section-haut-du-cap-ht0311-02"
+    },
+    "code": {
+      "id": "HT0311-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0311",
+      "level": 2,
+      "name": {
+        "local": "Cap-Haïtien",
+        "en": "Cap-Haitien",
+        "slug": "cap-haitien-ht0311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0311",
+        "level": 2,
+        "name": {
+          "local": "Cap-Haïtien",
+          "en": "Cap-Haitien",
+          "slug": "cap-haitien-ht0311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1110"
+    ],
+    "geo": {
+      "lat": "19.738",
+      "lon": "-72.231"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0311-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Petit Anse",
+      "en": "3e Section Petit Anse",
+      "slug": "3e-section-petit-anse-ht0311-03"
+    },
+    "code": {
+      "id": "HT0311-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0311",
+      "level": 2,
+      "name": {
+        "local": "Cap-Haïtien",
+        "en": "Cap-Haitien",
+        "slug": "cap-haitien-ht0311"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0311",
+        "level": 2,
+        "name": {
+          "local": "Cap-Haïtien",
+          "en": "Cap-Haitien",
+          "slug": "cap-haitien-ht0311"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1110"
+    ],
+    "geo": {
+      "lat": "19.734",
+      "lon": "-72.189"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

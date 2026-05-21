@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0233-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Thiotte",
+      "en": "1re Section Thiotte",
+      "slug": "1re-section-thiotte-ht0233-01"
+    },
+    "code": {
+      "id": "HT0233-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0233",
+      "level": 2,
+      "name": {
+        "local": "Thiotte",
+        "en": "Thiotte",
+        "slug": "thiotte-ht0233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0233",
+        "level": 2,
+        "name": {
+          "local": "Thiotte",
+          "en": "Thiotte",
+          "slug": "thiotte-ht0233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9330"
+    ],
+    "geo": {
+      "lat": "18.251",
+      "lon": "-71.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0233-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Pot de Chambre",
+      "en": "2e Section Pot de Chambre",
+      "slug": "2e-section-pot-de-chambre-ht0233-02"
+    },
+    "code": {
+      "id": "HT0233-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0233",
+      "level": 2,
+      "name": {
+        "local": "Thiotte",
+        "en": "Thiotte",
+        "slug": "thiotte-ht0233"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0233",
+        "level": 2,
+        "name": {
+          "local": "Thiotte",
+          "en": "Thiotte",
+          "slug": "thiotte-ht0233"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9320"
+    ],
+    "geo": {
+      "lat": "18.18",
+      "lon": "-71.871"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "HT0512",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Ennery",
+    "en": "Ennery",
+    "slug": "ennery-ht0512"
+  },
+  "code": {
+    "id": "HT0512",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT4120"
+  ],
+  "geo": {
+    "lat": "19.49",
+    "lon": "-72.475"
+  },
+  "metadata": {},
+  "source": {}
+}

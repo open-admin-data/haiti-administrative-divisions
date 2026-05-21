@@ -1,0 +1,49 @@
+{
+  "id": "HT0343",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Ranquitte",
+    "en": "Ranquitte",
+    "slug": "ranquitte-ht0343"
+  },
+  "code": {
+    "id": "HT0343",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT1430"
+  ],
+  "geo": {
+    "lat": "19.404",
+    "lon": "-72.061"
+  },
+  "metadata": {},
+  "source": {}
+}

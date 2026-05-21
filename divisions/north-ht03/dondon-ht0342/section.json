@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0342-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Brostage",
+      "en": "1re Section Brostage",
+      "slug": "1re-section-brostage-ht0342-01"
+    },
+    "code": {
+      "id": "HT0342-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0342",
+      "level": 2,
+      "name": {
+        "local": "Dondon",
+        "en": "Dondon",
+        "slug": "dondon-ht0342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0342",
+        "level": 2,
+        "name": {
+          "local": "Dondon",
+          "en": "Dondon",
+          "slug": "dondon-ht0342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1420"
+    ],
+    "geo": {
+      "lat": "19.555",
+      "lon": "-72.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0342-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bassin Caïman",
+      "en": "2e Section Bassin Caiman",
+      "slug": "2e-section-bassin-caiman-ht0342-02"
+    },
+    "code": {
+      "id": "HT0342-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0342",
+      "level": 2,
+      "name": {
+        "local": "Dondon",
+        "en": "Dondon",
+        "slug": "dondon-ht0342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0342",
+        "level": 2,
+        "name": {
+          "local": "Dondon",
+          "en": "Dondon",
+          "slug": "dondon-ht0342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1420"
+    ],
+    "geo": {
+      "lat": "19.505",
+      "lon": "-72.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0342-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Matador",
+      "en": "3e Section Matador",
+      "slug": "3e-section-matador-ht0342-03"
+    },
+    "code": {
+      "id": "HT0342-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0342",
+      "level": 2,
+      "name": {
+        "local": "Dondon",
+        "en": "Dondon",
+        "slug": "dondon-ht0342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0342",
+        "level": 2,
+        "name": {
+          "local": "Dondon",
+          "en": "Dondon",
+          "slug": "dondon-ht0342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1420"
+    ],
+    "geo": {
+      "lat": "19.485",
+      "lon": "-72.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0342-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Laguille",
+      "en": "4e Section Laguille",
+      "slug": "4e-section-laguille-ht0342-04"
+    },
+    "code": {
+      "id": "HT0342-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0342",
+      "level": 2,
+      "name": {
+        "local": "Dondon",
+        "en": "Dondon",
+        "slug": "dondon-ht0342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0342",
+        "level": 2,
+        "name": {
+          "local": "Dondon",
+          "en": "Dondon",
+          "slug": "dondon-ht0342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1420"
+    ],
+    "geo": {
+      "lat": "19.537",
+      "lon": "-72.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0342-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Haut du Trou",
+      "en": "5e Section Haut du Trou",
+      "slug": "5e-section-haut-du-trou-ht0342-05"
+    },
+    "code": {
+      "id": "HT0342-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0342",
+      "level": 2,
+      "name": {
+        "local": "Dondon",
+        "en": "Dondon",
+        "slug": "dondon-ht0342"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0342",
+        "level": 2,
+        "name": {
+          "local": "Dondon",
+          "en": "Dondon",
+          "slug": "dondon-ht0342"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4510"
+    ],
+    "geo": {
+      "lat": "19.534",
+      "lon": "-72.308"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

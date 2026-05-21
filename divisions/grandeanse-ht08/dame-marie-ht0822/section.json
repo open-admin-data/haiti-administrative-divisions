@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0822-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bariadelle",
+      "en": "1re Section Bariadelle",
+      "slug": "1re-section-bariadelle-ht0822-01"
+    },
+    "code": {
+      "id": "HT0822-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0822",
+      "level": 2,
+      "name": {
+        "local": "Dame Marie",
+        "en": "Dame Marie",
+        "slug": "dame-marie-ht0822"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0822",
+        "level": 2,
+        "name": {
+          "local": "Dame Marie",
+          "en": "Dame Marie",
+          "slug": "dame-marie-ht0822"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7220"
+    ],
+    "geo": {
+      "lat": "18.528",
+      "lon": "-74.424"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0822-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Dallier",
+      "en": "2e Section Dallier",
+      "slug": "2e-section-dallier-ht0822-02"
+    },
+    "code": {
+      "id": "HT0822-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0822",
+      "level": 2,
+      "name": {
+        "local": "Dame Marie",
+        "en": "Dame Marie",
+        "slug": "dame-marie-ht0822"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0822",
+        "level": 2,
+        "name": {
+          "local": "Dame Marie",
+          "en": "Dame Marie",
+          "slug": "dame-marie-ht0822"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7210"
+    ],
+    "geo": {
+      "lat": "18.515",
+      "lon": "-74.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0822-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Desormeau",
+      "en": "3e Section Desormeau",
+      "slug": "3e-section-desormeau-ht0822-03"
+    },
+    "code": {
+      "id": "HT0822-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0822",
+      "level": 2,
+      "name": {
+        "local": "Dame Marie",
+        "en": "Dame Marie",
+        "slug": "dame-marie-ht0822"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0822",
+        "level": 2,
+        "name": {
+          "local": "Dame Marie",
+          "en": "Dame Marie",
+          "slug": "dame-marie-ht0822"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7220"
+    ],
+    "geo": {
+      "lat": "18.544",
+      "lon": "-74.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0822-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Petite Rivière",
+      "en": "4e Section Petite Riviere",
+      "slug": "4e-section-petite-riviere-ht0822-04"
+    },
+    "code": {
+      "id": "HT0822-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0822",
+      "level": 2,
+      "name": {
+        "local": "Dame Marie",
+        "en": "Dame Marie",
+        "slug": "dame-marie-ht0822"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0822",
+        "level": 2,
+        "name": {
+          "local": "Dame Marie",
+          "en": "Dame Marie",
+          "slug": "dame-marie-ht0822"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7221"
+    ],
+    "geo": {
+      "lat": "18.612",
+      "lon": "-74.401"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0822-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Baliverne",
+      "en": "5e Section Baliverne",
+      "slug": "5e-section-baliverne-ht0822-05"
+    },
+    "code": {
+      "id": "HT0822-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0822",
+      "level": 2,
+      "name": {
+        "local": "Dame Marie",
+        "en": "Dame Marie",
+        "slug": "dame-marie-ht0822"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0822",
+        "level": 2,
+        "name": {
+          "local": "Dame Marie",
+          "en": "Dame Marie",
+          "slug": "dame-marie-ht0822"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7220"
+    ],
+    "geo": {
+      "lat": "18.567",
+      "lon": "-74.378"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

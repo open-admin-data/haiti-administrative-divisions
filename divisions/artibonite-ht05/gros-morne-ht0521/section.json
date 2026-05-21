@@ -1,0 +1,450 @@
+[
+  {
+    "id": "HT0521-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Boucan Richard",
+      "en": "1re Section Boucan Richard",
+      "slug": "1re-section-boucan-richard-ht0521-01"
+    },
+    "code": {
+      "id": "HT0521-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0521",
+      "level": 2,
+      "name": {
+        "local": "Gros Morne",
+        "en": "Gros Morne",
+        "slug": "gros-morne-ht0521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0521",
+        "level": 2,
+        "name": {
+          "local": "Gros Morne",
+          "en": "Gros Morne",
+          "slug": "gros-morne-ht0521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.664",
+      "lon": "-72.613"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0521-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Rivière Mancelle",
+      "en": "2e Section Riviere Mancelle",
+      "slug": "2e-section-riviere-mancelle-ht0521-02"
+    },
+    "code": {
+      "id": "HT0521-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0521",
+      "level": 2,
+      "name": {
+        "local": "Gros Morne",
+        "en": "Gros Morne",
+        "slug": "gros-morne-ht0521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0521",
+        "level": 2,
+        "name": {
+          "local": "Gros Morne",
+          "en": "Gros Morne",
+          "slug": "gros-morne-ht0521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4210"
+    ],
+    "geo": {
+      "lat": "19.711",
+      "lon": "-72.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0521-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Rivière Blanche",
+      "en": "3e Section Riviere Blanche",
+      "slug": "3e-section-riviere-blanche-ht0521-03"
+    },
+    "code": {
+      "id": "HT0521-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0521",
+      "level": 2,
+      "name": {
+        "local": "Gros Morne",
+        "en": "Gros Morne",
+        "slug": "gros-morne-ht0521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0521",
+        "level": 2,
+        "name": {
+          "local": "Gros Morne",
+          "en": "Gros Morne",
+          "slug": "gros-morne-ht0521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4210"
+    ],
+    "geo": {
+      "lat": "19.713",
+      "lon": "-72.677"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0521-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section l'Acul",
+      "en": "4e Section l'Acul",
+      "slug": "4e-section-lacul-ht0521-04"
+    },
+    "code": {
+      "id": "HT0521-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0521",
+      "level": 2,
+      "name": {
+        "local": "Gros Morne",
+        "en": "Gros Morne",
+        "slug": "gros-morne-ht0521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0521",
+        "level": 2,
+        "name": {
+          "local": "Gros Morne",
+          "en": "Gros Morne",
+          "slug": "gros-morne-ht0521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4210"
+    ],
+    "geo": {
+      "lat": "19.752",
+      "lon": "-72.692"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0521-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Pendu",
+      "en": "5e Section Pendu",
+      "slug": "5e-section-pendu-ht0521-05"
+    },
+    "code": {
+      "id": "HT0521-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0521",
+      "level": 2,
+      "name": {
+        "local": "Gros Morne",
+        "en": "Gros Morne",
+        "slug": "gros-morne-ht0521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0521",
+        "level": 2,
+        "name": {
+          "local": "Gros Morne",
+          "en": "Gros Morne",
+          "slug": "gros-morne-ht0521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3212"
+    ],
+    "geo": {
+      "lat": "19.782",
+      "lon": "-72.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0521-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Savane Carree",
+      "en": "6e Section Savane Carree",
+      "slug": "6e-section-savane-carree-ht0521-06"
+    },
+    "code": {
+      "id": "HT0521-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0521",
+      "level": 2,
+      "name": {
+        "local": "Gros Morne",
+        "en": "Gros Morne",
+        "slug": "gros-morne-ht0521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0521",
+        "level": 2,
+        "name": {
+          "local": "Gros Morne",
+          "en": "Gros Morne",
+          "slug": "gros-morne-ht0521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4210"
+    ],
+    "geo": {
+      "lat": "19.729",
+      "lon": "-72.775"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0521-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Moulin",
+      "en": "7e Section Moulin",
+      "slug": "7e-section-moulin-ht0521-07"
+    },
+    "code": {
+      "id": "HT0521-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0521",
+      "level": 2,
+      "name": {
+        "local": "Gros Morne",
+        "en": "Gros Morne",
+        "slug": "gros-morne-ht0521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0521",
+        "level": 2,
+        "name": {
+          "local": "Gros Morne",
+          "en": "Gros Morne",
+          "slug": "gros-morne-ht0521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4220"
+    ],
+    "geo": {
+      "lat": "19.652",
+      "lon": "-72.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0521-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Ravine Gros Morne",
+      "en": "8e Section Ravine Gros Morne",
+      "slug": "8e-section-ravine-gros-morne-ht0521-08"
+    },
+    "code": {
+      "id": "HT0521-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0521",
+      "level": 2,
+      "name": {
+        "local": "Gros Morne",
+        "en": "Gros Morne",
+        "slug": "gros-morne-ht0521"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0521",
+        "level": 2,
+        "name": {
+          "local": "Gros Morne",
+          "en": "Gros Morne",
+          "slug": "gros-morne-ht0521"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4210"
+    ],
+    "geo": {
+      "lat": "19.635",
+      "lon": "-72.659"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

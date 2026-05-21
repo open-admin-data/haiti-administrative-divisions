@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0443-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Sans Souci",
+      "en": "1re Section Sans Souci",
+      "slug": "1re-section-sans-souci-ht0443-01"
+    },
+    "code": {
+      "id": "HT0443-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0443",
+      "level": 2,
+      "name": {
+        "local": "Mombin Crochu",
+        "en": "Mombin Crochu",
+        "slug": "mombin-crochu-ht0443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0443",
+        "level": 2,
+        "name": {
+          "local": "Mombin Crochu",
+          "en": "Mombin Crochu",
+          "slug": "mombin-crochu-ht0443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2430"
+    ],
+    "geo": {
+      "lat": "19.362",
+      "lon": "-71.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0443-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bois Laurence",
+      "en": "2e Section Bois Laurence",
+      "slug": "2e-section-bois-laurence-ht0443-02"
+    },
+    "code": {
+      "id": "HT0443-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0443",
+      "level": 2,
+      "name": {
+        "local": "Mombin Crochu",
+        "en": "Mombin Crochu",
+        "slug": "mombin-crochu-ht0443"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0443",
+        "level": 2,
+        "name": {
+          "local": "Mombin Crochu",
+          "en": "Mombin Crochu",
+          "slug": "mombin-crochu-ht0443"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2431"
+    ],
+    "geo": {
+      "lat": "19.327",
+      "lon": "-71.862"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

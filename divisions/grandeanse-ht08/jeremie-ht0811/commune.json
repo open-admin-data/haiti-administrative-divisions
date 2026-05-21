@@ -1,0 +1,49 @@
+{
+  "id": "HT0811",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Jérémie",
+    "en": "Jeremie",
+    "slug": "jeremie-ht0811"
+  },
+  "code": {
+    "id": "HT0811",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT08",
+    "level": 1,
+    "name": {
+      "local": "Grande'Anse",
+      "en": "Grande'Anse",
+      "slug": "grandeanse-ht08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT08",
+      "level": 1,
+      "name": {
+        "local": "Grande'Anse",
+        "en": "Grande'Anse",
+        "slug": "grandeanse-ht08"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 9
+  },
+  "zip_codes": [
+    "HT7112"
+  ],
+  "geo": {
+    "lat": "18.534",
+    "lon": "-74.156"
+  },
+  "metadata": {},
+  "source": {}
+}

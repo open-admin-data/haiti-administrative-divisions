@@ -1,0 +1,49 @@
+{
+  "id": "HT0822",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Dame Marie",
+    "en": "Dame Marie",
+    "slug": "dame-marie-ht0822"
+  },
+  "code": {
+    "id": "HT0822",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT08",
+    "level": 1,
+    "name": {
+      "local": "Grande'Anse",
+      "en": "Grande'Anse",
+      "slug": "grandeanse-ht08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT08",
+      "level": 1,
+      "name": {
+        "local": "Grande'Anse",
+        "en": "Grande'Anse",
+        "slug": "grandeanse-ht08"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 5
+  },
+  "zip_codes": [
+    "HT7220"
+  ],
+  "geo": {
+    "lat": "18.565",
+    "lon": "-74.381"
+  },
+  "metadata": {},
+  "source": {}
+}

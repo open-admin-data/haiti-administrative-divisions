@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0331-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Grand Gilles",
+      "en": "1re Section Grand Gilles",
+      "slug": "1re-section-grand-gilles-ht0331-01"
+    },
+    "code": {
+      "id": "HT0331-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0331",
+      "level": 2,
+      "name": {
+        "local": "Grande Riviere Du Nord",
+        "en": "Grande Riviere Du Nord",
+        "slug": "grande-riviere-du-nord-ht0331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0331",
+        "level": 2,
+        "name": {
+          "local": "Grande Riviere Du Nord",
+          "en": "Grande Riviere Du Nord",
+          "slug": "grande-riviere-du-nord-ht0331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1230"
+    ],
+    "geo": {
+      "lat": "19.595",
+      "lon": "-72.185"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0331-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Solon",
+      "en": "2e Section Solon",
+      "slug": "2e-section-solon-ht0331-02"
+    },
+    "code": {
+      "id": "HT0331-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0331",
+      "level": 2,
+      "name": {
+        "local": "Grande Riviere Du Nord",
+        "en": "Grande Riviere Du Nord",
+        "slug": "grande-riviere-du-nord-ht0331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0331",
+        "level": 2,
+        "name": {
+          "local": "Grande Riviere Du Nord",
+          "en": "Grande Riviere Du Nord",
+          "slug": "grande-riviere-du-nord-ht0331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2320"
+    ],
+    "geo": {
+      "lat": "19.574",
+      "lon": "-72.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0331-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Caracol",
+      "en": "3e Section Caracol",
+      "slug": "3e-section-caracol-ht0331-03"
+    },
+    "code": {
+      "id": "HT0331-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0331",
+      "level": 2,
+      "name": {
+        "local": "Grande Riviere Du Nord",
+        "en": "Grande Riviere Du Nord",
+        "slug": "grande-riviere-du-nord-ht0331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0331",
+        "level": 2,
+        "name": {
+          "local": "Grande Riviere Du Nord",
+          "en": "Grande Riviere Du Nord",
+          "slug": "grande-riviere-du-nord-ht0331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2320"
+    ],
+    "geo": {
+      "lat": "19.531",
+      "lon": "-72.117"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0331-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Gambade",
+      "en": "4e Section Gambade",
+      "slug": "4e-section-gambade-ht0331-04"
+    },
+    "code": {
+      "id": "HT0331-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0331",
+      "level": 2,
+      "name": {
+        "local": "Grande Riviere Du Nord",
+        "en": "Grande Riviere Du Nord",
+        "slug": "grande-riviere-du-nord-ht0331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0331",
+        "level": 2,
+        "name": {
+          "local": "Grande Riviere Du Nord",
+          "en": "Grande Riviere Du Nord",
+          "slug": "grande-riviere-du-nord-ht0331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2320"
+    ],
+    "geo": {
+      "lat": "19.524",
+      "lon": "-72.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0331-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Jolitrou",
+      "en": "5e Section Jolitrou",
+      "slug": "5e-section-jolitrou-ht0331-05"
+    },
+    "code": {
+      "id": "HT0331-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0331",
+      "level": 2,
+      "name": {
+        "local": "Grande Riviere Du Nord",
+        "en": "Grande Riviere Du Nord",
+        "slug": "grande-riviere-du-nord-ht0331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0331",
+        "level": 2,
+        "name": {
+          "local": "Grande Riviere Du Nord",
+          "en": "Grande Riviere Du Nord",
+          "slug": "grande-riviere-du-nord-ht0331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1420"
+    ],
+    "geo": {
+      "lat": "19.537",
+      "lon": "-72.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0331-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Cormiers",
+      "en": "6e Section Cormiers",
+      "slug": "6e-section-cormiers-ht0331-06"
+    },
+    "code": {
+      "id": "HT0331-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0331",
+      "level": 2,
+      "name": {
+        "local": "Grande Riviere Du Nord",
+        "en": "Grande Riviere Du Nord",
+        "slug": "grande-riviere-du-nord-ht0331"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0331",
+        "level": 2,
+        "name": {
+          "local": "Grande Riviere Du Nord",
+          "en": "Grande Riviere Du Nord",
+          "slug": "grande-riviere-du-nord-ht0331"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1230"
+    ],
+    "geo": {
+      "lat": "19.563",
+      "lon": "-72.194"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

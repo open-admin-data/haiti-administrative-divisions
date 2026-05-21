@@ -1,0 +1,49 @@
+{
+  "id": "HT0312",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Quartier Morin",
+    "en": "Quartier Morin",
+    "slug": "quartier-morin-ht0312"
+  },
+  "code": {
+    "id": "HT0312",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT1120"
+  ],
+  "geo": {
+    "lat": "19.677",
+    "lon": "-72.166"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0142-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Boucassin",
+      "en": "1re Section Boucassin",
+      "slug": "1re-section-boucassin-ht0142-01"
+    },
+    "code": {
+      "id": "HT0142-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0142",
+      "level": 2,
+      "name": {
+        "local": "Cabaret",
+        "en": "Cabaret",
+        "slug": "cabaret-ht0142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0142",
+        "level": 2,
+        "name": {
+          "local": "Cabaret",
+          "en": "Cabaret",
+          "slug": "cabaret-ht0142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6420"
+    ],
+    "geo": {
+      "lat": "18.742",
+      "lon": "-72.412"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0142-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Boucassin",
+      "en": "2e Section Boucassin",
+      "slug": "2e-section-boucassin-ht0142-02"
+    },
+    "code": {
+      "id": "HT0142-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0142",
+      "level": 2,
+      "name": {
+        "local": "Cabaret",
+        "en": "Cabaret",
+        "slug": "cabaret-ht0142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0142",
+        "level": 2,
+        "name": {
+          "local": "Cabaret",
+          "en": "Cabaret",
+          "slug": "cabaret-ht0142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6420"
+    ],
+    "geo": {
+      "lat": "18.757",
+      "lon": "-72.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0142-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Source Matelas",
+      "en": "3e Section Source Matelas",
+      "slug": "3e-section-source-matelas-ht0142-03"
+    },
+    "code": {
+      "id": "HT0142-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0142",
+      "level": 2,
+      "name": {
+        "local": "Cabaret",
+        "en": "Cabaret",
+        "slug": "cabaret-ht0142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0142",
+        "level": 2,
+        "name": {
+          "local": "Cabaret",
+          "en": "Cabaret",
+          "slug": "cabaret-ht0142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6420"
+    ],
+    "geo": {
+      "lat": "18.717",
+      "lon": "-72.366"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0142-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Fonds des Blancs (Casale)",
+      "en": "4e Section Fonds des Blancs (Casale)",
+      "slug": "4e-section-fonds-des-blancs-casale-ht0142-04"
+    },
+    "code": {
+      "id": "HT0142-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0142",
+      "level": 2,
+      "name": {
+        "local": "Cabaret",
+        "en": "Cabaret",
+        "slug": "cabaret-ht0142"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0142",
+        "level": 2,
+        "name": {
+          "local": "Cabaret",
+          "en": "Cabaret",
+          "slug": "cabaret-ht0142"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6421"
+    ],
+    "geo": {
+      "lat": "18.809",
+      "lon": "-72.394"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0623-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Petite Montagne",
+      "en": "1re Section Petite Montagne",
+      "slug": "1re-section-petite-montagne-ht0623-01"
+    },
+    "code": {
+      "id": "HT0623-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0623",
+      "level": 2,
+      "name": {
+        "local": "Boucan Carré",
+        "en": "Boucan Carre",
+        "slug": "boucan-carre-ht0623"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0623",
+        "level": 2,
+        "name": {
+          "local": "Boucan Carré",
+          "en": "Boucan Carre",
+          "slug": "boucan-carre-ht0623"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5120"
+    ],
+    "geo": {
+      "lat": "19.024",
+      "lon": "-72.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0623-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Boucan Carre",
+      "en": "2e Section Boucan Carre",
+      "slug": "2e-section-boucan-carre-ht0623-02"
+    },
+    "code": {
+      "id": "HT0623-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0623",
+      "level": 2,
+      "name": {
+        "local": "Boucan Carré",
+        "en": "Boucan Carre",
+        "slug": "boucan-carre-ht0623"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0623",
+        "level": 2,
+        "name": {
+          "local": "Boucan Carré",
+          "en": "Boucan Carre",
+          "slug": "boucan-carre-ht0623"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5210"
+    ],
+    "geo": {
+      "lat": "18.918",
+      "lon": "-72.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0623-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section des Bayes",
+      "en": "3e Section des Bayes",
+      "slug": "3e-section-des-bayes-ht0623-03"
+    },
+    "code": {
+      "id": "HT0623-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0623",
+      "level": 2,
+      "name": {
+        "local": "Boucan Carré",
+        "en": "Boucan Carre",
+        "slug": "boucan-carre-ht0623"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0623",
+        "level": 2,
+        "name": {
+          "local": "Boucan Carré",
+          "en": "Boucan Carre",
+          "slug": "boucan-carre-ht0623"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5230"
+    ],
+    "geo": {
+      "lat": "18.933",
+      "lon": "-72.09"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0312-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Basse Plaine",
+      "en": "1re Section Basse Plaine",
+      "slug": "1re-section-basse-plaine-ht0312-01"
+    },
+    "code": {
+      "id": "HT0312-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0312",
+      "level": 2,
+      "name": {
+        "local": "Quartier Morin",
+        "en": "Quartier Morin",
+        "slug": "quartier-morin-ht0312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0312",
+        "level": 2,
+        "name": {
+          "local": "Quartier Morin",
+          "en": "Quartier Morin",
+          "slug": "quartier-morin-ht0312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1120"
+    ],
+    "geo": {
+      "lat": "19.721",
+      "lon": "-72.161"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0312-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Morne Pele",
+      "en": "2e Section Morne Pele",
+      "slug": "2e-section-morne-pele-ht0312-02"
+    },
+    "code": {
+      "id": "HT0312-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0312",
+      "level": 2,
+      "name": {
+        "local": "Quartier Morin",
+        "en": "Quartier Morin",
+        "slug": "quartier-morin-ht0312"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0312",
+        "level": 2,
+        "name": {
+          "local": "Quartier Morin",
+          "en": "Quartier Morin",
+          "slug": "quartier-morin-ht0312"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1231"
+    ],
+    "geo": {
+      "lat": "19.647",
+      "lon": "-72.179"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

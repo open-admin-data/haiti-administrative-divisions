@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0621-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Gascogne",
+      "en": "1re Section Gascogne",
+      "slug": "1re-section-gascogne-ht0621-01"
+    },
+    "code": {
+      "id": "HT0621-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0621",
+      "level": 2,
+      "name": {
+        "local": "Mirebalais",
+        "en": "Mirebalais",
+        "slug": "mirebalais-ht0621"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0621",
+        "level": 2,
+        "name": {
+          "local": "Mirebalais",
+          "en": "Mirebalais",
+          "slug": "mirebalais-ht0621"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5210"
+    ],
+    "geo": {
+      "lat": "18.768",
+      "lon": "-72.034"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0621-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Sarazin",
+      "en": "2e Section Sarazin",
+      "slug": "2e-section-sarazin-ht0621-02"
+    },
+    "code": {
+      "id": "HT0621-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0621",
+      "level": 2,
+      "name": {
+        "local": "Mirebalais",
+        "en": "Mirebalais",
+        "slug": "mirebalais-ht0621"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0621",
+        "level": 2,
+        "name": {
+          "local": "Mirebalais",
+          "en": "Mirebalais",
+          "slug": "mirebalais-ht0621"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5210"
+    ],
+    "geo": {
+      "lat": "18.831",
+      "lon": "-72.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0621-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Grand Boucan",
+      "en": "3e Section Grand Boucan",
+      "slug": "3e-section-grand-boucan-ht0621-03"
+    },
+    "code": {
+      "id": "HT0621-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0621",
+      "level": 2,
+      "name": {
+        "local": "Mirebalais",
+        "en": "Mirebalais",
+        "slug": "mirebalais-ht0621"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0621",
+        "level": 2,
+        "name": {
+          "local": "Mirebalais",
+          "en": "Mirebalais",
+          "slug": "mirebalais-ht0621"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5210"
+    ],
+    "geo": {
+      "lat": "18.779",
+      "lon": "-72.151"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0621-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Crête Brûlee",
+      "en": "4e Section Crete Brûlee",
+      "slug": "4e-section-crete-brlee-ht0621-04"
+    },
+    "code": {
+      "id": "HT0621-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0621",
+      "level": 2,
+      "name": {
+        "local": "Mirebalais",
+        "en": "Mirebalais",
+        "slug": "mirebalais-ht0621"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0621",
+        "level": 2,
+        "name": {
+          "local": "Mirebalais",
+          "en": "Mirebalais",
+          "slug": "mirebalais-ht0621"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5210"
+    ],
+    "geo": {
+      "lat": "18.766",
+      "lon": "-72.102"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

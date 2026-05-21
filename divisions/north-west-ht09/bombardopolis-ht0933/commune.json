@@ -1,0 +1,49 @@
+{
+  "id": "HT0933",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Bombardopolis",
+    "en": "Bombardopolis",
+    "slug": "bombardopolis-ht0933"
+  },
+  "code": {
+    "id": "HT0933",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT09",
+    "level": 1,
+    "name": {
+      "local": "Nord-Ouest",
+      "en": "North-West",
+      "slug": "north-west-ht09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT3320"
+  ],
+  "geo": {
+    "lat": "19.697",
+    "lon": "-73.347"
+  },
+  "metadata": {},
+  "source": {}
+}

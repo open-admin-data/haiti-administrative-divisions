@@ -1,0 +1,49 @@
+{
+  "id": "HT0531",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Saint-Marc",
+    "en": "Saint-Marc",
+    "slug": "saint-marc-ht0531"
+  },
+  "code": {
+    "id": "HT0531",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 6
+  },
+  "zip_codes": [
+    "HT4310"
+  ],
+  "geo": {
+    "lat": "19.102",
+    "lon": "-72.629"
+  },
+  "metadata": {},
+  "source": {}
+}

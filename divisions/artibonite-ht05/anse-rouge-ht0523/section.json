@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0523-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section l'Arbre",
+      "en": "1re Section l'Arbre",
+      "slug": "1re-section-larbre-ht0523-01"
+    },
+    "code": {
+      "id": "HT0523-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0523",
+      "level": 2,
+      "name": {
+        "local": "Anse Rouge",
+        "en": "Anse Rouge",
+        "slug": "anse-rouge-ht0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0523",
+        "level": 2,
+        "name": {
+          "local": "Anse Rouge",
+          "en": "Anse Rouge",
+          "slug": "anse-rouge-ht0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4230"
+    ],
+    "geo": {
+      "lat": "19.669",
+      "lon": "-73.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0523-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Sources Chaudes",
+      "en": "2e Section Sources Chaudes",
+      "slug": "2e-section-sources-chaudes-ht0523-02"
+    },
+    "code": {
+      "id": "HT0523-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0523",
+      "level": 2,
+      "name": {
+        "local": "Anse Rouge",
+        "en": "Anse Rouge",
+        "slug": "anse-rouge-ht0523"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0523",
+        "level": 2,
+        "name": {
+          "local": "Anse Rouge",
+          "en": "Anse Rouge",
+          "slug": "anse-rouge-ht0523"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4230"
+    ],
+    "geo": {
+      "lat": "19.588",
+      "lon": "-72.902"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

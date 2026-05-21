@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0633-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section de Savanette (Colombier)",
+      "en": "1re Section de Savanette (Colombier)",
+      "slug": "1re-section-de-savanette-colombier-ht0633-01"
+    },
+    "code": {
+      "id": "HT0633-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0633",
+      "level": 2,
+      "name": {
+        "local": "Savanette",
+        "en": "Savanette",
+        "slug": "savanette-ht0633"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0633",
+        "level": 2,
+        "name": {
+          "local": "Savanette",
+          "en": "Savanette",
+          "slug": "savanette-ht0633"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5310"
+    ],
+    "geo": {
+      "lat": "18.751",
+      "lon": "-71.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0633-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section la Haye",
+      "en": "2e Section la Haye",
+      "slug": "2e-section-la-haye-ht0633-02"
+    },
+    "code": {
+      "id": "HT0633-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0633",
+      "level": 2,
+      "name": {
+        "local": "Savanette",
+        "en": "Savanette",
+        "slug": "savanette-ht0633"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0633",
+        "level": 2,
+        "name": {
+          "local": "Savanette",
+          "en": "Savanette",
+          "slug": "savanette-ht0633"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5330"
+    ],
+    "geo": {
+      "lat": "18.74",
+      "lon": "-71.803"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

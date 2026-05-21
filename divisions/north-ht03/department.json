@@ -1,0 +1,30 @@
+{
+  "id": "HT03",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Nord",
+    "en": "North",
+    "slug": "north-ht03"
+  },
+  "code": {
+    "id": "HT03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 19,
+    "section": 82
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.567",
+    "lon": "-72.218"
+  },
+  "metadata": {},
+  "source": {}
+}

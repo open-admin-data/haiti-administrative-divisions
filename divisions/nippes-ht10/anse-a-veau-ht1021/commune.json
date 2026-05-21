@@ -1,0 +1,49 @@
+{
+  "id": "HT1021",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Anse-à-Veau",
+    "en": "Anse-a-Veau",
+    "slug": "anse-a-veau-ht1021"
+  },
+  "code": {
+    "id": "HT1021",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT10",
+    "level": 1,
+    "name": {
+      "local": "Nippes",
+      "en": "Nippes",
+      "slug": "nippes-ht10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT7420"
+  ],
+  "geo": {
+    "lat": "18.463",
+    "lon": "-73.318"
+  },
+  "metadata": {},
+  "source": {}
+}

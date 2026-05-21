@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0533-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Martineau",
+      "en": "1re Section Martineau",
+      "slug": "1re-section-martineau-ht0533-01"
+    },
+    "code": {
+      "id": "HT0533-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0533",
+      "level": 2,
+      "name": {
+        "local": "La Chapelle",
+        "en": "La Chapelle",
+        "slug": "la-chapelle-ht0533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0533",
+        "level": 2,
+        "name": {
+          "local": "La Chapelle",
+          "en": "La Chapelle",
+          "slug": "la-chapelle-ht0533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6421"
+    ],
+    "geo": {
+      "lat": "18.897",
+      "lon": "-72.304"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0533-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bossous",
+      "en": "2e Section Bossous",
+      "slug": "2e-section-bossous-ht0533-02"
+    },
+    "code": {
+      "id": "HT0533-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0533",
+      "level": 2,
+      "name": {
+        "local": "La Chapelle",
+        "en": "La Chapelle",
+        "slug": "la-chapelle-ht0533"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0533",
+        "level": 2,
+        "name": {
+          "local": "La Chapelle",
+          "en": "La Chapelle",
+          "slug": "la-chapelle-ht0533"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4321"
+    ],
+    "geo": {
+      "lat": "18.932",
+      "lon": "-72.369"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

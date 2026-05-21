@@ -1,0 +1,49 @@
+{
+  "id": "HT0413",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Perches",
+    "en": "Perches",
+    "slug": "perches-ht0413"
+  },
+  "code": {
+    "id": "HT0413",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT04",
+    "level": 1,
+    "name": {
+      "local": "Nord-Est",
+      "en": "North-East",
+      "slug": "north-east-ht04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT2130"
+  ],
+  "geo": {
+    "lat": "19.515",
+    "lon": "-71.931"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,49 @@
+{
+  "id": "HT0421",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Ouanaminthe",
+    "en": "Ouanaminthe",
+    "slug": "ouanaminthe-ht0421"
+  },
+  "code": {
+    "id": "HT0421",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT04",
+    "level": 1,
+    "name": {
+      "local": "Nord-Est",
+      "en": "North-East",
+      "slug": "north-east-ht04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 5
+  },
+  "zip_codes": [
+    "HT2210"
+  ],
+  "geo": {
+    "lat": "19.497",
+    "lon": "-71.771"
+  },
+  "metadata": {},
+  "source": {}
+}

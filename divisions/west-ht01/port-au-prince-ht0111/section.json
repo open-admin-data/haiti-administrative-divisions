@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0111-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Turgeau",
+      "en": "1re Section Turgeau",
+      "slug": "1re-section-turgeau-ht0111-01"
+    },
+    "code": {
+      "id": "HT0111-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0111",
+      "level": 2,
+      "name": {
+        "local": "Port-au-Prince",
+        "en": "Port-au-Prince",
+        "slug": "port-au-prince-ht0111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0111",
+        "level": 2,
+        "name": {
+          "local": "Port-au-Prince",
+          "en": "Port-au-Prince",
+          "slug": "port-au-prince-ht0111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6114"
+    ],
+    "geo": {
+      "lat": "18.537",
+      "lon": "-72.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0111-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Morne l'Hopital",
+      "en": "2e Section Morne l'Hopital",
+      "slug": "2e-section-morne-lhopital-ht0111-02"
+    },
+    "code": {
+      "id": "HT0111-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0111",
+      "level": 2,
+      "name": {
+        "local": "Port-au-Prince",
+        "en": "Port-au-Prince",
+        "slug": "port-au-prince-ht0111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0111",
+        "level": 2,
+        "name": {
+          "local": "Port-au-Prince",
+          "en": "Port-au-Prince",
+          "slug": "port-au-prince-ht0111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6116"
+    ],
+    "geo": {
+      "lat": "18.514",
+      "lon": "-72.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0111-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Martissant",
+      "en": "3e Section Martissant",
+      "slug": "3e-section-martissant-ht0111-03"
+    },
+    "code": {
+      "id": "HT0111-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0111",
+      "level": 2,
+      "name": {
+        "local": "Port-au-Prince",
+        "en": "Port-au-Prince",
+        "slug": "port-au-prince-ht0111"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0111",
+        "level": 2,
+        "name": {
+          "local": "Port-au-Prince",
+          "en": "Port-au-Prince",
+          "slug": "port-au-prince-ht0111"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6118"
+    ],
+    "geo": {
+      "lat": "18.518",
+      "lon": "-72.36"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

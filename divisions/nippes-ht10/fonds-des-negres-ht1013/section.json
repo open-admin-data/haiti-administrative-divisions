@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT1013-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1er Section Bouzi",
+      "en": "1er Section Bouzi",
+      "slug": "1er-section-bouzi-ht1013-01"
+    },
+    "code": {
+      "id": "HT1013-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1013",
+      "level": 2,
+      "name": {
+        "local": "Fonds des Nègres",
+        "en": "Fonds des Negres",
+        "slug": "fonds-des-negres-ht1013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1013",
+        "level": 2,
+        "name": {
+          "local": "Fonds des Nègres",
+          "en": "Fonds des Negres",
+          "slug": "fonds-des-negres-ht1013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8311"
+    ],
+    "geo": {
+      "lat": "18.391",
+      "lon": "-73.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1013-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Fond-des-Nègres ou Morne Brice",
+      "en": "2e Section Fond-des-Negres ou Morne Brice",
+      "slug": "2e-section-fond-des-negres-ou-morne-brice-ht1013-02"
+    },
+    "code": {
+      "id": "HT1013-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1013",
+      "level": 2,
+      "name": {
+        "local": "Fonds des Nègres",
+        "en": "Fonds des Negres",
+        "slug": "fonds-des-negres-ht1013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1013",
+        "level": 2,
+        "name": {
+          "local": "Fonds des Nègres",
+          "en": "Fonds des Negres",
+          "slug": "fonds-des-negres-ht1013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8313"
+    ],
+    "geo": {
+      "lat": "18.38",
+      "lon": "-73.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1013-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Pemerle",
+      "en": "3e Section Pemerle",
+      "slug": "3e-section-pemerle-ht1013-03"
+    },
+    "code": {
+      "id": "HT1013-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1013",
+      "level": 2,
+      "name": {
+        "local": "Fonds des Nègres",
+        "en": "Fonds des Negres",
+        "slug": "fonds-des-negres-ht1013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1013",
+        "level": 2,
+        "name": {
+          "local": "Fonds des Nègres",
+          "en": "Fonds des Negres",
+          "slug": "fonds-des-negres-ht1013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7412"
+    ],
+    "geo": {
+      "lat": "18.376",
+      "lon": "-73.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1013-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Cocoyers-Ducheine",
+      "en": "4e Section Cocoyers-Ducheine",
+      "slug": "4e-section-cocoyers-ducheine-ht1013-04"
+    },
+    "code": {
+      "id": "HT1013-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1013",
+      "level": 2,
+      "name": {
+        "local": "Fonds des Nègres",
+        "en": "Fonds des Negres",
+        "slug": "fonds-des-negres-ht1013"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1013",
+        "level": 2,
+        "name": {
+          "local": "Fonds des Nègres",
+          "en": "Fonds des Negres",
+          "slug": "fonds-des-negres-ht1013"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8313"
+    ],
+    "geo": {
+      "lat": "18.387",
+      "lon": "-73.278"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

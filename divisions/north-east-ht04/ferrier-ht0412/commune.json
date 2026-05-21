@@ -1,0 +1,49 @@
+{
+  "id": "HT0412",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Ferrier",
+    "en": "Ferrier",
+    "slug": "ferrier-ht0412"
+  },
+  "code": {
+    "id": "HT0412",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT04",
+    "level": 1,
+    "name": {
+      "local": "Nord-Est",
+      "en": "North-East",
+      "slug": "north-east-ht04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 1
+  },
+  "zip_codes": [
+    "HT2120"
+  ],
+  "geo": {
+    "lat": "19.645",
+    "lon": "-71.763"
+  },
+  "metadata": {},
+  "source": {}
+}

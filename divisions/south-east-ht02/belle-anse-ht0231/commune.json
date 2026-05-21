@@ -1,0 +1,49 @@
+{
+  "id": "HT0231",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Belle Anse",
+    "en": "Belle Anse",
+    "slug": "belle-anse-ht0231"
+  },
+  "code": {
+    "id": "HT0231",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT02",
+    "level": 1,
+    "name": {
+      "local": "Sud-Est",
+      "en": "South-East",
+      "slug": "south-east-ht02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT02",
+      "level": 1,
+      "name": {
+        "local": "Sud-Est",
+        "en": "South-East",
+        "slug": "south-east-ht02"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 7
+  },
+  "zip_codes": [
+    "HT9311"
+  ],
+  "geo": {
+    "lat": "18.276",
+    "lon": "-72.079"
+  },
+  "metadata": {},
+  "source": {}
+}

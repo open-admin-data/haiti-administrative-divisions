@@ -1,0 +1,541 @@
+[
+  {
+    "id": "HT1021",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Anse-à-Veau",
+      "en": "Anse-a-Veau",
+      "slug": "anse-a-veau-ht1021"
+    },
+    "code": {
+      "id": "HT1021",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT7420"
+    ],
+    "geo": {
+      "lat": "18.463",
+      "lon": "-73.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1024",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Arnaud",
+      "en": "Arnaud",
+      "slug": "arnaud-ht1024"
+    },
+    "code": {
+      "id": "HT1024",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT7540"
+    ],
+    "geo": {
+      "lat": "18.448",
+      "lon": "-73.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1031",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Baradères",
+      "en": "Baraderes",
+      "slug": "baraderes-ht1031"
+    },
+    "code": {
+      "id": "HT1031",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT7520"
+    ],
+    "geo": {
+      "lat": "18.474",
+      "lon": "-73.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1013",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Fonds des Nègres",
+      "en": "Fonds des Negres",
+      "slug": "fonds-des-negres-ht1013"
+    },
+    "code": {
+      "id": "HT1013",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT8313"
+    ],
+    "geo": {
+      "lat": "18.386",
+      "lon": "-73.247"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1032",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Grand-Boucan",
+      "en": "Grand-Boucan",
+      "slug": "grand-boucan-ht1032"
+    },
+    "code": {
+      "id": "HT1032",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT7521"
+    ],
+    "geo": {
+      "lat": "18.568",
+      "lon": "-73.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1023",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "L'Asile",
+      "en": "L'Asile",
+      "slug": "lasile-ht1023"
+    },
+    "code": {
+      "id": "HT1023",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT7540"
+    ],
+    "geo": {
+      "lat": "18.394",
+      "lon": "-73.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1011",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Miragoâne",
+      "en": "Miragoane",
+      "slug": "miragoane-ht1011"
+    },
+    "code": {
+      "id": "HT1011",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT7411"
+    ],
+    "geo": {
+      "lat": "18.341",
+      "lon": "-73.054"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1014",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Paillant",
+      "en": "Paillant",
+      "slug": "paillant-ht1014"
+    },
+    "code": {
+      "id": "HT1014",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT7412"
+    ],
+    "geo": {
+      "lat": "18.417",
+      "lon": "-73.182"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1022",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Petit Trou de Nippes",
+      "en": "Petit Trou de Nippes",
+      "slug": "petit-trou-de-nippes-ht1022"
+    },
+    "code": {
+      "id": "HT1022",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT7510"
+    ],
+    "geo": {
+      "lat": "18.453",
+      "lon": "-73.474"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1012",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Petite Rivière de Nippes",
+      "en": "Petite Riviere de Nippes",
+      "slug": "petite-riviere-de-nippes-ht1012"
+    },
+    "code": {
+      "id": "HT1012",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT7420"
+    ],
+    "geo": {
+      "lat": "18.449",
+      "lon": "-73.192"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1025",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Plaisance du Sud",
+      "en": "Plaisance du Sud",
+      "slug": "plaisance-du-sud-ht1025"
+    },
+    "code": {
+      "id": "HT1025",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT7510"
+    ],
+    "geo": {
+      "lat": "18.425",
+      "lon": "-73.558"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

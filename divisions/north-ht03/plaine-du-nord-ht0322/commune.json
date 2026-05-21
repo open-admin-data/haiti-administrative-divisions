@@ -1,0 +1,49 @@
+{
+  "id": "HT0322",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Plaine du Nord",
+    "en": "Plaine du Nord",
+    "slug": "plaine-du-nord-ht0322"
+  },
+  "code": {
+    "id": "HT0322",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT1231"
+  ],
+  "geo": {
+    "lat": "19.671",
+    "lon": "-72.26"
+  },
+  "metadata": {},
+  "source": {}
+}

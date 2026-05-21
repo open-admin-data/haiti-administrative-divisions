@@ -1,0 +1,49 @@
+{
+  "id": "HT0632",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Belladère",
+    "en": "Belladere",
+    "slug": "belladere-ht0632"
+  },
+  "code": {
+    "id": "HT0632",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT06",
+    "level": 1,
+    "name": {
+      "local": "Centre",
+      "en": "Centre",
+      "slug": "centre-ht06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT5320"
+  ],
+  "geo": {
+    "lat": "18.866",
+    "lon": "-71.813"
+  },
+  "metadata": {},
+  "source": {}
+}

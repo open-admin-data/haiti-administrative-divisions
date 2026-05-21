@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0712-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Boury",
+      "en": "1re Section Boury",
+      "slug": "1re-section-boury-ht0712-01"
+    },
+    "code": {
+      "id": "HT0712-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0712",
+      "level": 2,
+      "name": {
+        "local": "Torbeck",
+        "en": "Torbeck",
+        "slug": "torbeck-ht0712"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0712",
+        "level": 2,
+        "name": {
+          "local": "Torbeck",
+          "en": "Torbeck",
+          "slug": "torbeck-ht0712"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8120"
+    ],
+    "geo": {
+      "lat": "18.163",
+      "lon": "-73.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0712-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Berault",
+      "en": "2e Section Berault",
+      "slug": "2e-section-berault-ht0712-02"
+    },
+    "code": {
+      "id": "HT0712-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0712",
+      "level": 2,
+      "name": {
+        "local": "Torbeck",
+        "en": "Torbeck",
+        "slug": "torbeck-ht0712"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0712",
+        "level": 2,
+        "name": {
+          "local": "Torbeck",
+          "en": "Torbeck",
+          "slug": "torbeck-ht0712"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8121"
+    ],
+    "geo": {
+      "lat": "18.206",
+      "lon": "-73.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0712-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Solon",
+      "en": "3e Section Solon",
+      "slug": "3e-section-solon-ht0712-03"
+    },
+    "code": {
+      "id": "HT0712-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0712",
+      "level": 2,
+      "name": {
+        "local": "Torbeck",
+        "en": "Torbeck",
+        "slug": "torbeck-ht0712"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0712",
+        "level": 2,
+        "name": {
+          "local": "Torbeck",
+          "en": "Torbeck",
+          "slug": "torbeck-ht0712"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8122"
+    ],
+    "geo": {
+      "lat": "18.27",
+      "lon": "-73.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0712-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Moreau",
+      "en": "4e Section Moreau",
+      "slug": "4e-section-moreau-ht0712-04"
+    },
+    "code": {
+      "id": "HT0712-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0712",
+      "level": 2,
+      "name": {
+        "local": "Torbeck",
+        "en": "Torbeck",
+        "slug": "torbeck-ht0712"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0712",
+        "level": 2,
+        "name": {
+          "local": "Torbeck",
+          "en": "Torbeck",
+          "slug": "torbeck-ht0712"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8140"
+    ],
+    "geo": {
+      "lat": "18.325",
+      "lon": "-73.942"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "HT0212",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Marigot",
+    "en": "Marigot",
+    "slug": "marigot-ht0212"
+  },
+  "code": {
+    "id": "HT0212",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT02",
+    "level": 1,
+    "name": {
+      "local": "Sud-Est",
+      "en": "South-East",
+      "slug": "south-east-ht02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT02",
+      "level": 1,
+      "name": {
+        "local": "Sud-Est",
+        "en": "South-East",
+        "slug": "south-east-ht02"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 5
+  },
+  "zip_codes": [
+    "HT9120"
+  ],
+  "geo": {
+    "lat": "18.289",
+    "lon": "-72.298"
+  },
+  "metadata": {},
+  "source": {}
+}

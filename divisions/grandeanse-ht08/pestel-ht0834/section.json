@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0834-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bernagousse",
+      "en": "1re Section Bernagousse",
+      "slug": "1re-section-bernagousse-ht0834-01"
+    },
+    "code": {
+      "id": "HT0834-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0834",
+      "level": 2,
+      "name": {
+        "local": "Pestel",
+        "en": "Pestel",
+        "slug": "pestel-ht0834"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0834",
+        "level": 2,
+        "name": {
+          "local": "Pestel",
+          "en": "Pestel",
+          "slug": "pestel-ht0834"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7340"
+    ],
+    "geo": {
+      "lat": "18.531",
+      "lon": "-73.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0834-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Espère",
+      "en": "2e Section Espere",
+      "slug": "2e-section-espere-ht0834-02"
+    },
+    "code": {
+      "id": "HT0834-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0834",
+      "level": 2,
+      "name": {
+        "local": "Pestel",
+        "en": "Pestel",
+        "slug": "pestel-ht0834"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0834",
+        "level": 2,
+        "name": {
+          "local": "Pestel",
+          "en": "Pestel",
+          "slug": "pestel-ht0834"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7340"
+    ],
+    "geo": {
+      "lat": "18.518",
+      "lon": "-73.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0834-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Jean Bellune",
+      "en": "3e Section Jean Bellune",
+      "slug": "3e-section-jean-bellune-ht0834-03"
+    },
+    "code": {
+      "id": "HT0834-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0834",
+      "level": 2,
+      "name": {
+        "local": "Pestel",
+        "en": "Pestel",
+        "slug": "pestel-ht0834"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0834",
+        "level": 2,
+        "name": {
+          "local": "Pestel",
+          "en": "Pestel",
+          "slug": "pestel-ht0834"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7340"
+    ],
+    "geo": {
+      "lat": "18.466",
+      "lon": "-73.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0834-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Tozia",
+      "en": "4e Section Tozia",
+      "slug": "4e-section-tozia-ht0834-04"
+    },
+    "code": {
+      "id": "HT0834-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0834",
+      "level": 2,
+      "name": {
+        "local": "Pestel",
+        "en": "Pestel",
+        "slug": "pestel-ht0834"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0834",
+        "level": 2,
+        "name": {
+          "local": "Pestel",
+          "en": "Pestel",
+          "slug": "pestel-ht0834"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7340"
+    ],
+    "geo": {
+      "lat": "18.454",
+      "lon": "-73.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0834-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Duchity",
+      "en": "5e Section Duchity",
+      "slug": "5e-section-duchity-ht0834-05"
+    },
+    "code": {
+      "id": "HT0834-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0834",
+      "level": 2,
+      "name": {
+        "local": "Pestel",
+        "en": "Pestel",
+        "slug": "pestel-ht0834"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0834",
+        "level": 2,
+        "name": {
+          "local": "Pestel",
+          "en": "Pestel",
+          "slug": "pestel-ht0834"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7330"
+    ],
+    "geo": {
+      "lat": "18.42",
+      "lon": "-73.896"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0834-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Les Îles Cayemittes",
+      "en": "6e Section Les Îles Cayemittes",
+      "slug": "6e-section-les-les-cayemittes-ht0834-06"
+    },
+    "code": {
+      "id": "HT0834-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0834",
+      "level": 2,
+      "name": {
+        "local": "Pestel",
+        "en": "Pestel",
+        "slug": "pestel-ht0834"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0834",
+        "level": 2,
+        "name": {
+          "local": "Pestel",
+          "en": "Pestel",
+          "slug": "pestel-ht0834"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7340"
+    ],
+    "geo": {
+      "lat": "18.613",
+      "lon": "-73.748"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

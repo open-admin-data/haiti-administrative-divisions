@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0423-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Savanette",
+      "en": "1re Section Savanette",
+      "slug": "1re-section-savanette-ht0423-01"
+    },
+    "code": {
+      "id": "HT0423-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0423",
+      "level": 2,
+      "name": {
+        "local": "Mont-Organisé",
+        "en": "Mont-Organise",
+        "slug": "mont-organise-ht0423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0423",
+        "level": 2,
+        "name": {
+          "local": "Mont-Organisé",
+          "en": "Mont-Organise",
+          "slug": "mont-organise-ht0423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2230"
+    ],
+    "geo": {
+      "lat": "19.375",
+      "lon": "-71.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0423-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bois Poux",
+      "en": "2e Section Bois Poux",
+      "slug": "2e-section-bois-poux-ht0423-02"
+    },
+    "code": {
+      "id": "HT0423-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0423",
+      "level": 2,
+      "name": {
+        "local": "Mont-Organisé",
+        "en": "Mont-Organise",
+        "slug": "mont-organise-ht0423"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0423",
+        "level": 2,
+        "name": {
+          "local": "Mont-Organisé",
+          "en": "Mont-Organise",
+          "slug": "mont-organise-ht0423"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2420"
+    ],
+    "geo": {
+      "lat": "19.405",
+      "lon": "-71.817"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

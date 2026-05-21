@@ -1,0 +1,730 @@
+[
+  {
+    "id": "HT0121-10",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "10e Section Fond d'Oie",
+      "en": "10e Section Fond d'Oie",
+      "slug": "10e-section-fond-doie-ht0121-10"
+    },
+    "code": {
+      "id": "HT0121-10",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6212"
+    ],
+    "geo": {
+      "lat": "18.381",
+      "lon": "-72.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-11",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "11e Section Gros Morne",
+      "en": "11e Section Gros Morne",
+      "slug": "11e-section-gros-morne-ht0121-11"
+    },
+    "code": {
+      "id": "HT0121-11",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6212"
+    ],
+    "geo": {
+      "lat": "18.434",
+      "lon": "-72.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-12",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "12e Section Cormiers",
+      "en": "12e Section Cormiers",
+      "slug": "12e-section-cormiers-ht0121-12"
+    },
+    "code": {
+      "id": "HT0121-12",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6211"
+    ],
+    "geo": {
+      "lat": "18.414",
+      "lon": "-72.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-13",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "13e Section Petit Harpon",
+      "en": "13e Section Petit Harpon",
+      "slug": "13e-section-petit-harpon-ht0121-13"
+    },
+    "code": {
+      "id": "HT0121-13",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6211"
+    ],
+    "geo": {
+      "lat": "18.354",
+      "lon": "-72.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Dessources",
+      "en": "1re Section Dessources",
+      "slug": "1re-section-dessources-ht0121-01"
+    },
+    "code": {
+      "id": "HT0121-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6210"
+    ],
+    "geo": {
+      "lat": "18.477",
+      "lon": "-72.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Petite Rivière",
+      "en": "2e Section Petite Riviere",
+      "slug": "2e-section-petite-riviere-ht0121-02"
+    },
+    "code": {
+      "id": "HT0121-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6210"
+    ],
+    "geo": {
+      "lat": "18.535",
+      "lon": "-72.597"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Grande Rivère",
+      "en": "3e Section Grande Rivere",
+      "slug": "3e-section-grande-rivere-ht0121-03"
+    },
+    "code": {
+      "id": "HT0121-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6210"
+    ],
+    "geo": {
+      "lat": "18.493",
+      "lon": "-72.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Fond de Boudin",
+      "en": "4e Section Fond de Boudin",
+      "slug": "4e-section-fond-de-boudin-ht0121-04"
+    },
+    "code": {
+      "id": "HT0121-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6211"
+    ],
+    "geo": {
+      "lat": "18.362",
+      "lon": "-72.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Palmiste à Vin",
+      "en": "5e Section Palmiste a Vin",
+      "slug": "5e-section-palmiste-a-vin-ht0121-05"
+    },
+    "code": {
+      "id": "HT0121-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6211"
+    ],
+    "geo": {
+      "lat": "18.414",
+      "lon": "-72.666"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Orangers",
+      "en": "6e Section Orangers",
+      "slug": "6e-section-orangers-ht0121-06"
+    },
+    "code": {
+      "id": "HT0121-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6212"
+    ],
+    "geo": {
+      "lat": "18.446",
+      "lon": "-72.522"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Parques",
+      "en": "7e Section Parques",
+      "slug": "7e-section-parques-ht0121-07"
+    },
+    "code": {
+      "id": "HT0121-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6212"
+    ],
+    "geo": {
+      "lat": "18.448",
+      "lon": "-72.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Beausejour",
+      "en": "8e Section Beausejour",
+      "slug": "8e-section-beausejour-ht0121-08"
+    },
+    "code": {
+      "id": "HT0121-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6212"
+    ],
+    "geo": {
+      "lat": "18.418",
+      "lon": "-72.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121-09",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "9e Section Citronniers",
+      "en": "9e Section Citronniers",
+      "slug": "9e-section-citronniers-ht0121-09"
+    },
+    "code": {
+      "id": "HT0121-09",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0121",
+      "level": 2,
+      "name": {
+        "local": "Léogâne",
+        "en": "Leogane",
+        "slug": "leogane-ht0121"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0121",
+        "level": 2,
+        "name": {
+          "local": "Léogâne",
+          "en": "Leogane",
+          "slug": "leogane-ht0121"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6212"
+    ],
+    "geo": {
+      "lat": "18.44",
+      "lon": "-72.55"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

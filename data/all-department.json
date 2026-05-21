@@ -1,0 +1,302 @@
+[
+  {
+    "id": "HT05",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    },
+    "code": {
+      "id": "HT05",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 15,
+      "section": 63
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "19.337",
+      "lon": "-72.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT06",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Centre",
+      "en": "Centre",
+      "slug": "centre-ht06"
+    },
+    "code": {
+      "id": "HT06",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 12,
+      "section": 35
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "19.01",
+      "lon": "-72.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT08",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Grande'Anse",
+      "en": "Grande'Anse",
+      "slug": "grandeanse-ht08"
+    },
+    "code": {
+      "id": "HT08",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 12,
+      "section": 47
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "18.516",
+      "lon": "-74.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT10",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Nippes",
+      "en": "Nippes",
+      "slug": "nippes-ht10"
+    },
+    "code": {
+      "id": "HT10",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 11,
+      "section": 37
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "18.405",
+      "lon": "-73.308"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT03",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    },
+    "code": {
+      "id": "HT03",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 19,
+      "section": 82
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "19.567",
+      "lon": "-72.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT04",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Nord-Est",
+      "en": "North-East",
+      "slug": "north-east-ht04"
+    },
+    "code": {
+      "id": "HT04",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 13,
+      "section": 36
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "19.497",
+      "lon": "-71.891"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT09",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Nord-Ouest",
+      "en": "North-West",
+      "slug": "north-west-ht09"
+    },
+    "code": {
+      "id": "HT09",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 10,
+      "section": 39
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "19.788",
+      "lon": "-73.098"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT07",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    },
+    "code": {
+      "id": "HT07",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 18,
+      "section": 69
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "18.228",
+      "lon": "-73.882"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT02",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Sud-Est",
+      "en": "South-East",
+      "slug": "south-east-ht02"
+    },
+    "code": {
+      "id": "HT02",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 10,
+      "section": 50
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "18.219",
+      "lon": "-72.782"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT01",
+    "level": 1,
+    "level_name": {
+      "local": "Département",
+      "en": "Department"
+    },
+    "name": {
+      "local": "Ouest",
+      "en": "West",
+      "slug": "west-ht01"
+    },
+    "code": {
+      "id": "HT01",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "commune": 20,
+      "section": 112
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "18.618",
+      "lon": "-72.176"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

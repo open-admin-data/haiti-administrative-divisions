@@ -1,0 +1,49 @@
+{
+  "id": "HT0742",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Port-à-Piment",
+    "en": "Port-a-Piment",
+    "slug": "port-a-piment-ht0742"
+  },
+  "code": {
+    "id": "HT0742",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT8511"
+  ],
+  "geo": {
+    "lat": "18.282",
+    "lon": "-74.072"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0752-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Verone",
+      "en": "1re Section Verone",
+      "slug": "1re-section-verone-ht0752-01"
+    },
+    "code": {
+      "id": "HT0752-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0752",
+      "level": 2,
+      "name": {
+        "local": "Les Anglais",
+        "en": "Les Anglais",
+        "slug": "les-anglais-ht0752"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0752",
+        "level": 2,
+        "name": {
+          "local": "Les Anglais",
+          "en": "Les Anglais",
+          "slug": "les-anglais-ht0752"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8510"
+    ],
+    "geo": {
+      "lat": "18.314",
+      "lon": "-74.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0752-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Edelin",
+      "en": "2e Section Edelin",
+      "slug": "2e-section-edelin-ht0752-02"
+    },
+    "code": {
+      "id": "HT0752-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0752",
+      "level": 2,
+      "name": {
+        "local": "Les Anglais",
+        "en": "Les Anglais",
+        "slug": "les-anglais-ht0752"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0752",
+        "level": 2,
+        "name": {
+          "local": "Les Anglais",
+          "en": "Les Anglais",
+          "slug": "les-anglais-ht0752"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8511"
+    ],
+    "geo": {
+      "lat": "18.366",
+      "lon": "-74.145"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0752-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Cosse",
+      "en": "3e Section Cosse",
+      "slug": "3e-section-cosse-ht0752-03"
+    },
+    "code": {
+      "id": "HT0752-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0752",
+      "level": 2,
+      "name": {
+        "local": "Les Anglais",
+        "en": "Les Anglais",
+        "slug": "les-anglais-ht0752"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0752",
+        "level": 2,
+        "name": {
+          "local": "Les Anglais",
+          "en": "Les Anglais",
+          "slug": "les-anglais-ht0752"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8520"
+    ],
+    "geo": {
+      "lat": "18.351",
+      "lon": "-74.204"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

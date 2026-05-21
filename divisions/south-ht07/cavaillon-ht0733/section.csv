@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,zip_codes,geo.lat,geo.lon
+HT0733-01,1re Section Boileau,1re Section Boileau,1re-section-boileau-ht0733-01,HT0733-01,HT8330,18.28,-73.645
+HT0733-02,2e Section Martineau,2e Section Martineau,2e-section-martineau-ht0733-02,HT0733-02,HT8330,18.307,-73.66
+HT0733-03,3e Section Gros Marin,3e Section Gros Marin,3e-section-gros-marin-ht0733-03,HT0733-03,HT8330,18.36,-73.607
+HT0733-04,4e Section Mare Henri,4e Section Mare Henri,4e-section-mare-henri-ht0733-04,HT0733-04,HT7520,18.396,-73.6
+HT0733-05,5e Section Laroque,5e Section Laroque,5e-section-laroque-ht0733-05,HT0733-05,HT7520,18.399,-73.659

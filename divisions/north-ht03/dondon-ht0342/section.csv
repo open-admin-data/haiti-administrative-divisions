@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,zip_codes,geo.lat,geo.lon
+HT0342-01,1re Section Brostage,1re Section Brostage,1re-section-brostage-ht0342-01,HT0342-01,HT1420,19.555,-72.235
+HT0342-02,2e Section Bassin Caïman,2e Section Bassin Caiman,2e-section-bassin-caiman-ht0342-02,HT0342-02,HT1420,19.505,-72.235
+HT0342-03,3e Section Matador,3e Section Matador,3e-section-matador-ht0342-03,HT0342-03,HT1420,19.485,-72.288
+HT0342-04,4e Section Laguille,4e Section Laguille,4e-section-laguille-ht0342-04,HT0342-04,HT1420,19.537,-72.267
+HT0342-05,5e Section Haut du Trou,5e Section Haut du Trou,5e-section-haut-du-trou-ht0342-05,HT0342-05,HT4510,19.534,-72.308

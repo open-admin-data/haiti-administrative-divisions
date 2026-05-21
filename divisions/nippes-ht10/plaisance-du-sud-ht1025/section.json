@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT1025-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Plaisance du Sud (ou ti François)",
+      "en": "1re Section Plaisance du Sud (ou ti François)",
+      "slug": "1re-section-plaisance-du-sud-ou-ti-franois-ht1025-01"
+    },
+    "code": {
+      "id": "HT1025-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1025",
+      "level": 2,
+      "name": {
+        "local": "Plaisance du Sud",
+        "en": "Plaisance du Sud",
+        "slug": "plaisance-du-sud-ht1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1025",
+        "level": 2,
+        "name": {
+          "local": "Plaisance du Sud",
+          "en": "Plaisance du Sud",
+          "slug": "plaisance-du-sud-ht1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7520"
+    ],
+    "geo": {
+      "lat": "18.44",
+      "lon": "-73.614"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1025-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Anse aux Pins",
+      "en": "2e Section Anse aux Pins",
+      "slug": "2e-section-anse-aux-pins-ht1025-02"
+    },
+    "code": {
+      "id": "HT1025-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1025",
+      "level": 2,
+      "name": {
+        "local": "Plaisance du Sud",
+        "en": "Plaisance du Sud",
+        "slug": "plaisance-du-sud-ht1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1025",
+        "level": 2,
+        "name": {
+          "local": "Plaisance du Sud",
+          "en": "Plaisance du Sud",
+          "slug": "plaisance-du-sud-ht1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7510"
+    ],
+    "geo": {
+      "lat": "18.443",
+      "lon": "-73.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1025-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Vassal Labiche",
+      "en": "3e Section Vassal Labiche",
+      "slug": "3e-section-vassal-labiche-ht1025-03"
+    },
+    "code": {
+      "id": "HT1025-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1025",
+      "level": 2,
+      "name": {
+        "local": "Plaisance du Sud",
+        "en": "Plaisance du Sud",
+        "slug": "plaisance-du-sud-ht1025"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1025",
+        "level": 2,
+        "name": {
+          "local": "Plaisance du Sud",
+          "en": "Plaisance du Sud",
+          "slug": "plaisance-du-sud-ht1025"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7510"
+    ],
+    "geo": {
+      "lat": "18.405",
+      "lon": "-73.535"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

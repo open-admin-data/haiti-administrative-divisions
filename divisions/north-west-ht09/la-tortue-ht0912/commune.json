@@ -1,0 +1,49 @@
+{
+  "id": "HT0912",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "La Tortue",
+    "en": "La Tortue",
+    "slug": "la-tortue-ht0912"
+  },
+  "code": {
+    "id": "HT0912",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT09",
+    "level": 1,
+    "name": {
+      "local": "Nord-Ouest",
+      "en": "North-West",
+      "slug": "north-west-ht09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT3122"
+  ],
+  "geo": {
+    "lat": "20.04",
+    "lon": "-72.784"
+  },
+  "metadata": {},
+  "source": {}
+}

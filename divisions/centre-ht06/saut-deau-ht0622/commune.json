@@ -1,0 +1,49 @@
+{
+  "id": "HT0622",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Saut d'Eau",
+    "en": "Saut d'Eau",
+    "slug": "saut-deau-ht0622"
+  },
+  "code": {
+    "id": "HT0622",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT06",
+    "level": 1,
+    "name": {
+      "local": "Centre",
+      "en": "Centre",
+      "slug": "centre-ht06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT5210"
+  ],
+  "geo": {
+    "lat": "18.826",
+    "lon": "-72.242"
+  },
+  "metadata": {},
+  "source": {}
+}

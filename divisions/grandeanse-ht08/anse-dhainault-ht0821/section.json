@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0821-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Grandoit",
+      "en": "1re Section Grandoit",
+      "slug": "1re-section-grandoit-ht0821-01"
+    },
+    "code": {
+      "id": "HT0821-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0821",
+      "level": 2,
+      "name": {
+        "local": "Anse d'Hainault",
+        "en": "Anse d'Hainault",
+        "slug": "anse-dhainault-ht0821"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0821",
+        "level": 2,
+        "name": {
+          "local": "Anse d'Hainault",
+          "en": "Anse d'Hainault",
+          "slug": "anse-dhainault-ht0821"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7210"
+    ],
+    "geo": {
+      "lat": "18.489",
+      "lon": "-74.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0821-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Boudon",
+      "en": "2e Section Boudon",
+      "slug": "2e-section-boudon-ht0821-02"
+    },
+    "code": {
+      "id": "HT0821-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0821",
+      "level": 2,
+      "name": {
+        "local": "Anse d'Hainault",
+        "en": "Anse d'Hainault",
+        "slug": "anse-dhainault-ht0821"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0821",
+        "level": 2,
+        "name": {
+          "local": "Anse d'Hainault",
+          "en": "Anse d'Hainault",
+          "slug": "anse-dhainault-ht0821"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7210"
+    ],
+    "geo": {
+      "lat": "18.465",
+      "lon": "-74.37"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0821-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Îlet à Pierre Joseph",
+      "en": "3e Section Îlet a Pierre Joseph",
+      "slug": "3e-section-let-a-pierre-joseph-ht0821-03"
+    },
+    "code": {
+      "id": "HT0821-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0821",
+      "level": 2,
+      "name": {
+        "local": "Anse d'Hainault",
+        "en": "Anse d'Hainault",
+        "slug": "anse-dhainault-ht0821"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0821",
+        "level": 2,
+        "name": {
+          "local": "Anse d'Hainault",
+          "en": "Anse d'Hainault",
+          "slug": "anse-dhainault-ht0821"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7210"
+    ],
+    "geo": {
+      "lat": "18.465",
+      "lon": "-74.422"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0821-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Mandou",
+      "en": "4e Section Mandou",
+      "slug": "4e-section-mandou-ht0821-04"
+    },
+    "code": {
+      "id": "HT0821-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0821",
+      "level": 2,
+      "name": {
+        "local": "Anse d'Hainault",
+        "en": "Anse d'Hainault",
+        "slug": "anse-dhainault-ht0821"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0821",
+        "level": 2,
+        "name": {
+          "local": "Anse d'Hainault",
+          "en": "Anse d'Hainault",
+          "slug": "anse-dhainault-ht0821"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7230"
+    ],
+    "geo": {
+      "lat": "18.438",
+      "lon": "-74.455"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

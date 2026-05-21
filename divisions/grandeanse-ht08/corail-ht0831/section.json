@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0831-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Duquillon",
+      "en": "1re Section Duquillon",
+      "slug": "1re-section-duquillon-ht0831-01"
+    },
+    "code": {
+      "id": "HT0831-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0831",
+      "level": 2,
+      "name": {
+        "local": "Corail",
+        "en": "Corail",
+        "slug": "corail-ht0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0831",
+        "level": 2,
+        "name": {
+          "local": "Corail",
+          "en": "Corail",
+          "slug": "corail-ht0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7310"
+    ],
+    "geo": {
+      "lat": "18.533",
+      "lon": "-73.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0831-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Fond d'Icaque",
+      "en": "2e Section Fond d'Icaque",
+      "slug": "2e-section-fond-dicaque-ht0831-02"
+    },
+    "code": {
+      "id": "HT0831-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0831",
+      "level": 2,
+      "name": {
+        "local": "Corail",
+        "en": "Corail",
+        "slug": "corail-ht0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0831",
+        "level": 2,
+        "name": {
+          "local": "Corail",
+          "en": "Corail",
+          "slug": "corail-ht0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7330"
+    ],
+    "geo": {
+      "lat": "18.519",
+      "lon": "-73.943"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0831-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Champy (Nan Campêche)",
+      "en": "3e Section Champy (Nan Campeche)",
+      "slug": "3e-section-champy-nan-campeche-ht0831-03"
+    },
+    "code": {
+      "id": "HT0831-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0831",
+      "level": 2,
+      "name": {
+        "local": "Corail",
+        "en": "Corail",
+        "slug": "corail-ht0831"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0831",
+        "level": 2,
+        "name": {
+          "local": "Corail",
+          "en": "Corail",
+          "slug": "corail-ht0831"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7310"
+    ],
+    "geo": {
+      "lat": "18.57",
+      "lon": "-73.94"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

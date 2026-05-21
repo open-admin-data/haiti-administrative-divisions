@@ -1,0 +1,336 @@
+# Artibonite — Haiti Administrative Divisions
+
+> 15 communes, 63 communal sections
+> Code: HT05
+> Coordinates: 19.337, -72.492
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Communes
+
+### Anse Rouge
+
+Code: HT0523, Coordinates: 19.622, -72.952
+Communal Sections: 2
+
+#### 1re Section l&#39;Arbre
+
+Code: HT0523-01, Postal: HT4230, Coordinates: 19.669, -73.006
+
+#### 2e Section Sources Chaudes
+
+Code: HT0523-02, Postal: HT4230, Coordinates: 19.588, -72.902
+
+### Desdunes
+
+Code: HT0544, Coordinates: 19.314, -72.69
+Communal Sections: 1
+
+#### 1re Section de Desdunes
+
+Code: HT0544-01, Postal: HT4440, Coordinates: 19.314, -72.69
+
+### Dessalines
+
+Code: HT0541, Coordinates: 19.224, -72.44
+Communal Sections: 6
+
+#### 1re Section Villars
+
+Code: HT0541-01, Postal: HT4410, Coordinates: 19.193, -72.578
+
+#### 2e Section Fosse Naboth ou Duvallon
+
+Code: HT0541-02, Postal: HT4130, Coordinates: 19.257, -72.586
+
+#### 3e Section Oge
+
+Code: HT0541-03, Postal: HT4130, Coordinates: 19.257, -72.533
+
+#### 4e Section Poste Pierrot
+
+Code: HT0541-04, Postal: HT4111, Coordinates: 19.209, -72.454
+
+#### 5e Section Fiefe ou Petit Cahos
+
+Code: HT0541-05, Postal: HT4111, Coordinates: 19.147, -72.349
+
+#### 6e Section la Croix ou Grand Cahos
+
+Code: HT0541-06, Postal: HT4111, Coordinates: 19.201, -72.348
+
+### Ennery
+
+Code: HT0512, Coordinates: 19.49, -72.475
+Communal Sections: 4
+
+#### 1re Section Savane Carree
+
+Code: HT0512-01, Postal: HT4120, Coordinates: 19.438, -72.44
+
+#### 2e Section Passe-Reine ou Bas d&#39;Ennery
+
+Code: HT0512-02, Postal: HT4120, Coordinates: 19.484, -72.507
+
+#### 3e Section Chemin Neuf
+
+Code: HT0512-03, Postal: HT4120, Coordinates: 19.541, -72.532
+
+#### 4e Section Puilboreau
+
+Code: HT0512-04, Postal: HT4120, Coordinates: 19.497, -72.456
+
+### Gonaïves (Gonaives)
+
+Code: HT0511, Coordinates: 19.493, -72.684
+Communal Sections: 5
+
+#### 1re Section Pont Tamarin
+
+Code: HT0511-01, Postal: HT4110, Coordinates: 19.444, -72.643
+
+#### 2e Section Bassin
+
+Code: HT0511-02, Postal: HT4110, Coordinates: 19.528, -72.687
+
+#### 3e Section Pte Rivière de Bayonnais (3e Section Pte Riviere de Bayonnais)
+
+Code: HT0511-03, Postal: HT4120, Coordinates: 19.433, -72.538
+
+#### 4e Section Poteaux
+
+Code: HT0511-04, Postal: HT1720, Coordinates: 19.557, -72.612
+
+#### 5e Section Labranle
+
+Code: HT0511-05, Postal: HT1720, Coordinates: 19.597, -72.584
+
+### Grande Saline
+
+Code: HT0543, Coordinates: 19.257, -72.661
+Communal Sections: 1
+
+#### 1re Section Poteneau
+
+Code: HT0543-01, Postal: HT4440, Coordinates: 19.257, -72.661
+
+### Gros Morne
+
+Code: HT0521, Coordinates: 19.706, -72.716
+Communal Sections: 8
+
+#### 1re Section Boucan Richard
+
+Code: HT0521-01, Postal: HT1720, Coordinates: 19.664, -72.613
+
+#### 2e Section Rivière Mancelle (2e Section Riviere Mancelle)
+
+Code: HT0521-02, Postal: HT4210, Coordinates: 19.711, -72.625
+
+#### 3e Section Rivière Blanche (3e Section Riviere Blanche)
+
+Code: HT0521-03, Postal: HT4210, Coordinates: 19.713, -72.677
+
+#### 4e Section l&#39;Acul
+
+Code: HT0521-04, Postal: HT4210, Coordinates: 19.752, -72.692
+
+#### 5e Section Pendu
+
+Code: HT0521-05, Postal: HT3212, Coordinates: 19.782, -72.722
+
+#### 6e Section Savane Carree
+
+Code: HT0521-06, Postal: HT4210, Coordinates: 19.729, -72.775
+
+#### 7e Section Moulin
+
+Code: HT0521-07, Postal: HT4220, Coordinates: 19.652, -72.747
+
+#### 8e Section Ravine Gros Morne
+
+Code: HT0521-08, Postal: HT4210, Coordinates: 19.635, -72.659
+
+### L&#39;Estère (L&#39;Estere)
+
+Code: HT0513, Coordinates: 19.364, -72.631
+Communal Sections: 2
+
+#### 1re Section La Croix Perisse
+
+Code: HT0513-01, Postal: HT4130, Coordinates: 19.35, -72.556
+
+#### 2e Section Petite Desdunes
+
+Code: HT0513-02, Postal: HT4440, Coordinates: 19.365, -72.653
+
+### La Chapelle
+
+Code: HT0533, Coordinates: 18.921, -72.355
+Communal Sections: 2
+
+#### 1re Section Martineau
+
+Code: HT0533-01, Postal: HT6421, Coordinates: 18.897, -72.304
+
+#### 2e Section Bossous
+
+Code: HT0533-02, Postal: HT4321, Coordinates: 18.932, -72.369
+
+### Marmelade
+
+Code: HT0552, Coordinates: 19.527, -72.379
+Communal Sections: 3
+
+#### 1re Section Crête à Pins (1re Section Crete a Pins)
+
+Code: HT0552-01, Postal: HT4510, Coordinates: 19.518, -72.343
+
+#### 2e Section Bassin ou Billier
+
+Code: HT0552-02, Postal: HT4510, Coordinates: 19.553, -72.394
+
+#### 3e Section Platon
+
+Code: HT0552-03, Postal: HT4510, Coordinates: 19.499, -72.394
+
+### Petite Rivière de l&#39;Artibonite (Petite Riviere de l&#39;Artibonite)
+
+Code: HT0542, Coordinates: 19.07, -72.34
+Communal Sections: 6
+
+#### 1re Section Bas Coursin I
+
+Code: HT0542-01, Postal: HT4410, Coordinates: 19.181, -72.531
+
+#### 2e Section Bas Coursin II
+
+Code: HT0542-02, Postal: HT4111, Coordinates: 19.149, -72.48
+
+#### 3e Section Labady
+
+Code: HT0542-03, Postal: HT4320, Coordinates: 19.086, -72.44
+
+#### 4e Section Savane à Roche (4e Section Savane a Roche)
+
+Code: HT0542-04, Postal: HT4421, Coordinates: 18.993, -72.305
+
+#### 5e Section Perodin
+
+Code: HT0542-05, Postal: HT4111, Coordinates: 19.116, -72.385
+
+#### 6e Section Medor
+
+Code: HT0542-06, Postal: HT4421, Coordinates: 19.057, -72.297
+
+### Saint-Marc
+
+Code: HT0531, Coordinates: 19.102, -72.629
+Communal Sections: 6
+
+#### 1re Section Deluge
+
+Code: HT0531-01, Postal: HT4311, Coordinates: 18.974, -72.705
+
+#### 2e Section Bois Neuf
+
+Code: HT0531-02, Postal: HT4311, Coordinates: 19.048, -72.748
+
+#### 3e Section Goyavier
+
+Code: HT0531-03, Postal: HT4310, Coordinates: 19.031, -72.616
+
+#### 4e Section Lalouère (4e Section Lalouere)
+
+Code: HT0531-04, Postal: HT4323, Coordinates: 19.094, -72.611
+
+#### 5e Section Bocozelle
+
+Code: HT0531-05, Postal: HT4310, Coordinates: 19.188, -72.695
+
+#### 6e Section Charrette
+
+Code: HT0531-06, Postal: HT4310, Coordinates: 19.078, -72.67
+
+### Saint-Michel de l&#39;Attalaye
+
+Code: HT0551, Coordinates: 19.348, -72.362
+Communal Sections: 8
+
+#### 1re Section Platana
+
+Code: HT0551-01, Postal: HT5121, Coordinates: 19.357, -72.38
+
+#### 2e Section Camathe
+
+Code: HT0551-02, Postal: HT5121, Coordinates: 19.434, -72.376
+
+#### 3e Section Bas de Sault
+
+Code: HT0551-03, Postal: HT5121, Coordinates: 19.418, -72.336
+
+#### 4e Section Lalomas
+
+Code: HT0551-04, Postal: HT5121, Coordinates: 19.43, -72.273
+
+#### 5e Section l&#39;Ermite
+
+Code: HT0551-05, Postal: HT5120, Coordinates: 19.241, -72.283
+
+#### 6e Section Lacedras
+
+Code: HT0551-06, Postal: HT5121, Coordinates: 19.281, -72.339
+
+#### 7e Section Marmont
+
+Code: HT0551-07, Postal: HT5121, Coordinates: 19.318, -72.437
+
+#### 8e Section l&#39;Attalaye
+
+Code: HT0551-08, Postal: HT5121, Coordinates: 19.331, -72.279
+
+### Terre Neuve
+
+Code: HT0522, Coordinates: 19.623, -72.802
+Communal Sections: 3
+
+#### 1re Section Doland
+
+Code: HT0522-01, Postal: HT4220, Coordinates: 19.572, -72.789
+
+#### 2e Section Bois Neuf
+
+Code: HT0522-02, Postal: HT4220, Coordinates: 19.627, -72.818
+
+#### 3e Section Lagon
+
+Code: HT0522-03, Postal: HT4230, Coordinates: 19.685, -72.839
+
+### Verrettes
+
+Code: HT0532, Coordinates: 19.037, -72.502
+Communal Sections: 6
+
+#### 1re Section Liancourt
+
+Code: HT0532-01, Postal: HT4323, Coordinates: 19.13, -72.558
+
+#### 2e Section Belanger
+
+Code: HT0532-02, Postal: HT4323, Coordinates: 19.092, -72.523
+
+#### 3e Section Guillaume Moge (Quartier de Desarmes)
+
+Code: HT0532-03, Postal: HT4321, Coordinates: 19.02, -72.408
+
+#### 4e Section Desarmes (Quartier de Desarmes)
+
+Code: HT0532-04, Postal: HT4321, Coordinates: 18.984, -72.436
+
+#### 5e Section Bastien
+
+Code: HT0532-05, Postal: HT4322, Coordinates: 19.021, -72.526
+
+#### 6e Section Terre Natte
+
+Code: HT0532-06, Postal: HT4322, Coordinates: 18.984, -72.549
+

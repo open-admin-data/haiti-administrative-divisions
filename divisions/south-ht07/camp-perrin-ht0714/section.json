@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0714-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Levy Mersan",
+      "en": "1re Section Levy Mersan",
+      "slug": "1re-section-levy-mersan-ht0714-01"
+    },
+    "code": {
+      "id": "HT0714-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0714",
+      "level": 2,
+      "name": {
+        "local": "Camp-Perrin",
+        "en": "Camp-Perrin",
+        "slug": "camp-perrin-ht0714"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0714",
+        "level": 2,
+        "name": {
+          "local": "Camp-Perrin",
+          "en": "Camp-Perrin",
+          "slug": "camp-perrin-ht0714"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8140"
+    ],
+    "geo": {
+      "lat": "18.299",
+      "lon": "-73.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0714-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Champlois",
+      "en": "2e Section Champlois",
+      "slug": "2e-section-champlois-ht0714-02"
+    },
+    "code": {
+      "id": "HT0714-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0714",
+      "level": 2,
+      "name": {
+        "local": "Camp-Perrin",
+        "en": "Camp-Perrin",
+        "slug": "camp-perrin-ht0714"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0714",
+        "level": 2,
+        "name": {
+          "local": "Camp-Perrin",
+          "en": "Camp-Perrin",
+          "slug": "camp-perrin-ht0714"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8140"
+    ],
+    "geo": {
+      "lat": "18.37",
+      "lon": "-73.852"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0714-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Tibi Davezac",
+      "en": "3e Section Tibi Davezac",
+      "slug": "3e-section-tibi-davezac-ht0714-03"
+    },
+    "code": {
+      "id": "HT0714-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0714",
+      "level": 2,
+      "name": {
+        "local": "Camp-Perrin",
+        "en": "Camp-Perrin",
+        "slug": "camp-perrin-ht0714"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0714",
+        "level": 2,
+        "name": {
+          "local": "Camp-Perrin",
+          "en": "Camp-Perrin",
+          "slug": "camp-perrin-ht0714"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8140"
+    ],
+    "geo": {
+      "lat": "18.334",
+      "lon": "-73.895"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

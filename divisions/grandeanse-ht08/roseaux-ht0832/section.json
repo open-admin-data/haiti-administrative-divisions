@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0832-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Carrefour Charles ou Jacqui",
+      "en": "1re Section Carrefour Charles ou Jacqui",
+      "slug": "1re-section-carrefour-charles-ou-jacqui-ht0832-01"
+    },
+    "code": {
+      "id": "HT0832-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0832",
+      "level": 2,
+      "name": {
+        "local": "Roseaux",
+        "en": "Roseaux",
+        "slug": "roseaux-ht0832"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0832",
+        "level": 2,
+        "name": {
+          "local": "Roseaux",
+          "en": "Roseaux",
+          "slug": "roseaux-ht0832"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7320"
+    ],
+    "geo": {
+      "lat": "18.554",
+      "lon": "-73.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0832-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Fond Cochon ou Lopineau",
+      "en": "2e Section Fond Cochon ou Lopineau",
+      "slug": "2e-section-fond-cochon-ou-lopineau-ht0832-02"
+    },
+    "code": {
+      "id": "HT0832-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0832",
+      "level": 2,
+      "name": {
+        "local": "Roseaux",
+        "en": "Roseaux",
+        "slug": "roseaux-ht0832"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0832",
+        "level": 2,
+        "name": {
+          "local": "Roseaux",
+          "en": "Roseaux",
+          "slug": "roseaux-ht0832"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7330"
+    ],
+    "geo": {
+      "lat": "18.461",
+      "lon": "-74.069"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0832-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Grand Vincent",
+      "en": "3e Section Grand Vincent",
+      "slug": "3e-section-grand-vincent-ht0832-03"
+    },
+    "code": {
+      "id": "HT0832-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0832",
+      "level": 2,
+      "name": {
+        "local": "Roseaux",
+        "en": "Roseaux",
+        "slug": "roseaux-ht0832"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0832",
+        "level": 2,
+        "name": {
+          "local": "Roseaux",
+          "en": "Roseaux",
+          "slug": "roseaux-ht0832"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7320"
+    ],
+    "geo": {
+      "lat": "18.557",
+      "lon": "-74.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0832-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section les Gommiers",
+      "en": "4e Section les Gommiers",
+      "slug": "4e-section-les-gommiers-ht0832-04"
+    },
+    "code": {
+      "id": "HT0832-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0832",
+      "level": 2,
+      "name": {
+        "local": "Roseaux",
+        "en": "Roseaux",
+        "slug": "roseaux-ht0832"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0832",
+        "level": 2,
+        "name": {
+          "local": "Roseaux",
+          "en": "Roseaux",
+          "slug": "roseaux-ht0832"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7320"
+    ],
+    "geo": {
+      "lat": "18.582",
+      "lon": "-74.03"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

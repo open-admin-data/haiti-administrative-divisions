@@ -1,0 +1,30 @@
+{
+  "id": "HT05",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Artibonite",
+    "en": "Artibonite",
+    "slug": "artibonite-ht05"
+  },
+  "code": {
+    "id": "HT05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 15,
+    "section": 63
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.337",
+    "lon": "-72.492"
+  },
+  "metadata": {},
+  "source": {}
+}

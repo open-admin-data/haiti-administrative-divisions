@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0642-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Matelgate",
+      "en": "1re Section Matelgate",
+      "slug": "1re-section-matelgate-ht0642-01"
+    },
+    "code": {
+      "id": "HT0642-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0642",
+      "level": 2,
+      "name": {
+        "local": "Thomassique",
+        "en": "Thomassique",
+        "slug": "thomassique-ht0642"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0642",
+        "level": 2,
+        "name": {
+          "local": "Thomassique",
+          "en": "Thomassique",
+          "slug": "thomassique-ht0642"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5420"
+    ],
+    "geo": {
+      "lat": "19.085",
+      "lon": "-71.877"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0642-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Lociane",
+      "en": "2e Section Lociane",
+      "slug": "2e-section-lociane-ht0642-02"
+    },
+    "code": {
+      "id": "HT0642-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0642",
+      "level": 2,
+      "name": {
+        "local": "Thomassique",
+        "en": "Thomassique",
+        "slug": "thomassique-ht0642"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0642",
+        "level": 2,
+        "name": {
+          "local": "Thomassique",
+          "en": "Thomassique",
+          "slug": "thomassique-ht0642"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5420"
+    ],
+    "geo": {
+      "lat": "19.053",
+      "lon": "-71.778"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

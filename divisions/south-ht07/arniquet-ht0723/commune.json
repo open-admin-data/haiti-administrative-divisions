@@ -1,0 +1,49 @@
+{
+  "id": "HT0723",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Arniquet",
+    "en": "Arniquet",
+    "slug": "arniquet-ht0723"
+  },
+  "code": {
+    "id": "HT0723",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT8230"
+  ],
+  "geo": {
+    "lat": "18.15",
+    "lon": "-73.912"
+  },
+  "metadata": {},
+  "source": {}
+}

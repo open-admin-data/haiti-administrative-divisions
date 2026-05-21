@@ -1,0 +1,450 @@
+[
+  {
+    "id": "HT0551-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Platana",
+      "en": "1re Section Platana",
+      "slug": "1re-section-platana-ht0551-01"
+    },
+    "code": {
+      "id": "HT0551-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0551",
+      "level": 2,
+      "name": {
+        "local": "Saint-Michel de l'Attalaye",
+        "en": "Saint-Michel de l'Attalaye",
+        "slug": "saint-michel-de-lattalaye-ht0551"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0551",
+        "level": 2,
+        "name": {
+          "local": "Saint-Michel de l'Attalaye",
+          "en": "Saint-Michel de l'Attalaye",
+          "slug": "saint-michel-de-lattalaye-ht0551"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5121"
+    ],
+    "geo": {
+      "lat": "19.357",
+      "lon": "-72.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0551-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Camathe",
+      "en": "2e Section Camathe",
+      "slug": "2e-section-camathe-ht0551-02"
+    },
+    "code": {
+      "id": "HT0551-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0551",
+      "level": 2,
+      "name": {
+        "local": "Saint-Michel de l'Attalaye",
+        "en": "Saint-Michel de l'Attalaye",
+        "slug": "saint-michel-de-lattalaye-ht0551"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0551",
+        "level": 2,
+        "name": {
+          "local": "Saint-Michel de l'Attalaye",
+          "en": "Saint-Michel de l'Attalaye",
+          "slug": "saint-michel-de-lattalaye-ht0551"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5121"
+    ],
+    "geo": {
+      "lat": "19.434",
+      "lon": "-72.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0551-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Bas de Sault",
+      "en": "3e Section Bas de Sault",
+      "slug": "3e-section-bas-de-sault-ht0551-03"
+    },
+    "code": {
+      "id": "HT0551-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0551",
+      "level": 2,
+      "name": {
+        "local": "Saint-Michel de l'Attalaye",
+        "en": "Saint-Michel de l'Attalaye",
+        "slug": "saint-michel-de-lattalaye-ht0551"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0551",
+        "level": 2,
+        "name": {
+          "local": "Saint-Michel de l'Attalaye",
+          "en": "Saint-Michel de l'Attalaye",
+          "slug": "saint-michel-de-lattalaye-ht0551"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5121"
+    ],
+    "geo": {
+      "lat": "19.418",
+      "lon": "-72.336"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0551-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Lalomas",
+      "en": "4e Section Lalomas",
+      "slug": "4e-section-lalomas-ht0551-04"
+    },
+    "code": {
+      "id": "HT0551-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0551",
+      "level": 2,
+      "name": {
+        "local": "Saint-Michel de l'Attalaye",
+        "en": "Saint-Michel de l'Attalaye",
+        "slug": "saint-michel-de-lattalaye-ht0551"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0551",
+        "level": 2,
+        "name": {
+          "local": "Saint-Michel de l'Attalaye",
+          "en": "Saint-Michel de l'Attalaye",
+          "slug": "saint-michel-de-lattalaye-ht0551"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5121"
+    ],
+    "geo": {
+      "lat": "19.43",
+      "lon": "-72.273"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0551-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section l'Ermite",
+      "en": "5e Section l'Ermite",
+      "slug": "5e-section-lermite-ht0551-05"
+    },
+    "code": {
+      "id": "HT0551-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0551",
+      "level": 2,
+      "name": {
+        "local": "Saint-Michel de l'Attalaye",
+        "en": "Saint-Michel de l'Attalaye",
+        "slug": "saint-michel-de-lattalaye-ht0551"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0551",
+        "level": 2,
+        "name": {
+          "local": "Saint-Michel de l'Attalaye",
+          "en": "Saint-Michel de l'Attalaye",
+          "slug": "saint-michel-de-lattalaye-ht0551"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5120"
+    ],
+    "geo": {
+      "lat": "19.241",
+      "lon": "-72.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0551-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Lacedras",
+      "en": "6e Section Lacedras",
+      "slug": "6e-section-lacedras-ht0551-06"
+    },
+    "code": {
+      "id": "HT0551-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0551",
+      "level": 2,
+      "name": {
+        "local": "Saint-Michel de l'Attalaye",
+        "en": "Saint-Michel de l'Attalaye",
+        "slug": "saint-michel-de-lattalaye-ht0551"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0551",
+        "level": 2,
+        "name": {
+          "local": "Saint-Michel de l'Attalaye",
+          "en": "Saint-Michel de l'Attalaye",
+          "slug": "saint-michel-de-lattalaye-ht0551"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5121"
+    ],
+    "geo": {
+      "lat": "19.281",
+      "lon": "-72.339"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0551-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Marmont",
+      "en": "7e Section Marmont",
+      "slug": "7e-section-marmont-ht0551-07"
+    },
+    "code": {
+      "id": "HT0551-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0551",
+      "level": 2,
+      "name": {
+        "local": "Saint-Michel de l'Attalaye",
+        "en": "Saint-Michel de l'Attalaye",
+        "slug": "saint-michel-de-lattalaye-ht0551"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0551",
+        "level": 2,
+        "name": {
+          "local": "Saint-Michel de l'Attalaye",
+          "en": "Saint-Michel de l'Attalaye",
+          "slug": "saint-michel-de-lattalaye-ht0551"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5121"
+    ],
+    "geo": {
+      "lat": "19.318",
+      "lon": "-72.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0551-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section l'Attalaye",
+      "en": "8e Section l'Attalaye",
+      "slug": "8e-section-lattalaye-ht0551-08"
+    },
+    "code": {
+      "id": "HT0551-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0551",
+      "level": 2,
+      "name": {
+        "local": "Saint-Michel de l'Attalaye",
+        "en": "Saint-Michel de l'Attalaye",
+        "slug": "saint-michel-de-lattalaye-ht0551"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0551",
+        "level": 2,
+        "name": {
+          "local": "Saint-Michel de l'Attalaye",
+          "en": "Saint-Michel de l'Attalaye",
+          "slug": "saint-michel-de-lattalaye-ht0551"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5121"
+    ],
+    "geo": {
+      "lat": "19.331",
+      "lon": "-72.279"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

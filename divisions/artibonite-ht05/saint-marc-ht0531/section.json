@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0531-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Deluge",
+      "en": "1re Section Deluge",
+      "slug": "1re-section-deluge-ht0531-01"
+    },
+    "code": {
+      "id": "HT0531-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0531",
+      "level": 2,
+      "name": {
+        "local": "Saint-Marc",
+        "en": "Saint-Marc",
+        "slug": "saint-marc-ht0531"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0531",
+        "level": 2,
+        "name": {
+          "local": "Saint-Marc",
+          "en": "Saint-Marc",
+          "slug": "saint-marc-ht0531"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4311"
+    ],
+    "geo": {
+      "lat": "18.974",
+      "lon": "-72.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0531-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bois Neuf",
+      "en": "2e Section Bois Neuf",
+      "slug": "2e-section-bois-neuf-ht0531-02"
+    },
+    "code": {
+      "id": "HT0531-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0531",
+      "level": 2,
+      "name": {
+        "local": "Saint-Marc",
+        "en": "Saint-Marc",
+        "slug": "saint-marc-ht0531"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0531",
+        "level": 2,
+        "name": {
+          "local": "Saint-Marc",
+          "en": "Saint-Marc",
+          "slug": "saint-marc-ht0531"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4311"
+    ],
+    "geo": {
+      "lat": "19.048",
+      "lon": "-72.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0531-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Goyavier",
+      "en": "3e Section Goyavier",
+      "slug": "3e-section-goyavier-ht0531-03"
+    },
+    "code": {
+      "id": "HT0531-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0531",
+      "level": 2,
+      "name": {
+        "local": "Saint-Marc",
+        "en": "Saint-Marc",
+        "slug": "saint-marc-ht0531"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0531",
+        "level": 2,
+        "name": {
+          "local": "Saint-Marc",
+          "en": "Saint-Marc",
+          "slug": "saint-marc-ht0531"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4310"
+    ],
+    "geo": {
+      "lat": "19.031",
+      "lon": "-72.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0531-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Lalouère",
+      "en": "4e Section Lalouere",
+      "slug": "4e-section-lalouere-ht0531-04"
+    },
+    "code": {
+      "id": "HT0531-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0531",
+      "level": 2,
+      "name": {
+        "local": "Saint-Marc",
+        "en": "Saint-Marc",
+        "slug": "saint-marc-ht0531"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0531",
+        "level": 2,
+        "name": {
+          "local": "Saint-Marc",
+          "en": "Saint-Marc",
+          "slug": "saint-marc-ht0531"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4323"
+    ],
+    "geo": {
+      "lat": "19.094",
+      "lon": "-72.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0531-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Bocozelle",
+      "en": "5e Section Bocozelle",
+      "slug": "5e-section-bocozelle-ht0531-05"
+    },
+    "code": {
+      "id": "HT0531-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0531",
+      "level": 2,
+      "name": {
+        "local": "Saint-Marc",
+        "en": "Saint-Marc",
+        "slug": "saint-marc-ht0531"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0531",
+        "level": 2,
+        "name": {
+          "local": "Saint-Marc",
+          "en": "Saint-Marc",
+          "slug": "saint-marc-ht0531"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4310"
+    ],
+    "geo": {
+      "lat": "19.188",
+      "lon": "-72.695"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0531-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Charrette",
+      "en": "6e Section Charrette",
+      "slug": "6e-section-charrette-ht0531-06"
+    },
+    "code": {
+      "id": "HT0531-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0531",
+      "level": 2,
+      "name": {
+        "local": "Saint-Marc",
+        "en": "Saint-Marc",
+        "slug": "saint-marc-ht0531"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0531",
+        "level": 2,
+        "name": {
+          "local": "Saint-Marc",
+          "en": "Saint-Marc",
+          "slug": "saint-marc-ht0531"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4310"
+    ],
+    "geo": {
+      "lat": "19.078",
+      "lon": "-72.67"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

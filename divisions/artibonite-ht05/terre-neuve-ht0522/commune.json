@@ -1,0 +1,49 @@
+{
+  "id": "HT0522",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Terre Neuve",
+    "en": "Terre Neuve",
+    "slug": "terre-neuve-ht0522"
+  },
+  "code": {
+    "id": "HT0522",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT05",
+    "level": 1,
+    "name": {
+      "local": "Artibonite",
+      "en": "Artibonite",
+      "slug": "artibonite-ht05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT4220"
+  ],
+  "geo": {
+    "lat": "19.623",
+    "lon": "-72.802"
+  },
+  "metadata": {},
+  "source": {}
+}

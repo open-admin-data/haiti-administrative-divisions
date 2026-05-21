@@ -1,0 +1,218 @@
+# North-East — Haiti Administrative Divisions
+
+> 13 communes, 36 communal sections
+> Code: HT04
+> Coordinates: 19.497, -71.891
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Communes
+
+### Capotille
+
+Code: HT0422, Coordinates: 19.462, -71.707
+Communal Sections: 2
+
+#### 1re Section Capotille
+
+Code: HT0422-01, Postal: HT2220, Coordinates: 19.472, -71.7
+
+#### 2e Section Lamine
+
+Code: HT0422-02, Postal: HT2220, Coordinates: 19.424, -71.734
+
+### Caracol
+
+Code: HT0434, Coordinates: 19.687, -72.01
+Communal Sections: 2
+
+#### 1re Section Champin
+
+Code: HT0434-01, Postal: HT2340, Coordinates: 19.67, -72.035
+
+#### 2e Section Glaudine ou &#34;Jacquesil&#34;
+
+Code: HT0434-02, Postal: HT2340, Coordinates: 19.686, -71.983
+
+### Carice
+
+Code: HT0442, Coordinates: 19.356, -71.823
+Communal Sections: 2
+
+#### 1re Section Bois Camelle
+
+Code: HT0442-01, Postal: HT2420, Coordinates: 19.396, -71.857
+
+#### 2e Section Rose Bonite
+
+Code: HT0442-02, Postal: HT2420, Coordinates: 19.328, -71.796
+
+### Ferrier
+
+Code: HT0412, Coordinates: 19.645, -71.763
+Communal Sections: 1
+
+#### 1re Section Bas Maribahoux
+
+Code: HT0412-01, Postal: HT2120, Coordinates: 19.645, -71.763
+
+### Fort-Liberté (Fort-Liberte)
+
+Code: HT0411, Coordinates: 19.569, -71.85
+Communal Sections: 4
+
+#### 1re Section Dumas
+
+Code: HT0411-01, Postal: HT2111, Coordinates: 19.628, -71.813
+
+#### 2e Section Bayaha
+
+Code: HT0411-02, Postal: HT2110, Coordinates: 19.613, -71.867
+
+#### 3e Section Loiseau
+
+Code: HT0411-03, Postal: HT2112, Coordinates: 19.49, -71.859
+
+#### 4e Section Haut Madeleine
+
+Code: HT0411-04, Postal: HT2130, Coordinates: 19.48, -71.912
+
+### Mombin Crochu
+
+Code: HT0443, Coordinates: 19.339, -71.9
+Communal Sections: 2
+
+#### 1re Section Sans Souci
+
+Code: HT0443-01, Postal: HT2430, Coordinates: 19.362, -71.955
+
+#### 2e Section Bois Laurence
+
+Code: HT0443-02, Postal: HT2431, Coordinates: 19.327, -71.862
+
+### Mont-Organisé (Mont-Organise)
+
+Code: HT0423, Coordinates: 19.387, -71.78
+Communal Sections: 2
+
+#### 1re Section Savanette
+
+Code: HT0423-01, Postal: HT2230, Coordinates: 19.375, -71.754
+
+#### 2e Section Bois Poux
+
+Code: HT0423-02, Postal: HT2420, Coordinates: 19.405, -71.817
+
+### Ouanaminthe
+
+Code: HT0421, Coordinates: 19.497, -71.771
+Communal Sections: 5
+
+#### 1re Section Haut Maribahoux
+
+Code: HT0421-01, Postal: HT2210, Coordinates: 19.557, -71.764
+
+#### 2e Section Acul des Pins
+
+Code: HT0421-02, Postal: HT2112, Coordinates: 19.489, -71.819
+
+#### 3e Section Savane Longue
+
+Code: HT0421-03, Postal: HT2220, Coordinates: 19.489, -71.731
+
+#### 4e Section Savane au Lait
+
+Code: HT0421-04, Postal: HT2210, Coordinates: 19.493, -71.776
+
+#### 5e Section Gens de Nantes
+
+Code: HT0421-05, Postal: HT2230, Coordinates: 19.432, -71.769
+
+### Perches
+
+Code: HT0413, Coordinates: 19.515, -71.931
+Communal Sections: 2
+
+#### 1re Section Haut des Perches
+
+Code: HT0413-01, Postal: HT2130, Coordinates: 19.5, -71.931
+
+#### 2e Section Bas des Perches
+
+Code: HT0413-02, Postal: HT2130, Coordinates: 19.528, -71.932
+
+### Sainte Suzanne
+
+Code: HT0432, Coordinates: 19.533, -72.061
+Communal Sections: 6
+
+#### 1re Section Foulon
+
+Code: HT0432-01, Postal: HT2320, Coordinates: 19.607, -72.099
+
+#### 2e Section Bois Blanc
+
+Code: HT0432-02, Postal: HT2320, Coordinates: 19.562, -72.097
+
+#### 3e Section Cotelette
+
+Code: HT0432-03, Postal: HT2320, Coordinates: 19.54, -72.064
+
+#### 4e Section Sarazin
+
+Code: HT0432-04, Postal: HT2320, Coordinates: 19.573, -72.068
+
+#### 5e Section Moka Neuf
+
+Code: HT0432-05, Postal: HT2321, Coordinates: 19.508, -72.052
+
+#### 6e Section Fond Bleu
+
+Code: HT0432-06, Postal: HT2321, Coordinates: 19.463, -72.039
+
+### Terrier Rouge
+
+Code: HT0433, Coordinates: 19.628, -71.944
+Communal Sections: 2
+
+#### 1re Section Fond Blanc
+
+Code: HT0433-01, Postal: HT2332, Coordinates: 19.663, -71.936
+
+#### 2e Section Grand Bassin
+
+Code: HT0433-02, Postal: HT2130, Coordinates: 19.569, -71.923
+
+### Trou du Nord
+
+Code: HT0431, Coordinates: 19.582, -72.013
+Communal Sections: 3
+
+#### 1re Section Garcin
+
+Code: HT0431-01, Postal: HT2310, Coordinates: 19.625, -72.004
+
+#### 2e Section Roucou
+
+Code: HT0431-02, Postal: HT2310, Coordinates: 19.561, -71.978
+
+#### 3e Section Roche Plate
+
+Code: HT0431-03, Postal: HT2320, Coordinates: 19.595, -72.042
+
+### Vallières (Vallieres)
+
+Code: HT0441, Coordinates: 19.441, -71.949
+Communal Sections: 3
+
+#### 1re Section Trois Palmistes
+
+Code: HT0441-01, Postal: HT2410, Coordinates: 19.428, -71.919
+
+#### 2e Section Ecrevisse ou Grosse Roche
+
+Code: HT0441-02, Postal: HT2321, Coordinates: 19.483, -71.989
+
+#### 3e Section Corosse
+
+Code: HT0441-03, Postal: HT2430, Coordinates: 19.427, -71.997
+

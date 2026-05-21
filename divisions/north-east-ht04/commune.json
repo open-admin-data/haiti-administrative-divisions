@@ -1,0 +1,639 @@
+[
+  {
+    "id": "HT0422",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Capotille",
+      "en": "Capotille",
+      "slug": "capotille-ht0422"
+    },
+    "code": {
+      "id": "HT0422",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT2220"
+    ],
+    "geo": {
+      "lat": "19.462",
+      "lon": "-71.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0434",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Caracol",
+      "en": "Caracol",
+      "slug": "caracol-ht0434"
+    },
+    "code": {
+      "id": "HT0434",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT2340"
+    ],
+    "geo": {
+      "lat": "19.687",
+      "lon": "-72.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0442",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Carice",
+      "en": "Carice",
+      "slug": "carice-ht0442"
+    },
+    "code": {
+      "id": "HT0442",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT2420"
+    ],
+    "geo": {
+      "lat": "19.356",
+      "lon": "-71.823"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0412",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ferrier",
+      "en": "Ferrier",
+      "slug": "ferrier-ht0412"
+    },
+    "code": {
+      "id": "HT0412",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 1
+    },
+    "zip_codes": [
+      "HT2120"
+    ],
+    "geo": {
+      "lat": "19.645",
+      "lon": "-71.763"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0411",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Fort-Liberté",
+      "en": "Fort-Liberte",
+      "slug": "fort-liberte-ht0411"
+    },
+    "code": {
+      "id": "HT0411",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT2110"
+    ],
+    "geo": {
+      "lat": "19.569",
+      "lon": "-71.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0443",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Mombin Crochu",
+      "en": "Mombin Crochu",
+      "slug": "mombin-crochu-ht0443"
+    },
+    "code": {
+      "id": "HT0443",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT2431"
+    ],
+    "geo": {
+      "lat": "19.339",
+      "lon": "-71.9"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0423",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Mont-Organisé",
+      "en": "Mont-Organise",
+      "slug": "mont-organise-ht0423"
+    },
+    "code": {
+      "id": "HT0423",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT2230"
+    ],
+    "geo": {
+      "lat": "19.387",
+      "lon": "-71.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0421",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ouanaminthe",
+      "en": "Ouanaminthe",
+      "slug": "ouanaminthe-ht0421"
+    },
+    "code": {
+      "id": "HT0421",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT2210"
+    ],
+    "geo": {
+      "lat": "19.497",
+      "lon": "-71.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0413",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Perches",
+      "en": "Perches",
+      "slug": "perches-ht0413"
+    },
+    "code": {
+      "id": "HT0413",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT2130"
+    ],
+    "geo": {
+      "lat": "19.515",
+      "lon": "-71.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0432",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Sainte Suzanne",
+      "en": "Sainte Suzanne",
+      "slug": "sainte-suzanne-ht0432"
+    },
+    "code": {
+      "id": "HT0432",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT2321"
+    ],
+    "geo": {
+      "lat": "19.533",
+      "lon": "-72.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0433",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Terrier Rouge",
+      "en": "Terrier Rouge",
+      "slug": "terrier-rouge-ht0433"
+    },
+    "code": {
+      "id": "HT0433",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT2330"
+    ],
+    "geo": {
+      "lat": "19.628",
+      "lon": "-71.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0431",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Trou du Nord",
+      "en": "Trou du Nord",
+      "slug": "trou-du-nord-ht0431"
+    },
+    "code": {
+      "id": "HT0431",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT2310"
+    ],
+    "geo": {
+      "lat": "19.582",
+      "lon": "-72.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0441",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Vallières",
+      "en": "Vallieres",
+      "slug": "vallieres-ht0441"
+    },
+    "code": {
+      "id": "HT0441",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT2410"
+    ],
+    "geo": {
+      "lat": "19.441",
+      "lon": "-71.949"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

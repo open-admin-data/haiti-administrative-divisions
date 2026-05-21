@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HT0543-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Poteneau",
+      "en": "1re Section Poteneau",
+      "slug": "1re-section-poteneau-ht0543-01"
+    },
+    "code": {
+      "id": "HT0543-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0543",
+      "level": 2,
+      "name": {
+        "local": "Grande Saline",
+        "en": "Grande Saline",
+        "slug": "grande-saline-ht0543"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0543",
+        "level": 2,
+        "name": {
+          "local": "Grande Saline",
+          "en": "Grande Saline",
+          "slug": "grande-saline-ht0543"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4440"
+    ],
+    "geo": {
+      "lat": "19.257",
+      "lon": "-72.661"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

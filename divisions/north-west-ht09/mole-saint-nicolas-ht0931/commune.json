@@ -1,0 +1,49 @@
+{
+  "id": "HT0931",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Môle Saint Nicolas",
+    "en": "Mole Saint Nicolas",
+    "slug": "mole-saint-nicolas-ht0931"
+  },
+  "code": {
+    "id": "HT0931",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT09",
+    "level": 1,
+    "name": {
+      "local": "Nord-Ouest",
+      "en": "North-West",
+      "slug": "north-west-ht09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT3320"
+  ],
+  "geo": {
+    "lat": "19.771",
+    "lon": "-73.376"
+  },
+  "metadata": {},
+  "source": {}
+}

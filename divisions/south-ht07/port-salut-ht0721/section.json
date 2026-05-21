@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0721-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Barbois",
+      "en": "1re Section Barbois",
+      "slug": "1re-section-barbois-ht0721-01"
+    },
+    "code": {
+      "id": "HT0721-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0721",
+      "level": 2,
+      "name": {
+        "local": "Port-Salut",
+        "en": "Port-Salut",
+        "slug": "port-salut-ht0721"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0721",
+        "level": 2,
+        "name": {
+          "local": "Port-Salut",
+          "en": "Port-Salut",
+          "slug": "port-salut-ht0721"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8230"
+    ],
+    "geo": {
+      "lat": "18.109",
+      "lon": "-73.886"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0721-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Dumont",
+      "en": "2e Section Dumont",
+      "slug": "2e-section-dumont-ht0721-02"
+    },
+    "code": {
+      "id": "HT0721-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0721",
+      "level": 2,
+      "name": {
+        "local": "Port-Salut",
+        "en": "Port-Salut",
+        "slug": "port-salut-ht0721"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0721",
+        "level": 2,
+        "name": {
+          "local": "Port-Salut",
+          "en": "Port-Salut",
+          "slug": "port-salut-ht0721"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8210"
+    ],
+    "geo": {
+      "lat": "18.052",
+      "lon": "-73.894"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

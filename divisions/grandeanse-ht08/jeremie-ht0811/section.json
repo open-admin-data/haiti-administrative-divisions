@@ -1,0 +1,506 @@
+[
+  {
+    "id": "HT0811-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Basse Voldrogue",
+      "en": "1re Section Basse Voldrogue",
+      "slug": "1re-section-basse-voldrogue-ht0811-01"
+    },
+    "code": {
+      "id": "HT0811-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0811",
+      "level": 2,
+      "name": {
+        "local": "Jérémie",
+        "en": "Jeremie",
+        "slug": "jeremie-ht0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0811",
+        "level": 2,
+        "name": {
+          "local": "Jérémie",
+          "en": "Jeremie",
+          "slug": "jeremie-ht0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7110"
+    ],
+    "geo": {
+      "lat": "18.591",
+      "lon": "-74.095"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0811-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Haute Voldrogue",
+      "en": "2e Section Haute Voldrogue",
+      "slug": "2e-section-haute-voldrogue-ht0811-02"
+    },
+    "code": {
+      "id": "HT0811-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0811",
+      "level": 2,
+      "name": {
+        "local": "Jérémie",
+        "en": "Jeremie",
+        "slug": "jeremie-ht0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0811",
+        "level": 2,
+        "name": {
+          "local": "Jérémie",
+          "en": "Jeremie",
+          "slug": "jeremie-ht0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7111"
+    ],
+    "geo": {
+      "lat": "18.496",
+      "lon": "-74.114"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0811-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Haute Guinaudee",
+      "en": "3e Section Haute Guinaudee",
+      "slug": "3e-section-haute-guinaudee-ht0811-03"
+    },
+    "code": {
+      "id": "HT0811-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0811",
+      "level": 2,
+      "name": {
+        "local": "Jérémie",
+        "en": "Jeremie",
+        "slug": "jeremie-ht0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0811",
+        "level": 2,
+        "name": {
+          "local": "Jérémie",
+          "en": "Jeremie",
+          "slug": "jeremie-ht0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7112"
+    ],
+    "geo": {
+      "lat": "18.481",
+      "lon": "-74.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0811-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Basse Guinaudee",
+      "en": "4e Section Basse Guinaudee",
+      "slug": "4e-section-basse-guinaudee-ht0811-04"
+    },
+    "code": {
+      "id": "HT0811-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0811",
+      "level": 2,
+      "name": {
+        "local": "Jérémie",
+        "en": "Jeremie",
+        "slug": "jeremie-ht0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0811",
+        "level": 2,
+        "name": {
+          "local": "Jérémie",
+          "en": "Jeremie",
+          "slug": "jeremie-ht0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7111"
+    ],
+    "geo": {
+      "lat": "18.595",
+      "lon": "-74.144"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0811-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Ravine à Charles",
+      "en": "5e Section Ravine a Charles",
+      "slug": "5e-section-ravine-a-charles-ht0811-05"
+    },
+    "code": {
+      "id": "HT0811-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0811",
+      "level": 2,
+      "name": {
+        "local": "Jérémie",
+        "en": "Jeremie",
+        "slug": "jeremie-ht0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0811",
+        "level": 2,
+        "name": {
+          "local": "Jérémie",
+          "en": "Jeremie",
+          "slug": "jeremie-ht0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7112"
+    ],
+    "geo": {
+      "lat": "18.541",
+      "lon": "-74.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0811-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Îles Blanches",
+      "en": "6e Section Îles Blanches",
+      "slug": "6e-section-les-blanches-ht0811-06"
+    },
+    "code": {
+      "id": "HT0811-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0811",
+      "level": 2,
+      "name": {
+        "local": "Jérémie",
+        "en": "Jeremie",
+        "slug": "jeremie-ht0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0811",
+        "level": 2,
+        "name": {
+          "local": "Jérémie",
+          "en": "Jeremie",
+          "slug": "jeremie-ht0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7140"
+    ],
+    "geo": {
+      "lat": "18.521",
+      "lon": "-74.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0811-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Marfranc ou Grande Rivière",
+      "en": "7e Section Marfranc ou Grande Riviere",
+      "slug": "7e-section-marfranc-ou-grande-riviere-ht0811-07"
+    },
+    "code": {
+      "id": "HT0811-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0811",
+      "level": 2,
+      "name": {
+        "local": "Jérémie",
+        "en": "Jeremie",
+        "slug": "jeremie-ht0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0811",
+        "level": 2,
+        "name": {
+          "local": "Jérémie",
+          "en": "Jeremie",
+          "slug": "jeremie-ht0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7111"
+    ],
+    "geo": {
+      "lat": "18.61",
+      "lon": "-74.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0811-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Fond Rouge Dahere",
+      "en": "8e Section Fond Rouge Dahere",
+      "slug": "8e-section-fond-rouge-dahere-ht0811-08"
+    },
+    "code": {
+      "id": "HT0811-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0811",
+      "level": 2,
+      "name": {
+        "local": "Jérémie",
+        "en": "Jeremie",
+        "slug": "jeremie-ht0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0811",
+        "level": 2,
+        "name": {
+          "local": "Jérémie",
+          "en": "Jeremie",
+          "slug": "jeremie-ht0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7111"
+    ],
+    "geo": {
+      "lat": "18.632",
+      "lon": "-74.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0811-09",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "9e Section Fond Rouge Torbeck",
+      "en": "9e Section Fond Rouge Torbeck",
+      "slug": "9e-section-fond-rouge-torbeck-ht0811-09"
+    },
+    "code": {
+      "id": "HT0811-09",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0811",
+      "level": 2,
+      "name": {
+        "local": "Jérémie",
+        "en": "Jeremie",
+        "slug": "jeremie-ht0811"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0811",
+        "level": 2,
+        "name": {
+          "local": "Jérémie",
+          "en": "Jeremie",
+          "slug": "jeremie-ht0811"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7111"
+    ],
+    "geo": {
+      "lat": "18.654",
+      "lon": "-74.18"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

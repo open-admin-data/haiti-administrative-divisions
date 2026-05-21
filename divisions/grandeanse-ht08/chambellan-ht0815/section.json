@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0815-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Dejean",
+      "en": "1re Section Dejean",
+      "slug": "1re-section-dejean-ht0815-01"
+    },
+    "code": {
+      "id": "HT0815-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0815",
+      "level": 2,
+      "name": {
+        "local": "Chambellan",
+        "en": "Chambellan",
+        "slug": "chambellan-ht0815"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0815",
+        "level": 2,
+        "name": {
+          "local": "Chambellan",
+          "en": "Chambellan",
+          "slug": "chambellan-ht0815"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7150"
+    ],
+    "geo": {
+      "lat": "18.536",
+      "lon": "-74.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0815-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Boucan",
+      "en": "2e Section Boucan",
+      "slug": "2e-section-boucan-ht0815-02"
+    },
+    "code": {
+      "id": "HT0815-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0815",
+      "level": 2,
+      "name": {
+        "local": "Chambellan",
+        "en": "Chambellan",
+        "slug": "chambellan-ht0815"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0815",
+        "level": 2,
+        "name": {
+          "local": "Chambellan",
+          "en": "Chambellan",
+          "slug": "chambellan-ht0815"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7150"
+    ],
+    "geo": {
+      "lat": "18.514",
+      "lon": "-74.353"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "HT0372",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Pilate",
+    "en": "Pilate",
+    "slug": "pilate-ht0372"
+  },
+  "code": {
+    "id": "HT0372",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 8
+  },
+  "zip_codes": [
+    "HT1720"
+  ],
+  "geo": {
+    "lat": "19.687",
+    "lon": "-72.542"
+  },
+  "metadata": {},
+  "source": {}
+}

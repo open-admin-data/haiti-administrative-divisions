@@ -1,0 +1,737 @@
+[
+  {
+    "id": "HT0523",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Anse Rouge",
+      "en": "Anse Rouge",
+      "slug": "anse-rouge-ht0523"
+    },
+    "code": {
+      "id": "HT0523",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT4230"
+    ],
+    "geo": {
+      "lat": "19.622",
+      "lon": "-72.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0544",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Desdunes",
+      "en": "Desdunes",
+      "slug": "desdunes-ht0544"
+    },
+    "code": {
+      "id": "HT0544",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 1
+    },
+    "zip_codes": [
+      "HT4440"
+    ],
+    "geo": {
+      "lat": "19.314",
+      "lon": "-72.69"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0541",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Dessalines",
+      "en": "Dessalines",
+      "slug": "dessalines-ht0541"
+    },
+    "code": {
+      "id": "HT0541",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT4111"
+    ],
+    "geo": {
+      "lat": "19.224",
+      "lon": "-72.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0512",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ennery",
+      "en": "Ennery",
+      "slug": "ennery-ht0512"
+    },
+    "code": {
+      "id": "HT0512",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT4120"
+    ],
+    "geo": {
+      "lat": "19.49",
+      "lon": "-72.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0511",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Gonaïves",
+      "en": "Gonaives",
+      "slug": "gonaives-ht0511"
+    },
+    "code": {
+      "id": "HT0511",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT4110"
+    ],
+    "geo": {
+      "lat": "19.493",
+      "lon": "-72.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0543",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Grande Saline",
+      "en": "Grande Saline",
+      "slug": "grande-saline-ht0543"
+    },
+    "code": {
+      "id": "HT0543",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 1
+    },
+    "zip_codes": [
+      "HT4440"
+    ],
+    "geo": {
+      "lat": "19.257",
+      "lon": "-72.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0521",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Gros Morne",
+      "en": "Gros Morne",
+      "slug": "gros-morne-ht0521"
+    },
+    "code": {
+      "id": "HT0521",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 8
+    },
+    "zip_codes": [
+      "HT4210"
+    ],
+    "geo": {
+      "lat": "19.706",
+      "lon": "-72.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0513",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "L'Estère",
+      "en": "L'Estere",
+      "slug": "lestere-ht0513"
+    },
+    "code": {
+      "id": "HT0513",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT4130"
+    ],
+    "geo": {
+      "lat": "19.364",
+      "lon": "-72.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0533",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "La Chapelle",
+      "en": "La Chapelle",
+      "slug": "la-chapelle-ht0533"
+    },
+    "code": {
+      "id": "HT0533",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT4321"
+    ],
+    "geo": {
+      "lat": "18.921",
+      "lon": "-72.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0552",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Marmelade",
+      "en": "Marmelade",
+      "slug": "marmelade-ht0552"
+    },
+    "code": {
+      "id": "HT0552",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT4510"
+    ],
+    "geo": {
+      "lat": "19.527",
+      "lon": "-72.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0542",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Petite Rivière de l'Artibonite",
+      "en": "Petite Riviere de l'Artibonite",
+      "slug": "petite-riviere-de-lartibonite-ht0542"
+    },
+    "code": {
+      "id": "HT0542",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT4421"
+    ],
+    "geo": {
+      "lat": "19.07",
+      "lon": "-72.34"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0531",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Saint-Marc",
+      "en": "Saint-Marc",
+      "slug": "saint-marc-ht0531"
+    },
+    "code": {
+      "id": "HT0531",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT4310"
+    ],
+    "geo": {
+      "lat": "19.102",
+      "lon": "-72.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0551",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Saint-Michel de l'Attalaye",
+      "en": "Saint-Michel de l'Attalaye",
+      "slug": "saint-michel-de-lattalaye-ht0551"
+    },
+    "code": {
+      "id": "HT0551",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 8
+    },
+    "zip_codes": [
+      "HT5121"
+    ],
+    "geo": {
+      "lat": "19.348",
+      "lon": "-72.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0522",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Terre Neuve",
+      "en": "Terre Neuve",
+      "slug": "terre-neuve-ht0522"
+    },
+    "code": {
+      "id": "HT0522",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT4220"
+    ],
+    "geo": {
+      "lat": "19.623",
+      "lon": "-72.802"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0532",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Verrettes",
+      "en": "Verrettes",
+      "slug": "verrettes-ht0532"
+    },
+    "code": {
+      "id": "HT0532",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT05",
+      "level": 1,
+      "name": {
+        "local": "Artibonite",
+        "en": "Artibonite",
+        "slug": "artibonite-ht05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT4322"
+    ],
+    "geo": {
+      "lat": "19.037",
+      "lon": "-72.502"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

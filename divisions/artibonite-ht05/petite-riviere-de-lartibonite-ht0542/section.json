@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0542-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bas Coursin I",
+      "en": "1re Section Bas Coursin I",
+      "slug": "1re-section-bas-coursin-i-ht0542-01"
+    },
+    "code": {
+      "id": "HT0542-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0542",
+      "level": 2,
+      "name": {
+        "local": "Petite Rivière de l'Artibonite",
+        "en": "Petite Riviere de l'Artibonite",
+        "slug": "petite-riviere-de-lartibonite-ht0542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0542",
+        "level": 2,
+        "name": {
+          "local": "Petite Rivière de l'Artibonite",
+          "en": "Petite Riviere de l'Artibonite",
+          "slug": "petite-riviere-de-lartibonite-ht0542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4410"
+    ],
+    "geo": {
+      "lat": "19.181",
+      "lon": "-72.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0542-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bas Coursin II",
+      "en": "2e Section Bas Coursin II",
+      "slug": "2e-section-bas-coursin-ii-ht0542-02"
+    },
+    "code": {
+      "id": "HT0542-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0542",
+      "level": 2,
+      "name": {
+        "local": "Petite Rivière de l'Artibonite",
+        "en": "Petite Riviere de l'Artibonite",
+        "slug": "petite-riviere-de-lartibonite-ht0542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0542",
+        "level": 2,
+        "name": {
+          "local": "Petite Rivière de l'Artibonite",
+          "en": "Petite Riviere de l'Artibonite",
+          "slug": "petite-riviere-de-lartibonite-ht0542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4111"
+    ],
+    "geo": {
+      "lat": "19.149",
+      "lon": "-72.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0542-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Labady",
+      "en": "3e Section Labady",
+      "slug": "3e-section-labady-ht0542-03"
+    },
+    "code": {
+      "id": "HT0542-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0542",
+      "level": 2,
+      "name": {
+        "local": "Petite Rivière de l'Artibonite",
+        "en": "Petite Riviere de l'Artibonite",
+        "slug": "petite-riviere-de-lartibonite-ht0542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0542",
+        "level": 2,
+        "name": {
+          "local": "Petite Rivière de l'Artibonite",
+          "en": "Petite Riviere de l'Artibonite",
+          "slug": "petite-riviere-de-lartibonite-ht0542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4320"
+    ],
+    "geo": {
+      "lat": "19.086",
+      "lon": "-72.44"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0542-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Savane à Roche",
+      "en": "4e Section Savane a Roche",
+      "slug": "4e-section-savane-a-roche-ht0542-04"
+    },
+    "code": {
+      "id": "HT0542-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0542",
+      "level": 2,
+      "name": {
+        "local": "Petite Rivière de l'Artibonite",
+        "en": "Petite Riviere de l'Artibonite",
+        "slug": "petite-riviere-de-lartibonite-ht0542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0542",
+        "level": 2,
+        "name": {
+          "local": "Petite Rivière de l'Artibonite",
+          "en": "Petite Riviere de l'Artibonite",
+          "slug": "petite-riviere-de-lartibonite-ht0542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4421"
+    ],
+    "geo": {
+      "lat": "18.993",
+      "lon": "-72.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0542-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Perodin",
+      "en": "5e Section Perodin",
+      "slug": "5e-section-perodin-ht0542-05"
+    },
+    "code": {
+      "id": "HT0542-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0542",
+      "level": 2,
+      "name": {
+        "local": "Petite Rivière de l'Artibonite",
+        "en": "Petite Riviere de l'Artibonite",
+        "slug": "petite-riviere-de-lartibonite-ht0542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0542",
+        "level": 2,
+        "name": {
+          "local": "Petite Rivière de l'Artibonite",
+          "en": "Petite Riviere de l'Artibonite",
+          "slug": "petite-riviere-de-lartibonite-ht0542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4111"
+    ],
+    "geo": {
+      "lat": "19.116",
+      "lon": "-72.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0542-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Medor",
+      "en": "6e Section Medor",
+      "slug": "6e-section-medor-ht0542-06"
+    },
+    "code": {
+      "id": "HT0542-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0542",
+      "level": 2,
+      "name": {
+        "local": "Petite Rivière de l'Artibonite",
+        "en": "Petite Riviere de l'Artibonite",
+        "slug": "petite-riviere-de-lartibonite-ht0542"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0542",
+        "level": 2,
+        "name": {
+          "local": "Petite Rivière de l'Artibonite",
+          "en": "Petite Riviere de l'Artibonite",
+          "slug": "petite-riviere-de-lartibonite-ht0542"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4421"
+    ],
+    "geo": {
+      "lat": "19.057",
+      "lon": "-72.297"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

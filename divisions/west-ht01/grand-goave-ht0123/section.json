@@ -1,0 +1,394 @@
+[
+  {
+    "id": "HT0123-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Tête-à-Boeuf",
+      "en": "1re Section Tete-a-Boeuf",
+      "slug": "1re-section-tete-a-boeuf-ht0123-01"
+    },
+    "code": {
+      "id": "HT0123-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0123",
+      "level": 2,
+      "name": {
+        "local": "Grand-Goâve",
+        "en": "Grand-Goave",
+        "slug": "grand-goave-ht0123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0123",
+        "level": 2,
+        "name": {
+          "local": "Grand-Goâve",
+          "en": "Grand-Goave",
+          "slug": "grand-goave-ht0123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6230"
+    ],
+    "geo": {
+      "lat": "18.403",
+      "lon": "-72.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0123-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Tête-à-Boeuf",
+      "en": "2e Section Tete-a-Boeuf",
+      "slug": "2e-section-tete-a-boeuf-ht0123-02"
+    },
+    "code": {
+      "id": "HT0123-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0123",
+      "level": 2,
+      "name": {
+        "local": "Grand-Goâve",
+        "en": "Grand-Goave",
+        "slug": "grand-goave-ht0123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0123",
+        "level": 2,
+        "name": {
+          "local": "Grand-Goâve",
+          "en": "Grand-Goave",
+          "slug": "grand-goave-ht0123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6121"
+    ],
+    "geo": {
+      "lat": "18.335",
+      "lon": "-72.806"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0123-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Moussambe",
+      "en": "3e Section Moussambe",
+      "slug": "3e-section-moussambe-ht0123-03"
+    },
+    "code": {
+      "id": "HT0123-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0123",
+      "level": 2,
+      "name": {
+        "local": "Grand-Goâve",
+        "en": "Grand-Goave",
+        "slug": "grand-goave-ht0123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0123",
+        "level": 2,
+        "name": {
+          "local": "Grand-Goâve",
+          "en": "Grand-Goave",
+          "slug": "grand-goave-ht0123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9210"
+    ],
+    "geo": {
+      "lat": "18.29",
+      "lon": "-72.781"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0123-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Moussambe",
+      "en": "4e Section Moussambe",
+      "slug": "4e-section-moussambe-ht0123-04"
+    },
+    "code": {
+      "id": "HT0123-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0123",
+      "level": 2,
+      "name": {
+        "local": "Grand-Goâve",
+        "en": "Grand-Goave",
+        "slug": "grand-goave-ht0123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0123",
+        "level": 2,
+        "name": {
+          "local": "Grand-Goâve",
+          "en": "Grand-Goave",
+          "slug": "grand-goave-ht0123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6230"
+    ],
+    "geo": {
+      "lat": "18.329",
+      "lon": "-72.754"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0123-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Grande Colline",
+      "en": "5e Section Grande Colline",
+      "slug": "5e-section-grande-colline-ht0123-05"
+    },
+    "code": {
+      "id": "HT0123-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0123",
+      "level": 2,
+      "name": {
+        "local": "Grand-Goâve",
+        "en": "Grand-Goave",
+        "slug": "grand-goave-ht0123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0123",
+        "level": 2,
+        "name": {
+          "local": "Grand-Goâve",
+          "en": "Grand-Goave",
+          "slug": "grand-goave-ht0123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6211"
+    ],
+    "geo": {
+      "lat": "18.352",
+      "lon": "-72.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0123-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Grande Colline",
+      "en": "6e Section Grande Colline",
+      "slug": "6e-section-grande-colline-ht0123-06"
+    },
+    "code": {
+      "id": "HT0123-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0123",
+      "level": 2,
+      "name": {
+        "local": "Grand-Goâve",
+        "en": "Grand-Goave",
+        "slug": "grand-goave-ht0123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0123",
+        "level": 2,
+        "name": {
+          "local": "Grand-Goâve",
+          "en": "Grand-Goave",
+          "slug": "grand-goave-ht0123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9140"
+    ],
+    "geo": {
+      "lat": "18.324",
+      "lon": "-72.732"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0123-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Gerard",
+      "en": "7e Section Gerard",
+      "slug": "7e-section-gerard-ht0123-07"
+    },
+    "code": {
+      "id": "HT0123-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0123",
+      "level": 2,
+      "name": {
+        "local": "Grand-Goâve",
+        "en": "Grand-Goave",
+        "slug": "grand-goave-ht0123"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0123",
+        "level": 2,
+        "name": {
+          "local": "Grand-Goâve",
+          "en": "Grand-Goave",
+          "slug": "grand-goave-ht0123"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6230"
+    ],
+    "geo": {
+      "lat": "18.397",
+      "lon": "-72.724"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

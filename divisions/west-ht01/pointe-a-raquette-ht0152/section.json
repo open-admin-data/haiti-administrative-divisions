@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0152-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section la Source",
+      "en": "1re Section la Source",
+      "slug": "1re-section-la-source-ht0152-02"
+    },
+    "code": {
+      "id": "HT0152-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0152",
+      "level": 2,
+      "name": {
+        "local": "Pointe à Raquette",
+        "en": "Pointe a Raquette",
+        "slug": "pointe-a-raquette-ht0152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0152",
+        "level": 2,
+        "name": {
+          "local": "Pointe à Raquette",
+          "en": "Pointe a Raquette",
+          "slug": "pointe-a-raquette-ht0152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.884",
+      "lon": "-73.233"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0152-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Grand Vide",
+      "en": "2e Section Grand Vide",
+      "slug": "2e-section-grand-vide-ht0152-03"
+    },
+    "code": {
+      "id": "HT0152-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0152",
+      "level": 2,
+      "name": {
+        "local": "Pointe à Raquette",
+        "en": "Pointe a Raquette",
+        "slug": "pointe-a-raquette-ht0152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0152",
+        "level": 2,
+        "name": {
+          "local": "Pointe à Raquette",
+          "en": "Pointe a Raquette",
+          "slug": "pointe-a-raquette-ht0152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.858",
+      "lon": "-73.164"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0152-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Trou Louis",
+      "en": "3e Section Trou Louis",
+      "slug": "3e-section-trou-louis-ht0152-04"
+    },
+    "code": {
+      "id": "HT0152-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0152",
+      "level": 2,
+      "name": {
+        "local": "Pointe à Raquette",
+        "en": "Pointe a Raquette",
+        "slug": "pointe-a-raquette-ht0152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0152",
+        "level": 2,
+        "name": {
+          "local": "Pointe à Raquette",
+          "en": "Pointe a Raquette",
+          "slug": "pointe-a-raquette-ht0152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.797",
+      "lon": "-73.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0152-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Pointe à Raquette",
+      "en": "4e Section Pointe a Raquette",
+      "slug": "4e-section-pointe-a-raquette-ht0152-05"
+    },
+    "code": {
+      "id": "HT0152-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0152",
+      "level": 2,
+      "name": {
+        "local": "Pointe à Raquette",
+        "en": "Pointe a Raquette",
+        "slug": "pointe-a-raquette-ht0152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0152",
+        "level": 2,
+        "name": {
+          "local": "Pointe à Raquette",
+          "en": "Pointe a Raquette",
+          "slug": "pointe-a-raquette-ht0152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.91",
+      "lon": "-73.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0152-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Gros Mangle",
+      "en": "5e Section Gros Mangle",
+      "slug": "5e-section-gros-mangle-ht0152-01"
+    },
+    "code": {
+      "id": "HT0152-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0152",
+      "level": 2,
+      "name": {
+        "local": "Pointe à Raquette",
+        "en": "Pointe a Raquette",
+        "slug": "pointe-a-raquette-ht0152"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0152",
+        "level": 2,
+        "name": {
+          "local": "Pointe à Raquette",
+          "en": "Pointe a Raquette",
+          "slug": "pointe-a-raquette-ht0152"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.939",
+      "lon": "-73.222"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

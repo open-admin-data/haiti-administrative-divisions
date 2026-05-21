@@ -1,0 +1,49 @@
+{
+  "id": "HT1011",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Miragoâne",
+    "en": "Miragoane",
+    "slug": "miragoane-ht1011"
+  },
+  "code": {
+    "id": "HT1011",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT10",
+    "level": 1,
+    "name": {
+      "local": "Nippes",
+      "en": "Nippes",
+      "slug": "nippes-ht10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT10",
+      "level": 1,
+      "name": {
+        "local": "Nippes",
+        "en": "Nippes",
+        "slug": "nippes-ht10"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT7411"
+  ],
+  "geo": {
+    "lat": "18.341",
+    "lon": "-73.054"
+  },
+  "metadata": {},
+  "source": {}
+}

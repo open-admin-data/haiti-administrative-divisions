@@ -1,0 +1,72 @@
+# Haiti Administrative Divisions
+
+> Open dataset of Haiti's administrative hierarchy:
+> 10 departments, 140 communes, 570 communal sections.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total departments: 10
+- Total communes: 140
+- Total communal sections: 570
+- Coordinates: included (all levels)
+- Last updated: 2026-05-21
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All departments (JSON)](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/data/all-department.json)
+- [All communes (JSON)](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/data/all-commune.json)
+- [All communal sections (JSON)](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/data/all-section.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/data/schema.json)
+
+## Browse by Department
+
+- [Artibonite](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/artibonite-ht05/) — 15 communes, 63 communal sections
+- [Centre](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/centre-ht06/) — 12 communes, 35 communal sections
+- [Grande&#39;Anse](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/grandeanse-ht08/) — 12 communes, 47 communal sections
+- [Nippes](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/nippes-ht10/) — 11 communes, 37 communal sections
+- [North](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/north-ht03/) — 19 communes, 82 communal sections
+- [North-East](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/north-east-ht04/) — 13 communes, 36 communal sections
+- [North-West](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/north-west-ht09/) — 10 communes, 39 communal sections
+- [South](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/south-ht07/) — 18 communes, 69 communal sections
+- [South-East](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/south-east-ht02/) — 10 communes, 50 communal sections
+- [West](https://github.com/open-admin-data/haiti-administrative-divisions/tree/main/divisions/west-ht01/) — 20 communes, 112 communal sections
+
+## Per-Department Full Data
+
+- [Artibonite](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/artibonite-ht05.txt)
+- [Centre](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/centre-ht06.txt)
+- [Grande&#39;Anse](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/grandeanse-ht08.txt)
+- [Nippes](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/nippes-ht10.txt)
+- [North](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/north-ht03.txt)
+- [North-East](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/north-east-ht04.txt)
+- [North-West](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/north-west-ht09.txt)
+- [South](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/south-ht07.txt)
+- [South-East](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/south-east-ht02.txt)
+- [West](https://raw.githubusercontent.com/open-admin-data/haiti-administrative-divisions/main/docs/llms-full/west-ht01.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (department), 2 (commune), 3 (communal section)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Haiti Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/haiti-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

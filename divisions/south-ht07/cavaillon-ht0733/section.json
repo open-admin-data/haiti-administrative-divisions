@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0733-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Boileau",
+      "en": "1re Section Boileau",
+      "slug": "1re-section-boileau-ht0733-01"
+    },
+    "code": {
+      "id": "HT0733-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0733",
+      "level": 2,
+      "name": {
+        "local": "Cavaillon",
+        "en": "Cavaillon",
+        "slug": "cavaillon-ht0733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0733",
+        "level": 2,
+        "name": {
+          "local": "Cavaillon",
+          "en": "Cavaillon",
+          "slug": "cavaillon-ht0733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8330"
+    ],
+    "geo": {
+      "lat": "18.28",
+      "lon": "-73.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0733-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Martineau",
+      "en": "2e Section Martineau",
+      "slug": "2e-section-martineau-ht0733-02"
+    },
+    "code": {
+      "id": "HT0733-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0733",
+      "level": 2,
+      "name": {
+        "local": "Cavaillon",
+        "en": "Cavaillon",
+        "slug": "cavaillon-ht0733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0733",
+        "level": 2,
+        "name": {
+          "local": "Cavaillon",
+          "en": "Cavaillon",
+          "slug": "cavaillon-ht0733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8330"
+    ],
+    "geo": {
+      "lat": "18.307",
+      "lon": "-73.66"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0733-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Gros Marin",
+      "en": "3e Section Gros Marin",
+      "slug": "3e-section-gros-marin-ht0733-03"
+    },
+    "code": {
+      "id": "HT0733-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0733",
+      "level": 2,
+      "name": {
+        "local": "Cavaillon",
+        "en": "Cavaillon",
+        "slug": "cavaillon-ht0733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0733",
+        "level": 2,
+        "name": {
+          "local": "Cavaillon",
+          "en": "Cavaillon",
+          "slug": "cavaillon-ht0733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8330"
+    ],
+    "geo": {
+      "lat": "18.36",
+      "lon": "-73.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0733-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Mare Henri",
+      "en": "4e Section Mare Henri",
+      "slug": "4e-section-mare-henri-ht0733-04"
+    },
+    "code": {
+      "id": "HT0733-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0733",
+      "level": 2,
+      "name": {
+        "local": "Cavaillon",
+        "en": "Cavaillon",
+        "slug": "cavaillon-ht0733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0733",
+        "level": 2,
+        "name": {
+          "local": "Cavaillon",
+          "en": "Cavaillon",
+          "slug": "cavaillon-ht0733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7520"
+    ],
+    "geo": {
+      "lat": "18.396",
+      "lon": "-73.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0733-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Laroque",
+      "en": "5e Section Laroque",
+      "slug": "5e-section-laroque-ht0733-05"
+    },
+    "code": {
+      "id": "HT0733-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0733",
+      "level": 2,
+      "name": {
+        "local": "Cavaillon",
+        "en": "Cavaillon",
+        "slug": "cavaillon-ht0733"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0733",
+        "level": 2,
+        "name": {
+          "local": "Cavaillon",
+          "en": "Cavaillon",
+          "slug": "cavaillon-ht0733"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7520"
+    ],
+    "geo": {
+      "lat": "18.399",
+      "lon": "-73.659"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

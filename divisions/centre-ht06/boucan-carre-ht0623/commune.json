@@ -1,0 +1,49 @@
+{
+  "id": "HT0623",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Boucan Carré",
+    "en": "Boucan Carre",
+    "slug": "boucan-carre-ht0623"
+  },
+  "code": {
+    "id": "HT0623",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT06",
+    "level": 1,
+    "name": {
+      "local": "Centre",
+      "en": "Centre",
+      "slug": "centre-ht06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT5230"
+  ],
+  "geo": {
+    "lat": "18.961",
+    "lon": "-72.152"
+  },
+  "metadata": {},
+  "source": {}
+}

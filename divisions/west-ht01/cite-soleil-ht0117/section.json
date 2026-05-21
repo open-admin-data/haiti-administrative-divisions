@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0117-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section des Varreux",
+      "en": "1re Section des Varreux",
+      "slug": "1re-section-des-varreux-ht0117-02"
+    },
+    "code": {
+      "id": "HT0117-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0117",
+      "level": 2,
+      "name": {
+        "local": "Cité Soleil",
+        "en": "Cite Soleil",
+        "slug": "cite-soleil-ht0117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0117",
+        "level": 2,
+        "name": {
+          "local": "Cité Soleil",
+          "en": "Cite Soleil",
+          "slug": "cite-soleil-ht0117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6125"
+    ],
+    "geo": {
+      "lat": "18.594",
+      "lon": "-72.305"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0117-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section des Varreux",
+      "en": "2e Section des Varreux",
+      "slug": "2e-section-des-varreux-ht0117-01"
+    },
+    "code": {
+      "id": "HT0117-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0117",
+      "level": 2,
+      "name": {
+        "local": "Cité Soleil",
+        "en": "Cite Soleil",
+        "slug": "cite-soleil-ht0117"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0117",
+        "level": 2,
+        "name": {
+          "local": "Cité Soleil",
+          "en": "Cite Soleil",
+          "slug": "cite-soleil-ht0117"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6122"
+    ],
+    "geo": {
+      "lat": "18.595",
+      "lon": "-72.33"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "HT0362",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Bas Limbé",
+    "en": "Bas Limbe",
+    "slug": "bas-limbe-ht0362"
+  },
+  "code": {
+    "id": "HT0362",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT1620"
+  ],
+  "geo": {
+    "lat": "19.762",
+    "lon": "-72.395"
+  },
+  "metadata": {},
+  "source": {}
+}

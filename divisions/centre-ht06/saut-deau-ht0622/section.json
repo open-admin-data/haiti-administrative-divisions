@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0622-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Canot ou Rivière Canot",
+      "en": "1re Section Canot ou Riviere Canot",
+      "slug": "1re-section-canot-ou-riviere-canot-ht0622-01"
+    },
+    "code": {
+      "id": "HT0622-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0622",
+      "level": 2,
+      "name": {
+        "local": "Saut d'Eau",
+        "en": "Saut d'Eau",
+        "slug": "saut-deau-ht0622"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0622",
+        "level": 2,
+        "name": {
+          "local": "Saut d'Eau",
+          "en": "Saut d'Eau",
+          "slug": "saut-deau-ht0622"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5210"
+    ],
+    "geo": {
+      "lat": "18.795",
+      "lon": "-72.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0622-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section la Selle",
+      "en": "2e Section la Selle",
+      "slug": "2e-section-la-selle-ht0622-02"
+    },
+    "code": {
+      "id": "HT0622-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0622",
+      "level": 2,
+      "name": {
+        "local": "Saut d'Eau",
+        "en": "Saut d'Eau",
+        "slug": "saut-deau-ht0622"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0622",
+        "level": 2,
+        "name": {
+          "local": "Saut d'Eau",
+          "en": "Saut d'Eau",
+          "slug": "saut-deau-ht0622"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5210"
+    ],
+    "geo": {
+      "lat": "18.862",
+      "lon": "-72.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0622-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Coupe Mardi Gras",
+      "en": "3e Section Coupe Mardi Gras",
+      "slug": "3e-section-coupe-mardi-gras-ht0622-03"
+    },
+    "code": {
+      "id": "HT0622-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0622",
+      "level": 2,
+      "name": {
+        "local": "Saut d'Eau",
+        "en": "Saut d'Eau",
+        "slug": "saut-deau-ht0622"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0622",
+        "level": 2,
+        "name": {
+          "local": "Saut d'Eau",
+          "en": "Saut d'Eau",
+          "slug": "saut-deau-ht0622"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6421"
+    ],
+    "geo": {
+      "lat": "18.817",
+      "lon": "-72.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0622-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Montagne Terrible",
+      "en": "4e Section Montagne Terrible",
+      "slug": "4e-section-montagne-terrible-ht0622-04"
+    },
+    "code": {
+      "id": "HT0622-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0622",
+      "level": 2,
+      "name": {
+        "local": "Saut d'Eau",
+        "en": "Saut d'Eau",
+        "slug": "saut-deau-ht0622"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0622",
+        "level": 2,
+        "name": {
+          "local": "Saut d'Eau",
+          "en": "Saut d'Eau",
+          "slug": "saut-deau-ht0622"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6421"
+    ],
+    "geo": {
+      "lat": "18.841",
+      "lon": "-72.317"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

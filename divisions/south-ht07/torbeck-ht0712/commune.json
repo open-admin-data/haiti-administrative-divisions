@@ -1,0 +1,49 @@
+{
+  "id": "HT0712",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Torbeck",
+    "en": "Torbeck",
+    "slug": "torbeck-ht0712"
+  },
+  "code": {
+    "id": "HT0712",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT8122"
+  ],
+  "geo": {
+    "lat": "18.242",
+    "lon": "-73.868"
+  },
+  "metadata": {},
+  "source": {}
+}

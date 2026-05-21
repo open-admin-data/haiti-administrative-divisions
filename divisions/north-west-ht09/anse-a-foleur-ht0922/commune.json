@@ -1,0 +1,49 @@
+{
+  "id": "HT0922",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Anse-à-Foleur",
+    "en": "Anse-a-Foleur",
+    "slug": "anse-a-foleur-ht0922"
+  },
+  "code": {
+    "id": "HT0922",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT09",
+    "level": 1,
+    "name": {
+      "local": "Nord-Ouest",
+      "en": "North-West",
+      "slug": "north-west-ht09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT3220"
+  ],
+  "geo": {
+    "lat": "19.86",
+    "lon": "-72.626"
+  },
+  "metadata": {},
+  "source": {}
+}

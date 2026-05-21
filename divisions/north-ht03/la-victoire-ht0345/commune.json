@@ -1,0 +1,49 @@
+{
+  "id": "HT0345",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "La Victoire",
+    "en": "La Victoire",
+    "slug": "la-victoire-ht0345"
+  },
+  "code": {
+    "id": "HT0345",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 1
+  },
+  "zip_codes": [
+    "HT1450"
+  ],
+  "geo": {
+    "lat": "19.352",
+    "lon": "-72.019"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,432 @@
+# North — Haiti Administrative Divisions
+
+> 19 communes, 82 communal sections
+> Code: HT03
+> Coordinates: 19.567, -72.218
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Communes
+
+### Acul du Nord
+
+Code: HT0321, Coordinates: 19.671, -72.322
+Communal Sections: 6
+
+#### 1re Section Camp-Louise
+
+Code: HT0321-01, Postal: HT1620, Coordinates: 19.743, -72.357
+
+#### 2e Section Bas de l&#39;Acul (Basse Plaine)
+
+Code: HT0321-02, Postal: HT1310, Coordinates: 19.681, -72.312
+
+#### 3e Section Mornet
+
+Code: HT0321-03, Postal: HT1310, Coordinates: 19.604, -72.293
+
+#### 4e Section Grande Ravine
+
+Code: HT0321-04, Postal: HT1210, Coordinates: 19.603, -72.324
+
+#### 5e Section Coupe à David (5e Section Coupe a David)
+
+Code: HT0321-05, Postal: HT1310, Coordinates: 19.656, -72.343
+
+#### 6e Section Soufrière (6e Section Soufriere)
+
+Code: HT0321-06, Postal: HT1210, Coordinates: 19.607, -72.372
+
+### Bahon
+
+Code: HT0332, Coordinates: 19.45, -72.12
+Communal Sections: 3
+
+#### 1re Section Bois Pin
+
+Code: HT0332-01, Postal: HT2321, Coordinates: 19.482, -72.093
+
+#### 2e Section Bailly ou Bailla
+
+Code: HT0332-02, Postal: HT1430, Coordinates: 19.438, -72.126
+
+#### 3e Section Montagne Noire
+
+Code: HT0332-03, Postal: HT1410, Coordinates: 19.486, -72.155
+
+### Bas Limbé (Bas Limbe)
+
+Code: HT0362, Coordinates: 19.762, -72.395
+Communal Sections: 2
+
+#### 1re Section Garde Champètre (Bas Limbe) (1re Section Garde Champetre (Bas Limbe))
+
+Code: HT0362-01, Postal: HT1610, Coordinates: 19.724, -72.408
+
+#### 2e Section Petit Howars (la Fange)
+
+Code: HT0362-02, Postal: HT1620, Coordinates: 19.775, -72.386
+
+### Borgne
+
+Code: HT0351, Coordinates: 19.807, -72.572
+Communal Sections: 7
+
+#### 1re Section Margot
+
+Code: HT0351-01, Postal: HT1522, Coordinates: 19.815, -72.553
+
+#### 2e Section Boucan Michel
+
+Code: HT0351-02, Postal: HT1522, Coordinates: 19.758, -72.546
+
+#### 3e Section Petit Bourgde Borgne
+
+Code: HT0351-03, Postal: HT1522, Coordinates: 19.802, -72.584
+
+#### 4e Section Trou d&#39;Enfer
+
+Code: HT0351-04, Postal: HT1522, Coordinates: 19.774, -72.603
+
+#### 5e Section Champagne
+
+Code: HT0351-05, Postal: HT1522, Coordinates: 19.79, -72.624
+
+#### 6e Section Molas
+
+Code: HT0351-06, Postal: HT3220, Coordinates: 19.805, -72.657
+
+#### 7e Section Cote de Feret Fond Lagrange
+
+Code: HT0351-07, Postal: HT1510, Coordinates: 19.835, -72.512
+
+### Cap-Haïtien (Cap-Haitien)
+
+Code: HT0311, Coordinates: 19.749, -72.229
+Communal Sections: 3
+
+#### 1re Section Bande du Nord
+
+Code: HT0311-01, Postal: HT1110, Coordinates: 19.769, -72.226
+
+#### 2e Section Haut du Cap
+
+Code: HT0311-02, Postal: HT1110, Coordinates: 19.738, -72.231
+
+#### 3e Section Petit Anse
+
+Code: HT0311-03, Postal: HT1110, Coordinates: 19.734, -72.189
+
+### Dondon
+
+Code: HT0342, Coordinates: 19.521, -72.269
+Communal Sections: 5
+
+#### 1re Section Brostage
+
+Code: HT0342-01, Postal: HT1420, Coordinates: 19.555, -72.235
+
+#### 2e Section Bassin Caïman (2e Section Bassin Caiman)
+
+Code: HT0342-02, Postal: HT1420, Coordinates: 19.505, -72.235
+
+#### 3e Section Matador
+
+Code: HT0342-03, Postal: HT1420, Coordinates: 19.485, -72.288
+
+#### 4e Section Laguille
+
+Code: HT0342-04, Postal: HT1420, Coordinates: 19.537, -72.267
+
+#### 5e Section Haut du Trou
+
+Code: HT0342-05, Postal: HT4510, Coordinates: 19.534, -72.308
+
+### Grande Riviere Du Nord
+
+Code: HT0331, Coordinates: 19.558, -72.164
+Communal Sections: 6
+
+#### 1re Section Grand Gilles
+
+Code: HT0331-01, Postal: HT1230, Coordinates: 19.595, -72.185
+
+#### 2e Section Solon
+
+Code: HT0331-02, Postal: HT2320, Coordinates: 19.574, -72.139
+
+#### 3e Section Caracol
+
+Code: HT0331-03, Postal: HT2320, Coordinates: 19.531, -72.117
+
+#### 4e Section Gambade
+
+Code: HT0331-04, Postal: HT2320, Coordinates: 19.524, -72.154
+
+#### 5e Section Jolitrou
+
+Code: HT0331-05, Postal: HT1420, Coordinates: 19.537, -72.191
+
+#### 6e Section Cormiers
+
+Code: HT0331-06, Postal: HT1230, Coordinates: 19.563, -72.194
+
+### La Victoire
+
+Code: HT0345, Coordinates: 19.352, -72.019
+Communal Sections: 1
+
+#### 1re Section de la Victoire
+
+Code: HT0345-01, Postal: HT1450, Coordinates: 19.352, -72.019
+
+### Limbé (Limbe)
+
+Code: HT0361, Coordinates: 19.646, -72.417
+Communal Sections: 6
+
+#### 1re Section Haut Limbe ou Acul Jeannot
+
+Code: HT0361-01, Postal: HT1610, Coordinates: 19.695, -72.369
+
+#### 2e Section Chabotte
+
+Code: HT0361-02, Postal: HT1610, Coordinates: 19.678, -72.427
+
+#### 3e Section Camp Coq
+
+Code: HT0361-03, Postal: HT1611, Coordinates: 19.641, -72.427
+
+#### 4e Section Soufrière (4e Section Soufriere)
+
+Code: HT0361-04, Postal: HT1610, Coordinates: 19.66, -72.378
+
+#### 5e Section Ravine Desroches
+
+Code: HT0361-05, Postal: HT1610, Coordinates: 19.704, -72.416
+
+#### 6e Section Ilot-à-Corne (6e Section Ilot-a-Corne)
+
+Code: HT0361-06, Postal: HT1611, Coordinates: 19.597, -72.424
+
+### Limonade
+
+Code: HT0313, Coordinates: 19.671, -72.104
+Communal Sections: 3
+
+#### 1re Section Basse Plaine
+
+Code: HT0313-01, Postal: HT1130, Coordinates: 19.709, -72.108
+
+#### 2e Section Bois de Lance
+
+Code: HT0313-02, Postal: HT1130, Coordinates: 19.629, -72.139
+
+#### 3e Section Roucou
+
+Code: HT0313-03, Postal: HT1130, Coordinates: 19.657, -72.097
+
+### Milot
+
+Code: HT0323, Coordinates: 19.647, -72.218
+Communal Sections: 3
+
+#### 1re Section Perches-de-Bonnet
+
+Code: HT0323-01, Postal: HT1230, Coordinates: 19.642, -72.22
+
+#### 2e Section Bonnet à l&#39;Evêque (2e Section Bonnet a l&#39;Eveque)
+
+Code: HT0323-02, Postal: HT1230, Coordinates: 19.598, -72.219
+
+#### 3e Section Genipailler
+
+Code: HT0323-03, Postal: HT1231, Coordinates: 19.692, -72.213
+
+### Pignon
+
+Code: HT0344, Coordinates: 19.33, -72.086
+Communal Sections: 2
+
+#### 1re Section Savannette
+
+Code: HT0344-01, Postal: HT1440, Coordinates: 19.353, -72.109
+
+#### 2e Section la Belle Mère (2e Section la Belle Mere)
+
+Code: HT0344-02, Postal: HT1440, Coordinates: 19.314, -72.11
+
+### Pilate
+
+Code: HT0372, Coordinates: 19.687, -72.542
+Communal Sections: 8
+
+#### 1re Section Ballon
+
+Code: HT0372-01, Postal: HT1720, Coordinates: 19.665, -72.555
+
+#### 2e Section Baudin
+
+Code: HT0372-02, Postal: HT1720, Coordinates: 19.634, -72.542
+
+#### 3e Section Ravine Trompette
+
+Code: HT0372-03, Postal: HT1720, Coordinates: 19.693, -72.588
+
+#### 4e Section Joly
+
+Code: HT0372-04, Postal: HT1720, Coordinates: 19.711, -72.567
+
+#### 5e Section Dubourg
+
+Code: HT0372-05, Postal: HT1720, Coordinates: 19.714, -72.523
+
+#### 6e Section Piment
+
+Code: HT0372-06, Postal: HT1720, Coordinates: 19.711, -72.547
+
+#### 7e Section Rivière Laporte (7e Section Riviere Laporte)
+
+Code: HT0372-07, Postal: HT1522, Coordinates: 19.74, -72.588
+
+#### 8e Section Margot
+
+Code: HT0372-08, Postal: HT1720, Coordinates: 19.679, -72.503
+
+### Plaine du Nord
+
+Code: HT0322, Coordinates: 19.671, -72.26
+Communal Sections: 4
+
+#### 1re Section Morne Rouge
+
+Code: HT0322-01, Postal: HT1231, Coordinates: 19.734, -72.281
+
+#### 2e Section Basse Plaine
+
+Code: HT0322-02, Postal: HT1310, Coordinates: 19.67, -72.261
+
+#### 3e Section Grand Boucan
+
+Code: HT0322-03, Postal: HT1220, Coordinates: 19.601, -72.253
+
+#### 4e Section Bassin Diamant
+
+Code: HT0322-04, Postal: HT1220, Coordinates: 19.651, -72.25
+
+### Plaisance
+
+Code: HT0371, Coordinates: 19.6, -72.494
+Communal Sections: 8
+
+#### 1re Section Gobert ou Colline Gobert
+
+Code: HT0371-01, Postal: HT1710, Coordinates: 19.636, -72.508
+
+#### 2e Section Champagne
+
+Code: HT0371-02, Postal: HT1611, Coordinates: 19.64, -72.46
+
+#### 3e Section Haut Martineau
+
+Code: HT0371-03, Postal: HT1710, Coordinates: 19.639, -72.481
+
+#### 4e Section Mapou
+
+Code: HT0371-04, Postal: HT1710, Coordinates: 19.6, -72.524
+
+#### 5e Section la Trouble
+
+Code: HT0371-05, Postal: HT1710, Coordinates: 19.581, -72.454
+
+#### 6e Section la Ville
+
+Code: HT0371-06, Postal: HT1710, Coordinates: 19.551, -72.442
+
+#### 7e Section Bassin
+
+Code: HT0371-07, Postal: HT1710, Coordinates: 19.608, -72.486
+
+#### 8e Section Grande Rivière (8e Section Grande Riviere)
+
+Code: HT0371-08, Postal: HT1710, Coordinates: 19.557, -72.482
+
+### Port-Margot
+
+Code: HT0352, Coordinates: 19.749, -72.469
+Communal Sections: 6
+
+#### 1re Section de Grande Plaine
+
+Code: HT0352-01, Postal: HT1520, Coordinates: 19.72, -72.491
+
+#### 2e Section Bas Petit Borgne
+
+Code: HT0352-02, Postal: HT1520, Coordinates: 19.756, -72.436
+
+#### 3e Section de Corail
+
+Code: HT0352-03, Postal: HT1520, Coordinates: 19.745, -72.471
+
+#### 4e Section Haut Petit Borgne
+
+Code: HT0352-04, Postal: HT1521, Coordinates: 19.782, -72.481
+
+#### 5e Section Bas Quartier
+
+Code: HT0352-05, Postal: HT1521, Coordinates: 19.8, -72.439
+
+#### 6e Section Bras Gauche
+
+Code: HT0352-06, Postal: HT1520, Coordinates: 19.701, -72.466
+
+### Quartier Morin
+
+Code: HT0312, Coordinates: 19.677, -72.166
+Communal Sections: 2
+
+#### 1re Section Basse Plaine
+
+Code: HT0312-01, Postal: HT1120, Coordinates: 19.721, -72.161
+
+#### 2e Section Morne Pele
+
+Code: HT0312-02, Postal: HT1231, Coordinates: 19.647, -72.179
+
+### Ranquitte
+
+Code: HT0343, Coordinates: 19.404, -72.061
+Communal Sections: 3
+
+#### 1re Section Bac à Soude (1re Section Bac a Soude)
+
+Code: HT0343-01, Postal: HT1430, Coordinates: 19.401, -72.089
+
+#### 2e Section Bois de Lance
+
+Code: HT0343-02, Postal: HT1430, Coordinates: 19.417, -72.055
+
+#### 3e Section Cracaraille
+
+Code: HT0343-03, Postal: HT1450, Coordinates: 19.381, -72.027
+
+### Saint-Raphaël (Saint-Raphael)
+
+Code: HT0341, Coordinates: 19.396, -72.182
+Communal Sections: 4
+
+#### 1re Section Bois Neuf
+
+Code: HT0341-01, Postal: HT1410, Coordinates: 19.453, -72.229
+
+#### 2e Section Mathurin
+
+Code: HT0341-02, Postal: HT1410, Coordinates: 19.45, -72.174
+
+#### 3e Section Bouyaha
+
+Code: HT0341-03, Postal: HT1410, Coordinates: 19.404, -72.164
+
+#### 4e Section San-Yago
+
+Code: HT0341-04, Postal: HT1410, Coordinates: 19.367, -72.205
+

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0352-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section de Grande Plaine",
+      "en": "1re Section de Grande Plaine",
+      "slug": "1re-section-de-grande-plaine-ht0352-01"
+    },
+    "code": {
+      "id": "HT0352-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0352",
+      "level": 2,
+      "name": {
+        "local": "Port-Margot",
+        "en": "Port-Margot",
+        "slug": "port-margot-ht0352"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0352",
+        "level": 2,
+        "name": {
+          "local": "Port-Margot",
+          "en": "Port-Margot",
+          "slug": "port-margot-ht0352"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1520"
+    ],
+    "geo": {
+      "lat": "19.72",
+      "lon": "-72.491"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0352-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bas Petit Borgne",
+      "en": "2e Section Bas Petit Borgne",
+      "slug": "2e-section-bas-petit-borgne-ht0352-02"
+    },
+    "code": {
+      "id": "HT0352-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0352",
+      "level": 2,
+      "name": {
+        "local": "Port-Margot",
+        "en": "Port-Margot",
+        "slug": "port-margot-ht0352"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0352",
+        "level": 2,
+        "name": {
+          "local": "Port-Margot",
+          "en": "Port-Margot",
+          "slug": "port-margot-ht0352"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1520"
+    ],
+    "geo": {
+      "lat": "19.756",
+      "lon": "-72.436"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0352-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section de Corail",
+      "en": "3e Section de Corail",
+      "slug": "3e-section-de-corail-ht0352-03"
+    },
+    "code": {
+      "id": "HT0352-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0352",
+      "level": 2,
+      "name": {
+        "local": "Port-Margot",
+        "en": "Port-Margot",
+        "slug": "port-margot-ht0352"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0352",
+        "level": 2,
+        "name": {
+          "local": "Port-Margot",
+          "en": "Port-Margot",
+          "slug": "port-margot-ht0352"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1520"
+    ],
+    "geo": {
+      "lat": "19.745",
+      "lon": "-72.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0352-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Haut Petit Borgne",
+      "en": "4e Section Haut Petit Borgne",
+      "slug": "4e-section-haut-petit-borgne-ht0352-04"
+    },
+    "code": {
+      "id": "HT0352-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0352",
+      "level": 2,
+      "name": {
+        "local": "Port-Margot",
+        "en": "Port-Margot",
+        "slug": "port-margot-ht0352"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0352",
+        "level": 2,
+        "name": {
+          "local": "Port-Margot",
+          "en": "Port-Margot",
+          "slug": "port-margot-ht0352"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1521"
+    ],
+    "geo": {
+      "lat": "19.782",
+      "lon": "-72.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0352-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Bas Quartier",
+      "en": "5e Section Bas Quartier",
+      "slug": "5e-section-bas-quartier-ht0352-05"
+    },
+    "code": {
+      "id": "HT0352-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0352",
+      "level": 2,
+      "name": {
+        "local": "Port-Margot",
+        "en": "Port-Margot",
+        "slug": "port-margot-ht0352"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0352",
+        "level": 2,
+        "name": {
+          "local": "Port-Margot",
+          "en": "Port-Margot",
+          "slug": "port-margot-ht0352"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1521"
+    ],
+    "geo": {
+      "lat": "19.8",
+      "lon": "-72.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0352-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Bras Gauche",
+      "en": "6e Section Bras Gauche",
+      "slug": "6e-section-bras-gauche-ht0352-06"
+    },
+    "code": {
+      "id": "HT0352-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0352",
+      "level": 2,
+      "name": {
+        "local": "Port-Margot",
+        "en": "Port-Margot",
+        "slug": "port-margot-ht0352"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0352",
+        "level": 2,
+        "name": {
+          "local": "Port-Margot",
+          "en": "Port-Margot",
+          "slug": "port-margot-ht0352"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1520"
+    ],
+    "geo": {
+      "lat": "19.701",
+      "lon": "-72.466"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

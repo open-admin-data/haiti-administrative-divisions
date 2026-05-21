@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0322-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Morne Rouge",
+      "en": "1re Section Morne Rouge",
+      "slug": "1re-section-morne-rouge-ht0322-01"
+    },
+    "code": {
+      "id": "HT0322-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0322",
+      "level": 2,
+      "name": {
+        "local": "Plaine du Nord",
+        "en": "Plaine du Nord",
+        "slug": "plaine-du-nord-ht0322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0322",
+        "level": 2,
+        "name": {
+          "local": "Plaine du Nord",
+          "en": "Plaine du Nord",
+          "slug": "plaine-du-nord-ht0322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1231"
+    ],
+    "geo": {
+      "lat": "19.734",
+      "lon": "-72.281"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0322-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Basse Plaine",
+      "en": "2e Section Basse Plaine",
+      "slug": "2e-section-basse-plaine-ht0322-02"
+    },
+    "code": {
+      "id": "HT0322-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0322",
+      "level": 2,
+      "name": {
+        "local": "Plaine du Nord",
+        "en": "Plaine du Nord",
+        "slug": "plaine-du-nord-ht0322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0322",
+        "level": 2,
+        "name": {
+          "local": "Plaine du Nord",
+          "en": "Plaine du Nord",
+          "slug": "plaine-du-nord-ht0322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1310"
+    ],
+    "geo": {
+      "lat": "19.67",
+      "lon": "-72.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0322-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Grand Boucan",
+      "en": "3e Section Grand Boucan",
+      "slug": "3e-section-grand-boucan-ht0322-03"
+    },
+    "code": {
+      "id": "HT0322-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0322",
+      "level": 2,
+      "name": {
+        "local": "Plaine du Nord",
+        "en": "Plaine du Nord",
+        "slug": "plaine-du-nord-ht0322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0322",
+        "level": 2,
+        "name": {
+          "local": "Plaine du Nord",
+          "en": "Plaine du Nord",
+          "slug": "plaine-du-nord-ht0322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1220"
+    ],
+    "geo": {
+      "lat": "19.601",
+      "lon": "-72.253"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0322-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Bassin Diamant",
+      "en": "4e Section Bassin Diamant",
+      "slug": "4e-section-bassin-diamant-ht0322-04"
+    },
+    "code": {
+      "id": "HT0322-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0322",
+      "level": 2,
+      "name": {
+        "local": "Plaine du Nord",
+        "en": "Plaine du Nord",
+        "slug": "plaine-du-nord-ht0322"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0322",
+        "level": 2,
+        "name": {
+          "local": "Plaine du Nord",
+          "en": "Plaine du Nord",
+          "slug": "plaine-du-nord-ht0322"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1220"
+    ],
+    "geo": {
+      "lat": "19.651",
+      "lon": "-72.25"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

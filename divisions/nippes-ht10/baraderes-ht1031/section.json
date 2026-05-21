@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT1031-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Gerin ou Mouton",
+      "en": "1re Section Gerin ou Mouton",
+      "slug": "1re-section-gerin-ou-mouton-ht1031-01"
+    },
+    "code": {
+      "id": "HT1031-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1031",
+      "level": 2,
+      "name": {
+        "local": "Baradères",
+        "en": "Baraderes",
+        "slug": "baraderes-ht1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1031",
+        "level": 2,
+        "name": {
+          "local": "Baradères",
+          "en": "Baraderes",
+          "slug": "baraderes-ht1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7520"
+    ],
+    "geo": {
+      "lat": "18.474",
+      "lon": "-73.619"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1031-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Tête d'Eau",
+      "en": "2e Section Tete d'Eau",
+      "slug": "2e-section-tete-deau-ht1031-02"
+    },
+    "code": {
+      "id": "HT1031-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1031",
+      "level": 2,
+      "name": {
+        "local": "Baradères",
+        "en": "Baraderes",
+        "slug": "baraderes-ht1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1031",
+        "level": 2,
+        "name": {
+          "local": "Baradères",
+          "en": "Baraderes",
+          "slug": "baraderes-ht1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8150"
+    ],
+    "geo": {
+      "lat": "18.428",
+      "lon": "-73.726"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1031-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Fond Tortue",
+      "en": "3e Section Fond Tortue",
+      "slug": "3e-section-fond-tortue-ht1031-03"
+    },
+    "code": {
+      "id": "HT1031-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1031",
+      "level": 2,
+      "name": {
+        "local": "Baradères",
+        "en": "Baraderes",
+        "slug": "baraderes-ht1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1031",
+        "level": 2,
+        "name": {
+          "local": "Baradères",
+          "en": "Baraderes",
+          "slug": "baraderes-ht1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7520"
+    ],
+    "geo": {
+      "lat": "18.458",
+      "lon": "-73.723"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1031-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section la Plaine",
+      "en": "4e Section la Plaine",
+      "slug": "4e-section-la-plaine-ht1031-04"
+    },
+    "code": {
+      "id": "HT1031-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1031",
+      "level": 2,
+      "name": {
+        "local": "Baradères",
+        "en": "Baraderes",
+        "slug": "baraderes-ht1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1031",
+        "level": 2,
+        "name": {
+          "local": "Baradères",
+          "en": "Baraderes",
+          "slug": "baraderes-ht1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7520"
+    ],
+    "geo": {
+      "lat": "18.472",
+      "lon": "-73.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT1031-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Rivière Salee",
+      "en": "5e Section Riviere Salee",
+      "slug": "5e-section-riviere-salee-ht1031-05"
+    },
+    "code": {
+      "id": "HT1031-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT1031",
+      "level": 2,
+      "name": {
+        "local": "Baradères",
+        "en": "Baraderes",
+        "slug": "baraderes-ht1031"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT10",
+        "level": 1,
+        "name": {
+          "local": "Nippes",
+          "en": "Nippes",
+          "slug": "nippes-ht10"
+        }
+      },
+      {
+        "id": "HT1031",
+        "level": 2,
+        "name": {
+          "local": "Baradères",
+          "en": "Baraderes",
+          "slug": "baraderes-ht1031"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7520"
+    ],
+    "geo": {
+      "lat": "18.515",
+      "lon": "-73.713"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

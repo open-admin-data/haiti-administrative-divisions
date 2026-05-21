@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0722-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Tapion",
+      "en": "1re Section Tapion",
+      "slug": "1re-section-tapion-ht0722-01"
+    },
+    "code": {
+      "id": "HT0722-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0722",
+      "level": 2,
+      "name": {
+        "local": "Saint Jean du Sud",
+        "en": "Saint Jean du Sud",
+        "slug": "saint-jean-du-sud-ht0722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0722",
+        "level": 2,
+        "name": {
+          "local": "Saint Jean du Sud",
+          "en": "Saint Jean du Sud",
+          "slug": "saint-jean-du-sud-ht0722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8220"
+    ],
+    "geo": {
+      "lat": "18.087",
+      "lon": "-73.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0722-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Debouchette",
+      "en": "2e Section Debouchette",
+      "slug": "2e-section-debouchette-ht0722-02"
+    },
+    "code": {
+      "id": "HT0722-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0722",
+      "level": 2,
+      "name": {
+        "local": "Saint Jean du Sud",
+        "en": "Saint Jean du Sud",
+        "slug": "saint-jean-du-sud-ht0722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0722",
+        "level": 2,
+        "name": {
+          "local": "Saint Jean du Sud",
+          "en": "Saint Jean du Sud",
+          "slug": "saint-jean-du-sud-ht0722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8220"
+    ],
+    "geo": {
+      "lat": "18.045",
+      "lon": "-73.856"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0722-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Trichet",
+      "en": "3e Section Trichet",
+      "slug": "3e-section-trichet-ht0722-03"
+    },
+    "code": {
+      "id": "HT0722-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0722",
+      "level": 2,
+      "name": {
+        "local": "Saint Jean du Sud",
+        "en": "Saint Jean du Sud",
+        "slug": "saint-jean-du-sud-ht0722"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0722",
+        "level": 2,
+        "name": {
+          "local": "Saint Jean du Sud",
+          "en": "Saint Jean du Sud",
+          "slug": "saint-jean-du-sud-ht0722"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8220"
+    ],
+    "geo": {
+      "lat": "18.05",
+      "lon": "-73.806"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

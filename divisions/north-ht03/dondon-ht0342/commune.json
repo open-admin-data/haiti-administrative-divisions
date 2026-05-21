@@ -1,0 +1,49 @@
+{
+  "id": "HT0342",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Dondon",
+    "en": "Dondon",
+    "slug": "dondon-ht0342"
+  },
+  "code": {
+    "id": "HT0342",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 5
+  },
+  "zip_codes": [
+    "HT1420"
+  ],
+  "geo": {
+    "lat": "19.521",
+    "lon": "-72.269"
+  },
+  "metadata": {},
+  "source": {}
+}

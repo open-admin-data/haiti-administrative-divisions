@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0823-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Matador (Jorgue)",
+      "en": "1re Section Matador (Jorgue)",
+      "slug": "1re-section-matador-jorgue-ht0823-01"
+    },
+    "code": {
+      "id": "HT0823-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0823",
+      "level": 2,
+      "name": {
+        "local": "Les Irois",
+        "en": "Les Irois",
+        "slug": "les-irois-ht0823"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0823",
+        "level": 2,
+        "name": {
+          "local": "Les Irois",
+          "en": "Les Irois",
+          "slug": "les-irois-ht0823"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8530"
+    ],
+    "geo": {
+      "lat": "18.406",
+      "lon": "-74.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0823-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Belair",
+      "en": "2e Section Belair",
+      "slug": "2e-section-belair-ht0823-02"
+    },
+    "code": {
+      "id": "HT0823-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0823",
+      "level": 2,
+      "name": {
+        "local": "Les Irois",
+        "en": "Les Irois",
+        "slug": "les-irois-ht0823"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0823",
+        "level": 2,
+        "name": {
+          "local": "Les Irois",
+          "en": "Les Irois",
+          "slug": "les-irois-ht0823"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7231"
+    ],
+    "geo": {
+      "lat": "18.391",
+      "lon": "-74.386"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0823-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Garcasse",
+      "en": "3e Section Garcasse",
+      "slug": "3e-section-garcasse-ht0823-03"
+    },
+    "code": {
+      "id": "HT0823-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0823",
+      "level": 2,
+      "name": {
+        "local": "Les Irois",
+        "en": "Les Irois",
+        "slug": "les-irois-ht0823"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT08",
+        "level": 1,
+        "name": {
+          "local": "Grande'Anse",
+          "en": "Grande'Anse",
+          "slug": "grandeanse-ht08"
+        }
+      },
+      {
+        "id": "HT0823",
+        "level": 2,
+        "name": {
+          "local": "Les Irois",
+          "en": "Les Irois",
+          "slug": "les-irois-ht0823"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT7231"
+    ],
+    "geo": {
+      "lat": "18.38",
+      "lon": "-74.433"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

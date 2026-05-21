@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0421-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Haut Maribahoux",
+      "en": "1re Section Haut Maribahoux",
+      "slug": "1re-section-haut-maribahoux-ht0421-01"
+    },
+    "code": {
+      "id": "HT0421-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0421",
+      "level": 2,
+      "name": {
+        "local": "Ouanaminthe",
+        "en": "Ouanaminthe",
+        "slug": "ouanaminthe-ht0421"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0421",
+        "level": 2,
+        "name": {
+          "local": "Ouanaminthe",
+          "en": "Ouanaminthe",
+          "slug": "ouanaminthe-ht0421"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2210"
+    ],
+    "geo": {
+      "lat": "19.557",
+      "lon": "-71.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0421-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Acul des Pins",
+      "en": "2e Section Acul des Pins",
+      "slug": "2e-section-acul-des-pins-ht0421-02"
+    },
+    "code": {
+      "id": "HT0421-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0421",
+      "level": 2,
+      "name": {
+        "local": "Ouanaminthe",
+        "en": "Ouanaminthe",
+        "slug": "ouanaminthe-ht0421"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0421",
+        "level": 2,
+        "name": {
+          "local": "Ouanaminthe",
+          "en": "Ouanaminthe",
+          "slug": "ouanaminthe-ht0421"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2112"
+    ],
+    "geo": {
+      "lat": "19.489",
+      "lon": "-71.819"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0421-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Savane Longue",
+      "en": "3e Section Savane Longue",
+      "slug": "3e-section-savane-longue-ht0421-03"
+    },
+    "code": {
+      "id": "HT0421-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0421",
+      "level": 2,
+      "name": {
+        "local": "Ouanaminthe",
+        "en": "Ouanaminthe",
+        "slug": "ouanaminthe-ht0421"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0421",
+        "level": 2,
+        "name": {
+          "local": "Ouanaminthe",
+          "en": "Ouanaminthe",
+          "slug": "ouanaminthe-ht0421"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2220"
+    ],
+    "geo": {
+      "lat": "19.489",
+      "lon": "-71.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0421-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Savane au Lait",
+      "en": "4e Section Savane au Lait",
+      "slug": "4e-section-savane-au-lait-ht0421-04"
+    },
+    "code": {
+      "id": "HT0421-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0421",
+      "level": 2,
+      "name": {
+        "local": "Ouanaminthe",
+        "en": "Ouanaminthe",
+        "slug": "ouanaminthe-ht0421"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0421",
+        "level": 2,
+        "name": {
+          "local": "Ouanaminthe",
+          "en": "Ouanaminthe",
+          "slug": "ouanaminthe-ht0421"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2210"
+    ],
+    "geo": {
+      "lat": "19.493",
+      "lon": "-71.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0421-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Gens de Nantes",
+      "en": "5e Section Gens de Nantes",
+      "slug": "5e-section-gens-de-nantes-ht0421-05"
+    },
+    "code": {
+      "id": "HT0421-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0421",
+      "level": 2,
+      "name": {
+        "local": "Ouanaminthe",
+        "en": "Ouanaminthe",
+        "slug": "ouanaminthe-ht0421"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0421",
+        "level": 2,
+        "name": {
+          "local": "Ouanaminthe",
+          "en": "Ouanaminthe",
+          "slug": "ouanaminthe-ht0421"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2230"
+    ],
+    "geo": {
+      "lat": "19.432",
+      "lon": "-71.769"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

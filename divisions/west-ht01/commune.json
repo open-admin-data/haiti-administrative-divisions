@@ -1,0 +1,982 @@
+[
+  {
+    "id": "HT0151",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Anse à Galets",
+      "en": "Anse a Galets",
+      "slug": "anse-a-galets-ht0151"
+    },
+    "code": {
+      "id": "HT0151",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.812",
+      "lon": "-72.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0141",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Arcahaie",
+      "en": "Arcahaie",
+      "slug": "arcahaie-ht0141"
+    },
+    "code": {
+      "id": "HT0141",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 6
+    },
+    "zip_codes": [
+      "HT6411"
+    ],
+    "geo": {
+      "lat": "18.871",
+      "lon": "-72.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0142",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Cabaret",
+      "en": "Cabaret",
+      "slug": "cabaret-ht0142"
+    },
+    "code": {
+      "id": "HT0142",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT6420"
+    ],
+    "geo": {
+      "lat": "18.769",
+      "lon": "-72.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0113",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Carrefour",
+      "en": "Carrefour",
+      "slug": "carrefour-ht0113"
+    },
+    "code": {
+      "id": "HT0113",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 13
+    },
+    "zip_codes": [
+      "HT6135"
+    ],
+    "geo": {
+      "lat": "18.465",
+      "lon": "-72.42"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0117",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Cité Soleil",
+      "en": "Cite Soleil",
+      "slug": "cite-soleil-ht0117"
+    },
+    "code": {
+      "id": "HT0117",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT6122"
+    ],
+    "geo": {
+      "lat": "18.595",
+      "lon": "-72.316"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0134",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Cornillon / Grand Bois",
+      "en": "Cornillon / Grand Bois",
+      "slug": "cornillon-grand-bois-ht0134"
+    },
+    "code": {
+      "id": "HT0134",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.687",
+      "lon": "-71.931"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0131",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Croix-Des-Bouquets",
+      "en": "Croix-Des-Bouquets",
+      "slug": "croix-des-bouquets-ht0131"
+    },
+    "code": {
+      "id": "HT0131",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 10
+    },
+    "zip_codes": [
+      "HT6310"
+    ],
+    "geo": {
+      "lat": "18.566",
+      "lon": "-72.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0112",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Delmas",
+      "en": "Delmas",
+      "slug": "delmas-ht0112"
+    },
+    "code": {
+      "id": "HT0112",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 1
+    },
+    "zip_codes": [
+      "HT6140"
+    ],
+    "geo": {
+      "lat": "18.551",
+      "lon": "-72.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0135",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Fonds-Verrettes",
+      "en": "Fonds-Verrettes",
+      "slug": "fonds-verrettes-ht0135"
+    },
+    "code": {
+      "id": "HT0135",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 1
+    },
+    "zip_codes": [
+      "HT6340"
+    ],
+    "geo": {
+      "lat": "18.361",
+      "lon": "-71.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0133",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Ganthier",
+      "en": "Ganthier",
+      "slug": "ganthier-ht0133"
+    },
+    "code": {
+      "id": "HT0133",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.484",
+      "lon": "-72.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0123",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Grand-Goâve",
+      "en": "Grand-Goave",
+      "slug": "grand-goave-ht0123"
+    },
+    "code": {
+      "id": "HT0123",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 7
+    },
+    "zip_codes": [
+      "HT6230"
+    ],
+    "geo": {
+      "lat": "18.355",
+      "lon": "-72.75"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0116",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Gressier",
+      "en": "Gressier",
+      "slug": "gressier-ht0116"
+    },
+    "code": {
+      "id": "HT0116",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT6120"
+    ],
+    "geo": {
+      "lat": "18.511",
+      "lon": "-72.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0115",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Kenscoff",
+      "en": "Kenscoff",
+      "slug": "kenscoff-ht0115"
+    },
+    "code": {
+      "id": "HT0115",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT6150"
+    ],
+    "geo": {
+      "lat": "18.412",
+      "lon": "-72.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0121",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Léogâne",
+      "en": "Leogane",
+      "slug": "leogane-ht0121"
+    },
+    "code": {
+      "id": "HT0121",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 13
+    },
+    "zip_codes": [
+      "HT6212"
+    ],
+    "geo": {
+      "lat": "18.444",
+      "lon": "-72.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0114",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Pétion-Ville",
+      "en": "Petion-Ville",
+      "slug": "petion-ville-ht0114"
+    },
+    "code": {
+      "id": "HT0114",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT6143"
+    ],
+    "geo": {
+      "lat": "18.484",
+      "lon": "-72.24"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0122",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Petit-Goâve",
+      "en": "Petit-Goave",
+      "slug": "petit-goave-ht0122"
+    },
+    "code": {
+      "id": "HT0122",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 12
+    },
+    "zip_codes": [
+      "HT6220"
+    ],
+    "geo": {
+      "lat": "18.363",
+      "lon": "-72.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0152",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Pointe à Raquette",
+      "en": "Pointe a Raquette",
+      "slug": "pointe-a-raquette-ht0152"
+    },
+    "code": {
+      "id": "HT0152",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 5
+    },
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.857",
+      "lon": "-73.181"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0111",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Port-au-Prince",
+      "en": "Port-au-Prince",
+      "slug": "port-au-prince-ht0111"
+    },
+    "code": {
+      "id": "HT0111",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT6113"
+    ],
+    "geo": {
+      "lat": "18.531",
+      "lon": "-72.333"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0118",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Tabarre",
+      "en": "Tabarre",
+      "slug": "tabarre-ht0118"
+    },
+    "code": {
+      "id": "HT0118",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT6125"
+    ],
+    "geo": {
+      "lat": "18.573",
+      "lon": "-72.269"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0132",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Thomazeau",
+      "en": "Thomazeau",
+      "slug": "thomazeau-ht0132"
+    },
+    "code": {
+      "id": "HT0132",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT6320"
+    ],
+    "geo": {
+      "lat": "18.668",
+      "lon": "-72.147"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

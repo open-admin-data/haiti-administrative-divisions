@@ -1,0 +1,49 @@
+{
+  "id": "HT0932",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Baie de Henne",
+    "en": "Baie de Henne",
+    "slug": "baie-de-henne-ht0932"
+  },
+  "code": {
+    "id": "HT0932",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT09",
+    "level": 1,
+    "name": {
+      "local": "Nord-Ouest",
+      "en": "North-West",
+      "slug": "north-west-ht09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT09",
+      "level": 1,
+      "name": {
+        "local": "Nord-Ouest",
+        "en": "North-West",
+        "slug": "north-west-ht09"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT3330"
+  ],
+  "geo": {
+    "lat": "19.709",
+    "lon": "-73.202"
+  },
+  "metadata": {},
+  "source": {}
+}

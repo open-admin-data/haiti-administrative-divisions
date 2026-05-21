@@ -1,0 +1,30 @@
+{
+  "id": "HT07",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Sud",
+    "en": "South",
+    "slug": "south-ht07"
+  },
+  "code": {
+    "id": "HT07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 18,
+    "section": 69
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.228",
+    "lon": "-73.882"
+  },
+  "metadata": {},
+  "source": {}
+}

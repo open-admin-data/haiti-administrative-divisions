@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0133-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Galette Chambon",
+      "en": "1re Section Galette Chambon",
+      "slug": "1re-section-galette-chambon-ht0133-01"
+    },
+    "code": {
+      "id": "HT0133-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0133",
+      "level": 2,
+      "name": {
+        "local": "Ganthier",
+        "en": "Ganthier",
+        "slug": "ganthier-ht0133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0133",
+        "level": 2,
+        "name": {
+          "local": "Ganthier",
+          "en": "Ganthier",
+          "slug": "ganthier-ht0133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.53",
+      "lon": "-72.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0133-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Balan",
+      "en": "2e Section Balan",
+      "slug": "2e-section-balan-ht0133-02"
+    },
+    "code": {
+      "id": "HT0133-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0133",
+      "level": 2,
+      "name": {
+        "local": "Ganthier",
+        "en": "Ganthier",
+        "slug": "ganthier-ht0133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0133",
+        "level": 2,
+        "name": {
+          "local": "Ganthier",
+          "en": "Ganthier",
+          "slug": "ganthier-ht0133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6331"
+    ],
+    "geo": {
+      "lat": "18.575",
+      "lon": "-72.025"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0133-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Fond Parisien",
+      "en": "3e Section Fond Parisien",
+      "slug": "3e-section-fond-parisien-ht0133-03"
+    },
+    "code": {
+      "id": "HT0133-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0133",
+      "level": 2,
+      "name": {
+        "local": "Ganthier",
+        "en": "Ganthier",
+        "slug": "ganthier-ht0133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0133",
+        "level": 2,
+        "name": {
+          "local": "Ganthier",
+          "en": "Ganthier",
+          "slug": "ganthier-ht0133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6340"
+    ],
+    "geo": {
+      "lat": "18.463",
+      "lon": "-71.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0133-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Mare Roseaux",
+      "en": "4e Section Mare Roseaux",
+      "slug": "4e-section-mare-roseaux-ht0133-05"
+    },
+    "code": {
+      "id": "HT0133-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0133",
+      "level": 2,
+      "name": {
+        "local": "Ganthier",
+        "en": "Ganthier",
+        "slug": "ganthier-ht0133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0133",
+        "level": 2,
+        "name": {
+          "local": "Ganthier",
+          "en": "Ganthier",
+          "slug": "ganthier-ht0133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.476",
+      "lon": "-72.085"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0133-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Pays Pourri",
+      "en": "5e Section Pays Pourri",
+      "slug": "5e-section-pays-pourri-ht0133-04"
+    },
+    "code": {
+      "id": "HT0133-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0133",
+      "level": 2,
+      "name": {
+        "local": "Ganthier",
+        "en": "Ganthier",
+        "slug": "ganthier-ht0133"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0133",
+        "level": 2,
+        "name": {
+          "local": "Ganthier",
+          "en": "Ganthier",
+          "slug": "ganthier-ht0133"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.464",
+      "lon": "-72.007"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

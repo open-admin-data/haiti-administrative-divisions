@@ -1,0 +1,49 @@
+{
+  "id": "HT0371",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Plaisance",
+    "en": "Plaisance",
+    "slug": "plaisance-ht0371"
+  },
+  "code": {
+    "id": "HT0371",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 8
+  },
+  "zip_codes": [
+    "HT1710"
+  ],
+  "geo": {
+    "lat": "19.6",
+    "lon": "-72.494"
+  },
+  "metadata": {},
+  "source": {}
+}

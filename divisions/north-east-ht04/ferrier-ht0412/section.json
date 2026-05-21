@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HT0412-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bas Maribahoux",
+      "en": "1re Section Bas Maribahoux",
+      "slug": "1re-section-bas-maribahoux-ht0412-01"
+    },
+    "code": {
+      "id": "HT0412-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0412",
+      "level": 2,
+      "name": {
+        "local": "Ferrier",
+        "en": "Ferrier",
+        "slug": "ferrier-ht0412"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0412",
+        "level": 2,
+        "name": {
+          "local": "Ferrier",
+          "en": "Ferrier",
+          "slug": "ferrier-ht0412"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2120"
+    ],
+    "geo": {
+      "lat": "19.645",
+      "lon": "-71.763"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

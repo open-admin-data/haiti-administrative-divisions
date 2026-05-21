@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0511-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Pont Tamarin",
+      "en": "1re Section Pont Tamarin",
+      "slug": "1re-section-pont-tamarin-ht0511-01"
+    },
+    "code": {
+      "id": "HT0511-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0511",
+      "level": 2,
+      "name": {
+        "local": "Gonaïves",
+        "en": "Gonaives",
+        "slug": "gonaives-ht0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0511",
+        "level": 2,
+        "name": {
+          "local": "Gonaïves",
+          "en": "Gonaives",
+          "slug": "gonaives-ht0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4110"
+    ],
+    "geo": {
+      "lat": "19.444",
+      "lon": "-72.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0511-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bassin",
+      "en": "2e Section Bassin",
+      "slug": "2e-section-bassin-ht0511-02"
+    },
+    "code": {
+      "id": "HT0511-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0511",
+      "level": 2,
+      "name": {
+        "local": "Gonaïves",
+        "en": "Gonaives",
+        "slug": "gonaives-ht0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0511",
+        "level": 2,
+        "name": {
+          "local": "Gonaïves",
+          "en": "Gonaives",
+          "slug": "gonaives-ht0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4110"
+    ],
+    "geo": {
+      "lat": "19.528",
+      "lon": "-72.687"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0511-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Pte Rivière de Bayonnais",
+      "en": "3e Section Pte Riviere de Bayonnais",
+      "slug": "3e-section-pte-riviere-de-bayonnais-ht0511-03"
+    },
+    "code": {
+      "id": "HT0511-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0511",
+      "level": 2,
+      "name": {
+        "local": "Gonaïves",
+        "en": "Gonaives",
+        "slug": "gonaives-ht0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0511",
+        "level": 2,
+        "name": {
+          "local": "Gonaïves",
+          "en": "Gonaives",
+          "slug": "gonaives-ht0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4120"
+    ],
+    "geo": {
+      "lat": "19.433",
+      "lon": "-72.538"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0511-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Poteaux",
+      "en": "4e Section Poteaux",
+      "slug": "4e-section-poteaux-ht0511-04"
+    },
+    "code": {
+      "id": "HT0511-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0511",
+      "level": 2,
+      "name": {
+        "local": "Gonaïves",
+        "en": "Gonaives",
+        "slug": "gonaives-ht0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0511",
+        "level": 2,
+        "name": {
+          "local": "Gonaïves",
+          "en": "Gonaives",
+          "slug": "gonaives-ht0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.557",
+      "lon": "-72.612"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0511-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Labranle",
+      "en": "5e Section Labranle",
+      "slug": "5e-section-labranle-ht0511-05"
+    },
+    "code": {
+      "id": "HT0511-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0511",
+      "level": 2,
+      "name": {
+        "local": "Gonaïves",
+        "en": "Gonaives",
+        "slug": "gonaives-ht0511"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT05",
+        "level": 1,
+        "name": {
+          "local": "Artibonite",
+          "en": "Artibonite",
+          "slug": "artibonite-ht05"
+        }
+      },
+      {
+        "id": "HT0511",
+        "level": 2,
+        "name": {
+          "local": "Gonaïves",
+          "en": "Gonaives",
+          "slug": "gonaives-ht0511"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1720"
+    ],
+    "geo": {
+      "lat": "19.597",
+      "lon": "-72.584"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

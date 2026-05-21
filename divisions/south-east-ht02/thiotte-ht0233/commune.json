@@ -1,0 +1,49 @@
+{
+  "id": "HT0233",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Thiotte",
+    "en": "Thiotte",
+    "slug": "thiotte-ht0233"
+  },
+  "code": {
+    "id": "HT0233",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT02",
+    "level": 1,
+    "name": {
+      "local": "Sud-Est",
+      "en": "South-East",
+      "slug": "south-east-ht02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT02",
+      "level": 1,
+      "name": {
+        "local": "Sud-Est",
+        "en": "South-East",
+        "slug": "south-east-ht02"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 2
+  },
+  "zip_codes": [
+    "HT9330"
+  ],
+  "geo": {
+    "lat": "18.207",
+    "lon": "-71.871"
+  },
+  "metadata": {},
+  "source": {}
+}

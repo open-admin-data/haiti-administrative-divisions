@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0612-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Savane Grande",
+      "en": "1re Section Savane Grande",
+      "slug": "1re-section-savane-grande-ht0612-01"
+    },
+    "code": {
+      "id": "HT0612-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0612",
+      "level": 2,
+      "name": {
+        "local": "Maïssade",
+        "en": "Maissade",
+        "slug": "maissade-ht0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0612",
+        "level": 2,
+        "name": {
+          "local": "Maïssade",
+          "en": "Maissade",
+          "slug": "maissade-ht0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5120"
+    ],
+    "geo": {
+      "lat": "19.175",
+      "lon": "-72.205"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0612-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Narang",
+      "en": "2e Section Narang",
+      "slug": "2e-section-narang-ht0612-02"
+    },
+    "code": {
+      "id": "HT0612-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0612",
+      "level": 2,
+      "name": {
+        "local": "Maïssade",
+        "en": "Maissade",
+        "slug": "maissade-ht0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0612",
+        "level": 2,
+        "name": {
+          "local": "Maïssade",
+          "en": "Maissade",
+          "slug": "maissade-ht0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5120"
+    ],
+    "geo": {
+      "lat": "19.132",
+      "lon": "-72.14"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0612-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Hatty",
+      "en": "3e Section Hatty",
+      "slug": "3e-section-hatty-ht0612-03"
+    },
+    "code": {
+      "id": "HT0612-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0612",
+      "level": 2,
+      "name": {
+        "local": "Maïssade",
+        "en": "Maissade",
+        "slug": "maissade-ht0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      },
+      {
+        "id": "HT0612",
+        "level": 2,
+        "name": {
+          "local": "Maïssade",
+          "en": "Maissade",
+          "slug": "maissade-ht0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5120"
+    ],
+    "geo": {
+      "lat": "19.238",
+      "lon": "-72.18"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

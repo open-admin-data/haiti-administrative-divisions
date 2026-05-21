@@ -1,0 +1,49 @@
+{
+  "id": "HT0612",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Maïssade",
+    "en": "Maissade",
+    "slug": "maissade-ht0612"
+  },
+  "code": {
+    "id": "HT0612",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT06",
+    "level": 1,
+    "name": {
+      "local": "Centre",
+      "en": "Centre",
+      "slug": "centre-ht06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT5120"
+  ],
+  "geo": {
+    "lat": "19.189",
+    "lon": "-72.173"
+  },
+  "metadata": {},
+  "source": {}
+}

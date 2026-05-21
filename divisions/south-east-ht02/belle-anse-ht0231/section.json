@@ -1,0 +1,394 @@
+[
+  {
+    "id": "HT0231-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bais d'Orange",
+      "en": "1re Section Bais d'Orange",
+      "slug": "1re-section-bais-dorange-ht0231-01"
+    },
+    "code": {
+      "id": "HT0231-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0231",
+      "level": 2,
+      "name": {
+        "local": "Belle Anse",
+        "en": "Belle Anse",
+        "slug": "belle-anse-ht0231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0231",
+        "level": 2,
+        "name": {
+          "local": "Belle Anse",
+          "en": "Belle Anse",
+          "slug": "belle-anse-ht0231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9120"
+    ],
+    "geo": {
+      "lat": "18.29",
+      "lon": "-72.209"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0231-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Mabriole",
+      "en": "2e Section Mabriole",
+      "slug": "2e-section-mabriole-ht0231-02"
+    },
+    "code": {
+      "id": "HT0231-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0231",
+      "level": 2,
+      "name": {
+        "local": "Belle Anse",
+        "en": "Belle Anse",
+        "slug": "belle-anse-ht0231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0231",
+        "level": 2,
+        "name": {
+          "local": "Belle Anse",
+          "en": "Belle Anse",
+          "slug": "belle-anse-ht0231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9310"
+    ],
+    "geo": {
+      "lat": "18.294",
+      "lon": "-72.165"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0231-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Callumette",
+      "en": "3e Section Callumette",
+      "slug": "3e-section-callumette-ht0231-03"
+    },
+    "code": {
+      "id": "HT0231-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0231",
+      "level": 2,
+      "name": {
+        "local": "Belle Anse",
+        "en": "Belle Anse",
+        "slug": "belle-anse-ht0231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0231",
+        "level": 2,
+        "name": {
+          "local": "Belle Anse",
+          "en": "Belle Anse",
+          "slug": "belle-anse-ht0231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9311"
+    ],
+    "geo": {
+      "lat": "18.288",
+      "lon": "-72.129"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0231-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Corail Lamothe",
+      "en": "4e Section Corail Lamothe",
+      "slug": "4e-section-corail-lamothe-ht0231-04"
+    },
+    "code": {
+      "id": "HT0231-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0231",
+      "level": 2,
+      "name": {
+        "local": "Belle Anse",
+        "en": "Belle Anse",
+        "slug": "belle-anse-ht0231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0231",
+        "level": 2,
+        "name": {
+          "local": "Belle Anse",
+          "en": "Belle Anse",
+          "slug": "belle-anse-ht0231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9311"
+    ],
+    "geo": {
+      "lat": "18.286",
+      "lon": "-72.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0231-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Bel Air",
+      "en": "5e Section Bel Air",
+      "slug": "5e-section-bel-air-ht0231-05"
+    },
+    "code": {
+      "id": "HT0231-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0231",
+      "level": 2,
+      "name": {
+        "local": "Belle Anse",
+        "en": "Belle Anse",
+        "slug": "belle-anse-ht0231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0231",
+        "level": 2,
+        "name": {
+          "local": "Belle Anse",
+          "en": "Belle Anse",
+          "slug": "belle-anse-ht0231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9311"
+    ],
+    "geo": {
+      "lat": "18.281",
+      "lon": "-72.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0231-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Pichon",
+      "en": "6e Section Pichon",
+      "slug": "6e-section-pichon-ht0231-06"
+    },
+    "code": {
+      "id": "HT0231-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0231",
+      "level": 2,
+      "name": {
+        "local": "Belle Anse",
+        "en": "Belle Anse",
+        "slug": "belle-anse-ht0231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0231",
+        "level": 2,
+        "name": {
+          "local": "Belle Anse",
+          "en": "Belle Anse",
+          "slug": "belle-anse-ht0231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9311"
+    ],
+    "geo": {
+      "lat": "18.262",
+      "lon": "-72.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0231-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Mapou",
+      "en": "7e Section Mapou",
+      "slug": "7e-section-mapou-ht0231-07"
+    },
+    "code": {
+      "id": "HT0231-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0231",
+      "level": 2,
+      "name": {
+        "local": "Belle Anse",
+        "en": "Belle Anse",
+        "slug": "belle-anse-ht0231"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT02",
+        "level": 1,
+        "name": {
+          "local": "Sud-Est",
+          "en": "South-East",
+          "slug": "south-east-ht02"
+        }
+      },
+      {
+        "id": "HT0231",
+        "level": 2,
+        "name": {
+          "local": "Belle Anse",
+          "en": "Belle Anse",
+          "slug": "belle-anse-ht0231"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT9321"
+    ],
+    "geo": {
+      "lat": "18.257",
+      "lon": "-71.958"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

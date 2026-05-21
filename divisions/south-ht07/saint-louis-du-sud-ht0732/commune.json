@@ -1,0 +1,49 @@
+{
+  "id": "HT0732",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Saint Louis du Sud",
+    "en": "Saint Louis du Sud",
+    "slug": "saint-louis-du-sud-ht0732"
+  },
+  "code": {
+    "id": "HT0732",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 8
+  },
+  "zip_codes": [
+    "HT8320"
+  ],
+  "geo": {
+    "lat": "18.277",
+    "lon": "-73.524"
+  },
+  "metadata": {},
+  "source": {}
+}

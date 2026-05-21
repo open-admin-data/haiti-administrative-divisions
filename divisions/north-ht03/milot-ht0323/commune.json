@@ -1,0 +1,49 @@
+{
+  "id": "HT0323",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Milot",
+    "en": "Milot",
+    "slug": "milot-ht0323"
+  },
+  "code": {
+    "id": "HT0323",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT1230"
+  ],
+  "geo": {
+    "lat": "19.647",
+    "lon": "-72.218"
+  },
+  "metadata": {},
+  "source": {}
+}

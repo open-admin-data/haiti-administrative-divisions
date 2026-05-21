@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0361-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Haut Limbe ou Acul Jeannot",
+      "en": "1re Section Haut Limbe ou Acul Jeannot",
+      "slug": "1re-section-haut-limbe-ou-acul-jeannot-ht0361-01"
+    },
+    "code": {
+      "id": "HT0361-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0361",
+      "level": 2,
+      "name": {
+        "local": "Limbé",
+        "en": "Limbe",
+        "slug": "limbe-ht0361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0361",
+        "level": 2,
+        "name": {
+          "local": "Limbé",
+          "en": "Limbe",
+          "slug": "limbe-ht0361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1610"
+    ],
+    "geo": {
+      "lat": "19.695",
+      "lon": "-72.369"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0361-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Chabotte",
+      "en": "2e Section Chabotte",
+      "slug": "2e-section-chabotte-ht0361-02"
+    },
+    "code": {
+      "id": "HT0361-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0361",
+      "level": 2,
+      "name": {
+        "local": "Limbé",
+        "en": "Limbe",
+        "slug": "limbe-ht0361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0361",
+        "level": 2,
+        "name": {
+          "local": "Limbé",
+          "en": "Limbe",
+          "slug": "limbe-ht0361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1610"
+    ],
+    "geo": {
+      "lat": "19.678",
+      "lon": "-72.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0361-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Camp Coq",
+      "en": "3e Section Camp Coq",
+      "slug": "3e-section-camp-coq-ht0361-03"
+    },
+    "code": {
+      "id": "HT0361-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0361",
+      "level": 2,
+      "name": {
+        "local": "Limbé",
+        "en": "Limbe",
+        "slug": "limbe-ht0361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0361",
+        "level": 2,
+        "name": {
+          "local": "Limbé",
+          "en": "Limbe",
+          "slug": "limbe-ht0361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1611"
+    ],
+    "geo": {
+      "lat": "19.641",
+      "lon": "-72.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0361-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Soufrière",
+      "en": "4e Section Soufriere",
+      "slug": "4e-section-soufriere-ht0361-04"
+    },
+    "code": {
+      "id": "HT0361-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0361",
+      "level": 2,
+      "name": {
+        "local": "Limbé",
+        "en": "Limbe",
+        "slug": "limbe-ht0361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0361",
+        "level": 2,
+        "name": {
+          "local": "Limbé",
+          "en": "Limbe",
+          "slug": "limbe-ht0361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1610"
+    ],
+    "geo": {
+      "lat": "19.66",
+      "lon": "-72.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0361-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Ravine Desroches",
+      "en": "5e Section Ravine Desroches",
+      "slug": "5e-section-ravine-desroches-ht0361-05"
+    },
+    "code": {
+      "id": "HT0361-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0361",
+      "level": 2,
+      "name": {
+        "local": "Limbé",
+        "en": "Limbe",
+        "slug": "limbe-ht0361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0361",
+        "level": 2,
+        "name": {
+          "local": "Limbé",
+          "en": "Limbe",
+          "slug": "limbe-ht0361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1610"
+    ],
+    "geo": {
+      "lat": "19.704",
+      "lon": "-72.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0361-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Ilot-à-Corne",
+      "en": "6e Section Ilot-a-Corne",
+      "slug": "6e-section-ilot-a-corne-ht0361-06"
+    },
+    "code": {
+      "id": "HT0361-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0361",
+      "level": 2,
+      "name": {
+        "local": "Limbé",
+        "en": "Limbe",
+        "slug": "limbe-ht0361"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0361",
+        "level": 2,
+        "name": {
+          "local": "Limbé",
+          "en": "Limbe",
+          "slug": "limbe-ht0361"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1611"
+    ],
+    "geo": {
+      "lat": "19.597",
+      "lon": "-72.424"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

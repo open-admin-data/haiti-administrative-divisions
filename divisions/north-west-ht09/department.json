@@ -1,0 +1,30 @@
+{
+  "id": "HT09",
+  "level": 1,
+  "level_name": {
+    "local": "Département",
+    "en": "Department"
+  },
+  "name": {
+    "local": "Nord-Ouest",
+    "en": "North-West",
+    "slug": "north-west-ht09"
+  },
+  "code": {
+    "id": "HT09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "commune": 10,
+    "section": 39
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.788",
+    "lon": "-73.098"
+  },
+  "metadata": {},
+  "source": {}
+}

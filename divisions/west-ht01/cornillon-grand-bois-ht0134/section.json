@@ -1,0 +1,282 @@
+[
+  {
+    "id": "HT0134-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Plaine Céleste",
+      "en": "1re Section Plaine Celeste",
+      "slug": "1re-section-plaine-celeste-ht0134-01"
+    },
+    "code": {
+      "id": "HT0134-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0134",
+      "level": 2,
+      "name": {
+        "local": "Cornillon / Grand Bois",
+        "en": "Cornillon / Grand Bois",
+        "slug": "cornillon-grand-bois-ht0134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0134",
+        "level": 2,
+        "name": {
+          "local": "Cornillon / Grand Bois",
+          "en": "Cornillon / Grand Bois",
+          "slug": "cornillon-grand-bois-ht0134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.672",
+      "lon": "-72.008"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0134-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Plaine Céleste",
+      "en": "2e Section Plaine Celeste",
+      "slug": "2e-section-plaine-celeste-ht0134-02"
+    },
+    "code": {
+      "id": "HT0134-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0134",
+      "level": 2,
+      "name": {
+        "local": "Cornillon / Grand Bois",
+        "en": "Cornillon / Grand Bois",
+        "slug": "cornillon-grand-bois-ht0134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0134",
+        "level": 2,
+        "name": {
+          "local": "Cornillon / Grand Bois",
+          "en": "Cornillon / Grand Bois",
+          "slug": "cornillon-grand-bois-ht0134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.679",
+      "lon": "-71.933"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0134-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Boucan Bois Pin",
+      "en": "3e Section Boucan Bois Pin",
+      "slug": "3e-section-boucan-bois-pin-ht0134-03"
+    },
+    "code": {
+      "id": "HT0134-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0134",
+      "level": 2,
+      "name": {
+        "local": "Cornillon / Grand Bois",
+        "en": "Cornillon / Grand Bois",
+        "slug": "cornillon-grand-bois-ht0134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0134",
+        "level": 2,
+        "name": {
+          "local": "Cornillon / Grand Bois",
+          "en": "Cornillon / Grand Bois",
+          "slug": "cornillon-grand-bois-ht0134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5330"
+    ],
+    "geo": {
+      "lat": "18.681",
+      "lon": "-71.844"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0134-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Boucan Bois Pin",
+      "en": "4e Section Boucan Bois Pin",
+      "slug": "4e-section-boucan-bois-pin-ht0134-04"
+    },
+    "code": {
+      "id": "HT0134-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0134",
+      "level": 2,
+      "name": {
+        "local": "Cornillon / Grand Bois",
+        "en": "Cornillon / Grand Bois",
+        "slug": "cornillon-grand-bois-ht0134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0134",
+        "level": 2,
+        "name": {
+          "local": "Cornillon / Grand Bois",
+          "en": "Cornillon / Grand Bois",
+          "slug": "cornillon-grand-bois-ht0134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.657",
+      "lon": "-71.895"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0134-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Génipailler",
+      "en": "5e Section Génipailler",
+      "slug": "5e-section-gnipailler-ht0134-05"
+    },
+    "code": {
+      "id": "HT0134-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0134",
+      "level": 2,
+      "name": {
+        "local": "Cornillon / Grand Bois",
+        "en": "Cornillon / Grand Bois",
+        "slug": "cornillon-grand-bois-ht0134"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0134",
+        "level": 2,
+        "name": {
+          "local": "Cornillon / Grand Bois",
+          "en": "Cornillon / Grand Bois",
+          "slug": "cornillon-grand-bois-ht0134"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6330"
+    ],
+    "geo": {
+      "lat": "18.716",
+      "lon": "-71.929"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

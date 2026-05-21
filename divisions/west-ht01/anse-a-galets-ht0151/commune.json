@@ -1,0 +1,49 @@
+{
+  "id": "HT0151",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Anse à Galets",
+    "en": "Anse a Galets",
+    "slug": "anse-a-galets-ht0151"
+  },
+  "code": {
+    "id": "HT0151",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT01",
+    "level": 1,
+    "name": {
+      "local": "Ouest",
+      "en": "West",
+      "slug": "west-ht01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT01",
+      "level": 1,
+      "name": {
+        "local": "Ouest",
+        "en": "West",
+        "slug": "west-ht01"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 6
+  },
+  "zip_codes": [
+    "HT6510"
+  ],
+  "geo": {
+    "lat": "18.812",
+    "lon": "-72.917"
+  },
+  "metadata": {},
+  "source": {}
+}

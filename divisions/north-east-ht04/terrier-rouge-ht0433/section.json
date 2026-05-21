@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0433-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Fond Blanc",
+      "en": "1re Section Fond Blanc",
+      "slug": "1re-section-fond-blanc-ht0433-01"
+    },
+    "code": {
+      "id": "HT0433-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0433",
+      "level": 2,
+      "name": {
+        "local": "Terrier Rouge",
+        "en": "Terrier Rouge",
+        "slug": "terrier-rouge-ht0433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0433",
+        "level": 2,
+        "name": {
+          "local": "Terrier Rouge",
+          "en": "Terrier Rouge",
+          "slug": "terrier-rouge-ht0433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2332"
+    ],
+    "geo": {
+      "lat": "19.663",
+      "lon": "-71.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0433-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Grand Bassin",
+      "en": "2e Section Grand Bassin",
+      "slug": "2e-section-grand-bassin-ht0433-02"
+    },
+    "code": {
+      "id": "HT0433-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0433",
+      "level": 2,
+      "name": {
+        "local": "Terrier Rouge",
+        "en": "Terrier Rouge",
+        "slug": "terrier-rouge-ht0433"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0433",
+        "level": 2,
+        "name": {
+          "local": "Terrier Rouge",
+          "en": "Terrier Rouge",
+          "slug": "terrier-rouge-ht0433"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2130"
+    ],
+    "geo": {
+      "lat": "19.569",
+      "lon": "-71.923"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

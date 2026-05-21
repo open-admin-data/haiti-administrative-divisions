@@ -1,0 +1,259 @@
+# South-East — Haiti Administrative Divisions
+
+> 10 communes, 50 communal sections
+> Code: HT02
+> Coordinates: 18.219, -72.782
+> Last updated: 2026-05-21. License: CC-BY-4.0.
+
+## Communes
+
+### Anse-à-Pître (Anse-a-Pitre)
+
+Code: HT0234, Coordinates: 18.163, -71.806
+Communal Sections: 2
+
+#### 1re Section Boucan Guillaume
+
+Code: HT0234-01, Postal: HT9341, Coordinates: 18.119, -71.795
+
+#### 2e Section Bois d&#39;Orme
+
+Code: HT0234-02, Postal: HT9330, Coordinates: 18.235, -71.781
+
+### Bainet
+
+Code: HT0221, Coordinates: 18.216, -72.76
+Communal Sections: 9
+
+#### 1re Section Bresilienne
+
+Code: HT0221-01, Postal: HT9140, Coordinates: 18.22, -72.67
+
+#### 2e Section Trou Mahot
+
+Code: HT0221-02, Postal: HT9210, Coordinates: 18.221, -72.716
+
+#### 3e Section La Vallee de Bainet
+
+Code: HT0221-03, Postal: HT9210, Coordinates: 18.234, -72.748
+
+#### 4e Section Haut Grandou
+
+Code: HT0221-04, Postal: HT9210, Coordinates: 18.256, -72.778
+
+#### 5e Section Bas de Grandou
+
+Code: HT0221-05, Postal: HT9210, Coordinates: 18.219, -72.789
+
+#### 6e Section Bas de Lacroix
+
+Code: HT0221-06, Postal: HT6121, Coordinates: 18.27, -72.836
+
+#### 7e Section Bras Gauche
+
+Code: HT0221-07, Postal: HT9220, Coordinates: 18.246, -72.878
+
+#### 8e Section Oranger
+
+Code: HT0221-08, Postal: HT9210, Coordinates: 18.232, -72.843
+
+#### 9e Section Bas des Gris Gris
+
+Code: HT0221-09, Postal: HT9210, Coordinates: 18.176, -72.834
+
+### Belle Anse
+
+Code: HT0231, Coordinates: 18.276, -72.079
+Communal Sections: 7
+
+#### 1re Section Bais d&#39;Orange
+
+Code: HT0231-01, Postal: HT9120, Coordinates: 18.29, -72.209
+
+#### 2e Section Mabriole
+
+Code: HT0231-02, Postal: HT9310, Coordinates: 18.294, -72.165
+
+#### 3e Section Callumette
+
+Code: HT0231-03, Postal: HT9311, Coordinates: 18.288, -72.129
+
+#### 4e Section Corail Lamothe
+
+Code: HT0231-04, Postal: HT9311, Coordinates: 18.286, -72.1
+
+#### 5e Section Bel Air
+
+Code: HT0231-05, Postal: HT9311, Coordinates: 18.281, -72.049
+
+#### 6e Section Pichon
+
+Code: HT0231-06, Postal: HT9311, Coordinates: 18.262, -72.008
+
+#### 7e Section Mapou
+
+Code: HT0231-07, Postal: HT9321, Coordinates: 18.257, -71.958
+
+### Cayes-Jacmel
+
+Code: HT0213, Coordinates: 18.28, -72.417
+Communal Sections: 4
+
+#### 1re Section Ravine Normande
+
+Code: HT0213-01, Postal: HT9130, Coordinates: 18.244, -72.417
+
+#### 2e Section Fond Melon Michineau
+
+Code: HT0213-04, Postal: HT9121, Coordinates: 18.309, -72.404
+
+#### 2e Section Gaillard
+
+Code: HT0213-02, Postal: HT9121, Coordinates: 18.268, -72.387
+
+#### 3e Section Haut Cap Rouge
+
+Code: HT0213-03, Postal: HT9130, Coordinates: 18.278, -72.428
+
+### Côtes de Fer (Cotes de Fer)
+
+Code: HT0222, Coordinates: 18.242, -72.954
+Communal Sections: 6
+
+#### 1re Section Gris Gris
+
+Code: HT0222-01, Postal: HT9220, Coordinates: 18.211, -72.949
+
+#### 2e Section Labiche
+
+Code: HT0222-02, Postal: HT9220, Coordinates: 18.196, -72.901
+
+#### 3e Section Bras Gauche
+
+Code: HT0222-03, Postal: HT9220, Coordinates: 18.265, -72.904
+
+#### 4e Section Amazone
+
+Code: HT0222-04, Postal: HT9220, Coordinates: 18.268, -72.92
+
+#### 5e Section Boucan Belier
+
+Code: HT0222-05, Postal: HT9220, Coordinates: 18.274, -72.942
+
+#### 6e Section Jamais Vu
+
+Code: HT0222-06, Postal: HT9220, Coordinates: 18.252, -72.978
+
+### Grand Gosier
+
+Code: HT0232, Coordinates: 18.255, -71.901
+Communal Sections: 1
+
+#### 1re Section Colline des Chênes ou Bodarie (1re Section Colline des Chenes ou Bodarie)
+
+Code: HT0232-01, Postal: HT9321, Coordinates: 18.255, -71.901
+
+### Jacmel
+
+Code: HT0211, Coordinates: 18.289, -72.553
+Communal Sections: 11
+
+#### 10e Section La Vanneau
+
+Code: HT0211-10, Postal: HT9110, Coordinates: 18.264, -72.585
+
+#### 11e Section La Montagne
+
+Code: HT0211-11, Postal: HT9110, Coordinates: 18.217, -72.599
+
+#### 1re Section Bas Cap Rouge
+
+Code: HT0211-01, Postal: HT9110, Coordinates: 18.261, -72.488
+
+#### 2e Section Fond Melon (Selles)
+
+Code: HT0211-02, Postal: HT9111, Coordinates: 18.323, -72.416
+
+#### 3e Section Cochon Gras
+
+Code: HT0211-03, Postal: HT9111, Coordinates: 18.329, -72.482
+
+#### 4e Section La Gosseline
+
+Code: HT0211-04, Postal: HT9111, Coordinates: 18.359, -72.4
+
+#### 5e Section Marbial
+
+Code: HT0211-05, Postal: HT9111, Coordinates: 18.353, -72.449
+
+#### 6e Section Montagne La Voûte
+
+Code: HT0211-06, Postal: HT9110, Coordinates: 18.286, -72.541
+
+#### 7e Section Grande Rivière de Jacmel (7e Section Grande Riviere de Jacmel)
+
+Code: HT0211-07, Postal: HT9111, Coordinates: 18.369, -72.515
+
+#### 8e Section Bas Coq Chante
+
+Code: HT0211-08, Postal: HT6211, Coordinates: 18.328, -72.574
+
+#### 9e Section Haut Coq Chante
+
+Code: HT0211-09, Postal: HT9140, Coordinates: 18.307, -72.608
+
+### La Vallée (La Vallee)
+
+Code: HT0214, Coordinates: 18.283, -72.701
+Communal Sections: 3
+
+#### 1re Section La Vallee de Jacmel ou Muzac
+
+Code: HT0214-01, Postal: HT9140, Coordinates: 18.267, -72.665
+
+#### 2e Section La Vallee de Bainet ou Ternier
+
+Code: HT0214-02, Postal: HT9140, Coordinates: 18.291, -72.724
+
+#### 3e Section Morne à Brûler (3e Section Morne a Brûler)
+
+Code: HT0214-03, Postal: HT9140, Coordinates: 18.31, -72.667
+
+### Marigot
+
+Code: HT0212, Coordinates: 18.289, -72.298
+Communal Sections: 5
+
+#### 1re Section Corail Soult
+
+Code: HT0212-01, Postal: HT9121, Coordinates: 18.272, -72.354
+
+#### 2e Section Grande Rivière Fesles (2e Section Grande Riviere Fesles)
+
+Code: HT0212-02, Postal: HT9121, Coordinates: 18.309, -72.348
+
+#### 3e Section Macary
+
+Code: HT0212-03, Postal: HT9121, Coordinates: 18.308, -72.298
+
+#### 4e Section Fond Jean Noël
+
+Code: HT0212-04, Postal: HT9120, Coordinates: 18.301, -72.254
+
+#### 5e Section Savane Dubois
+
+Code: HT0212-05, Postal: HT9120, Coordinates: 18.244, -72.27
+
+### Thiotte
+
+Code: HT0233, Coordinates: 18.207, -71.871
+Communal Sections: 2
+
+#### 1re Section Thiotte
+
+Code: HT0233-01, Postal: HT9330, Coordinates: 18.251, -71.833
+
+#### 2e Section Pot de Chambre
+
+Code: HT0233-02, Postal: HT9320, Coordinates: 18.18, -71.871
+

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0932-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Citerne Remy",
+      "en": "1re Section Citerne Remy",
+      "slug": "1re-section-citerne-remy-ht0932-01"
+    },
+    "code": {
+      "id": "HT0932-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0932",
+      "level": 2,
+      "name": {
+        "local": "Baie de Henne",
+        "en": "Baie de Henne",
+        "slug": "baie-de-henne-ht0932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0932",
+        "level": 2,
+        "name": {
+          "local": "Baie de Henne",
+          "en": "Baie de Henne",
+          "slug": "baie-de-henne-ht0932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3330"
+    ],
+    "geo": {
+      "lat": "19.679",
+      "lon": "-73.256"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0932-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Dos d'Ane",
+      "en": "2e Section Dos d'Ane",
+      "slug": "2e-section-dos-dane-ht0932-02"
+    },
+    "code": {
+      "id": "HT0932-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0932",
+      "level": 2,
+      "name": {
+        "local": "Baie de Henne",
+        "en": "Baie de Henne",
+        "slug": "baie-de-henne-ht0932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0932",
+        "level": 2,
+        "name": {
+          "local": "Baie de Henne",
+          "en": "Baie de Henne",
+          "slug": "baie-de-henne-ht0932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3310"
+    ],
+    "geo": {
+      "lat": "19.711",
+      "lon": "-73.216"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0932-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Reserve ou Ti Paradis",
+      "en": "3e Section Reserve ou Ti Paradis",
+      "slug": "3e-section-reserve-ou-ti-paradis-ht0932-03"
+    },
+    "code": {
+      "id": "HT0932-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0932",
+      "level": 2,
+      "name": {
+        "local": "Baie de Henne",
+        "en": "Baie de Henne",
+        "slug": "baie-de-henne-ht0932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0932",
+        "level": 2,
+        "name": {
+          "local": "Baie de Henne",
+          "en": "Baie de Henne",
+          "slug": "baie-de-henne-ht0932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3310"
+    ],
+    "geo": {
+      "lat": "19.753",
+      "lon": "-73.178"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0932-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section l'Estère Dere",
+      "en": "4e Section l'Estere Dere",
+      "slug": "4e-section-lestere-dere-ht0932-04"
+    },
+    "code": {
+      "id": "HT0932-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0932",
+      "level": 2,
+      "name": {
+        "local": "Baie de Henne",
+        "en": "Baie de Henne",
+        "slug": "baie-de-henne-ht0932"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0932",
+        "level": 2,
+        "name": {
+          "local": "Baie de Henne",
+          "en": "Baie de Henne",
+          "slug": "baie-de-henne-ht0932"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3330"
+    ],
+    "geo": {
+      "lat": "19.678",
+      "lon": "-73.159"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0151-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Palma",
+      "en": "1re Section Palma",
+      "slug": "1re-section-palma-ht0151-01"
+    },
+    "code": {
+      "id": "HT0151-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0151",
+      "level": 2,
+      "name": {
+        "local": "Anse à Galets",
+        "en": "Anse a Galets",
+        "slug": "anse-a-galets-ht0151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0151",
+        "level": 2,
+        "name": {
+          "local": "Anse à Galets",
+          "en": "Anse a Galets",
+          "slug": "anse-a-galets-ht0151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.786",
+      "lon": "-72.868"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0151-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Petite Source",
+      "en": "2e Section Petite Source",
+      "slug": "2e-section-petite-source-ht0151-02"
+    },
+    "code": {
+      "id": "HT0151-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0151",
+      "level": 2,
+      "name": {
+        "local": "Anse à Galets",
+        "en": "Anse a Galets",
+        "slug": "anse-a-galets-ht0151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0151",
+        "level": 2,
+        "name": {
+          "local": "Anse à Galets",
+          "en": "Anse a Galets",
+          "slug": "anse-a-galets-ht0151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.803",
+      "lon": "-72.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0151-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Grande Source",
+      "en": "3e Section Grande Source",
+      "slug": "3e-section-grande-source-ht0151-03"
+    },
+    "code": {
+      "id": "HT0151-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0151",
+      "level": 2,
+      "name": {
+        "local": "Anse à Galets",
+        "en": "Anse a Galets",
+        "slug": "anse-a-galets-ht0151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0151",
+        "level": 2,
+        "name": {
+          "local": "Anse à Galets",
+          "en": "Anse a Galets",
+          "slug": "anse-a-galets-ht0151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.806",
+      "lon": "-72.973"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0151-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Grand Lagon",
+      "en": "4e Section Grand Lagon",
+      "slug": "4e-section-grand-lagon-ht0151-04"
+    },
+    "code": {
+      "id": "HT0151-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0151",
+      "level": 2,
+      "name": {
+        "local": "Anse à Galets",
+        "en": "Anse a Galets",
+        "slug": "anse-a-galets-ht0151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0151",
+        "level": 2,
+        "name": {
+          "local": "Anse à Galets",
+          "en": "Anse a Galets",
+          "slug": "anse-a-galets-ht0151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT6510"
+    ],
+    "geo": {
+      "lat": "18.866",
+      "lon": "-73.044"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0151-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Picmy",
+      "en": "5e Section Picmy",
+      "slug": "5e-section-picmy-ht0151-05"
+    },
+    "code": {
+      "id": "HT0151-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0151",
+      "level": 2,
+      "name": {
+        "local": "Anse à Galets",
+        "en": "Anse a Galets",
+        "slug": "anse-a-galets-ht0151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0151",
+        "level": 2,
+        "name": {
+          "local": "Anse à Galets",
+          "en": "Anse a Galets",
+          "slug": "anse-a-galets-ht0151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5220"
+    ],
+    "geo": {
+      "lat": "18.742",
+      "lon": "-72.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0151-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Petite Anse",
+      "en": "6e Section Petite Anse",
+      "slug": "6e-section-petite-anse-ht0151-06"
+    },
+    "code": {
+      "id": "HT0151-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0151",
+      "level": 2,
+      "name": {
+        "local": "Anse à Galets",
+        "en": "Anse a Galets",
+        "slug": "anse-a-galets-ht0151"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT01",
+        "level": 1,
+        "name": {
+          "local": "Ouest",
+          "en": "West",
+          "slug": "west-ht01"
+        }
+      },
+      {
+        "id": "HT0151",
+        "level": 2,
+        "name": {
+          "local": "Anse à Galets",
+          "en": "Anse a Galets",
+          "slug": "anse-a-galets-ht0151"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT5220"
+    ],
+    "geo": {
+      "lat": "18.742",
+      "lon": "-72.822"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

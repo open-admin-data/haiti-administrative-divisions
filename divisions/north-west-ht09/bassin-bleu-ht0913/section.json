@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0913-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section La Plate",
+      "en": "1re Section La Plate",
+      "slug": "1re-section-la-plate-ht0913-01"
+    },
+    "code": {
+      "id": "HT0913-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0913",
+      "level": 2,
+      "name": {
+        "local": "Bassin Bleu",
+        "en": "Bassin Bleu",
+        "slug": "bassin-bleu-ht0913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0913",
+        "level": 2,
+        "name": {
+          "local": "Bassin Bleu",
+          "en": "Bassin Bleu",
+          "slug": "bassin-bleu-ht0913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3140"
+    ],
+    "geo": {
+      "lat": "19.817",
+      "lon": "-72.769"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0913-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Carreau Datty",
+      "en": "2e Section Carreau Datty",
+      "slug": "2e-section-carreau-datty-ht0913-02"
+    },
+    "code": {
+      "id": "HT0913-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0913",
+      "level": 2,
+      "name": {
+        "local": "Bassin Bleu",
+        "en": "Bassin Bleu",
+        "slug": "bassin-bleu-ht0913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0913",
+        "level": 2,
+        "name": {
+          "local": "Bassin Bleu",
+          "en": "Bassin Bleu",
+          "slug": "bassin-bleu-ht0913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT3140"
+    ],
+    "geo": {
+      "lat": "19.789",
+      "lon": "-72.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0913-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Haut des Moustiques",
+      "en": "3e Section Haut des Moustiques",
+      "slug": "3e-section-haut-des-moustiques-ht0913-03"
+    },
+    "code": {
+      "id": "HT0913-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0913",
+      "level": 2,
+      "name": {
+        "local": "Bassin Bleu",
+        "en": "Bassin Bleu",
+        "slug": "bassin-bleu-ht0913"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT09",
+        "level": 1,
+        "name": {
+          "local": "Nord-Ouest",
+          "en": "North-West",
+          "slug": "north-west-ht09"
+        }
+      },
+      {
+        "id": "HT0913",
+        "level": 2,
+        "name": {
+          "local": "Bassin Bleu",
+          "en": "Bassin Bleu",
+          "slug": "bassin-bleu-ht0913"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT4230"
+    ],
+    "geo": {
+      "lat": "19.756",
+      "lon": "-72.89"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

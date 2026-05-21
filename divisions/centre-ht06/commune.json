@@ -1,0 +1,590 @@
+[
+  {
+    "id": "HT0632",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Belladère",
+      "en": "Belladere",
+      "slug": "belladere-ht0632"
+    },
+    "code": {
+      "id": "HT0632",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT5320"
+    ],
+    "geo": {
+      "lat": "18.866",
+      "lon": "-71.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0623",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Boucan Carré",
+      "en": "Boucan Carre",
+      "slug": "boucan-carre-ht0623"
+    },
+    "code": {
+      "id": "HT0623",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT5230"
+    ],
+    "geo": {
+      "lat": "18.961",
+      "lon": "-72.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0614",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Cerca Carvajal",
+      "en": "Cerca Carvajal",
+      "slug": "cerca-carvajal-ht0614"
+    },
+    "code": {
+      "id": "HT0614",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 1
+    },
+    "zip_codes": [
+      "HT5140"
+    ],
+    "geo": {
+      "lat": "19.26",
+      "lon": "-71.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0641",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Cerca La Source",
+      "en": "Cerca La Source",
+      "slug": "cerca-la-source-ht0641"
+    },
+    "code": {
+      "id": "HT0641",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT5410"
+    ],
+    "geo": {
+      "lat": "19.167",
+      "lon": "-71.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0611",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Hinche",
+      "en": "Hinche",
+      "slug": "hinche-ht0611"
+    },
+    "code": {
+      "id": "HT0611",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT5111"
+    ],
+    "geo": {
+      "lat": "19.164",
+      "lon": "-71.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0631",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Lascahobas",
+      "en": "Lascahobas",
+      "slug": "lascahobas-ht0631"
+    },
+    "code": {
+      "id": "HT0631",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT5310"
+    ],
+    "geo": {
+      "lat": "18.838",
+      "lon": "-71.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0612",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Maïssade",
+      "en": "Maissade",
+      "slug": "maissade-ht0612"
+    },
+    "code": {
+      "id": "HT0612",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 3
+    },
+    "zip_codes": [
+      "HT5120"
+    ],
+    "geo": {
+      "lat": "19.189",
+      "lon": "-72.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0621",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Mirebalais",
+      "en": "Mirebalais",
+      "slug": "mirebalais-ht0621"
+    },
+    "code": {
+      "id": "HT0621",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT5210"
+    ],
+    "geo": {
+      "lat": "18.8",
+      "lon": "-72.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0622",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Saut d'Eau",
+      "en": "Saut d'Eau",
+      "slug": "saut-deau-ht0622"
+    },
+    "code": {
+      "id": "HT0622",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT5210"
+    ],
+    "geo": {
+      "lat": "18.826",
+      "lon": "-72.242"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0633",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Savanette",
+      "en": "Savanette",
+      "slug": "savanette-ht0633"
+    },
+    "code": {
+      "id": "HT0633",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT5330"
+    ],
+    "geo": {
+      "lat": "18.742",
+      "lon": "-71.848"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0642",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Thomassique",
+      "en": "Thomassique",
+      "slug": "thomassique-ht0642"
+    },
+    "code": {
+      "id": "HT0642",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 2
+    },
+    "zip_codes": [
+      "HT5420"
+    ],
+    "geo": {
+      "lat": "19.083",
+      "lon": "-71.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0613",
+    "level": 2,
+    "level_name": {
+      "local": "Commune",
+      "en": "Commune"
+    },
+    "name": {
+      "local": "Thomonde",
+      "en": "Thomonde",
+      "slug": "thomonde-ht0613"
+    },
+    "code": {
+      "id": "HT0613",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT06",
+      "level": 1,
+      "name": {
+        "local": "Centre",
+        "en": "Centre",
+        "slug": "centre-ht06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT06",
+        "level": 1,
+        "name": {
+          "local": "Centre",
+          "en": "Centre",
+          "slug": "centre-ht06"
+        }
+      }
+    ],
+    "children_count": {
+      "section": 4
+    },
+    "zip_codes": [
+      "HT5130"
+    ],
+    "geo": {
+      "lat": "18.958",
+      "lon": "-71.976"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

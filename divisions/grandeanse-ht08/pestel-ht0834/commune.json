@@ -1,0 +1,49 @@
+{
+  "id": "HT0834",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Pestel",
+    "en": "Pestel",
+    "slug": "pestel-ht0834"
+  },
+  "code": {
+    "id": "HT0834",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT08",
+    "level": 1,
+    "name": {
+      "local": "Grande'Anse",
+      "en": "Grande'Anse",
+      "slug": "grandeanse-ht08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT08",
+      "level": 1,
+      "name": {
+        "local": "Grande'Anse",
+        "en": "Grande'Anse",
+        "slug": "grandeanse-ht08"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 6
+  },
+  "zip_codes": [
+    "HT7340"
+  ],
+  "geo": {
+    "lat": "18.464",
+    "lon": "-73.845"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,49 @@
+{
+  "id": "HT0713",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Chantal",
+    "en": "Chantal",
+    "slug": "chantal-ht0713"
+  },
+  "code": {
+    "id": "HT0713",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT8410"
+  ],
+  "geo": {
+    "lat": "18.281",
+    "lon": "-73.974"
+  },
+  "metadata": {},
+  "source": {}
+}

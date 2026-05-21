@@ -1,0 +1,49 @@
+{
+  "id": "HT0814",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Moron",
+    "en": "Moron",
+    "slug": "moron-ht0814"
+  },
+  "code": {
+    "id": "HT0814",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT08",
+    "level": 1,
+    "name": {
+      "local": "Grande'Anse",
+      "en": "Grande'Anse",
+      "slug": "grandeanse-ht08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT08",
+      "level": 1,
+      "name": {
+        "local": "Grande'Anse",
+        "en": "Grande'Anse",
+        "slug": "grandeanse-ht08"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT7141"
+  ],
+  "geo": {
+    "lat": "18.485",
+    "lon": "-74.279"
+  },
+  "metadata": {},
+  "source": {}
+}

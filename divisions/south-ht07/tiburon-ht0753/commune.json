@@ -1,0 +1,49 @@
+{
+  "id": "HT0753",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Tiburon",
+    "en": "Tiburon",
+    "slug": "tiburon-ht0753"
+  },
+  "code": {
+    "id": "HT0753",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT07",
+    "level": 1,
+    "name": {
+      "local": "Sud",
+      "en": "South",
+      "slug": "south-ht07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT07",
+      "level": 1,
+      "name": {
+        "local": "Sud",
+        "en": "South",
+        "slug": "south-ht07"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT8530"
+  ],
+  "geo": {
+    "lat": "18.34",
+    "lon": "-74.322"
+  },
+  "metadata": {},
+  "source": {}
+}

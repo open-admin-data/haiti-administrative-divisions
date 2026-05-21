@@ -1,0 +1,226 @@
+[
+  {
+    "id": "HT0411-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Dumas",
+      "en": "1re Section Dumas",
+      "slug": "1re-section-dumas-ht0411-01"
+    },
+    "code": {
+      "id": "HT0411-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0411",
+      "level": 2,
+      "name": {
+        "local": "Fort-Liberté",
+        "en": "Fort-Liberte",
+        "slug": "fort-liberte-ht0411"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0411",
+        "level": 2,
+        "name": {
+          "local": "Fort-Liberté",
+          "en": "Fort-Liberte",
+          "slug": "fort-liberte-ht0411"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2111"
+    ],
+    "geo": {
+      "lat": "19.628",
+      "lon": "-71.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0411-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bayaha",
+      "en": "2e Section Bayaha",
+      "slug": "2e-section-bayaha-ht0411-02"
+    },
+    "code": {
+      "id": "HT0411-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0411",
+      "level": 2,
+      "name": {
+        "local": "Fort-Liberté",
+        "en": "Fort-Liberte",
+        "slug": "fort-liberte-ht0411"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0411",
+        "level": 2,
+        "name": {
+          "local": "Fort-Liberté",
+          "en": "Fort-Liberte",
+          "slug": "fort-liberte-ht0411"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2110"
+    ],
+    "geo": {
+      "lat": "19.613",
+      "lon": "-71.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0411-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Loiseau",
+      "en": "3e Section Loiseau",
+      "slug": "3e-section-loiseau-ht0411-03"
+    },
+    "code": {
+      "id": "HT0411-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0411",
+      "level": 2,
+      "name": {
+        "local": "Fort-Liberté",
+        "en": "Fort-Liberte",
+        "slug": "fort-liberte-ht0411"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0411",
+        "level": 2,
+        "name": {
+          "local": "Fort-Liberté",
+          "en": "Fort-Liberte",
+          "slug": "fort-liberte-ht0411"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2112"
+    ],
+    "geo": {
+      "lat": "19.49",
+      "lon": "-71.859"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0411-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Haut Madeleine",
+      "en": "4e Section Haut Madeleine",
+      "slug": "4e-section-haut-madeleine-ht0411-04"
+    },
+    "code": {
+      "id": "HT0411-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0411",
+      "level": 2,
+      "name": {
+        "local": "Fort-Liberté",
+        "en": "Fort-Liberte",
+        "slug": "fort-liberte-ht0411"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0411",
+        "level": 2,
+        "name": {
+          "local": "Fort-Liberté",
+          "en": "Fort-Liberte",
+          "slug": "fort-liberte-ht0411"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2130"
+    ],
+    "geo": {
+      "lat": "19.48",
+      "lon": "-71.912"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

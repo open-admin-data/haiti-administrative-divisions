@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0432-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Foulon",
+      "en": "1re Section Foulon",
+      "slug": "1re-section-foulon-ht0432-01"
+    },
+    "code": {
+      "id": "HT0432-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0432",
+      "level": 2,
+      "name": {
+        "local": "Sainte Suzanne",
+        "en": "Sainte Suzanne",
+        "slug": "sainte-suzanne-ht0432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0432",
+        "level": 2,
+        "name": {
+          "local": "Sainte Suzanne",
+          "en": "Sainte Suzanne",
+          "slug": "sainte-suzanne-ht0432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2320"
+    ],
+    "geo": {
+      "lat": "19.607",
+      "lon": "-72.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0432-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Bois Blanc",
+      "en": "2e Section Bois Blanc",
+      "slug": "2e-section-bois-blanc-ht0432-02"
+    },
+    "code": {
+      "id": "HT0432-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0432",
+      "level": 2,
+      "name": {
+        "local": "Sainte Suzanne",
+        "en": "Sainte Suzanne",
+        "slug": "sainte-suzanne-ht0432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0432",
+        "level": 2,
+        "name": {
+          "local": "Sainte Suzanne",
+          "en": "Sainte Suzanne",
+          "slug": "sainte-suzanne-ht0432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2320"
+    ],
+    "geo": {
+      "lat": "19.562",
+      "lon": "-72.097"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0432-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Cotelette",
+      "en": "3e Section Cotelette",
+      "slug": "3e-section-cotelette-ht0432-03"
+    },
+    "code": {
+      "id": "HT0432-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0432",
+      "level": 2,
+      "name": {
+        "local": "Sainte Suzanne",
+        "en": "Sainte Suzanne",
+        "slug": "sainte-suzanne-ht0432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0432",
+        "level": 2,
+        "name": {
+          "local": "Sainte Suzanne",
+          "en": "Sainte Suzanne",
+          "slug": "sainte-suzanne-ht0432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2320"
+    ],
+    "geo": {
+      "lat": "19.54",
+      "lon": "-72.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0432-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Sarazin",
+      "en": "4e Section Sarazin",
+      "slug": "4e-section-sarazin-ht0432-04"
+    },
+    "code": {
+      "id": "HT0432-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0432",
+      "level": 2,
+      "name": {
+        "local": "Sainte Suzanne",
+        "en": "Sainte Suzanne",
+        "slug": "sainte-suzanne-ht0432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0432",
+        "level": 2,
+        "name": {
+          "local": "Sainte Suzanne",
+          "en": "Sainte Suzanne",
+          "slug": "sainte-suzanne-ht0432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2320"
+    ],
+    "geo": {
+      "lat": "19.573",
+      "lon": "-72.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0432-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Moka Neuf",
+      "en": "5e Section Moka Neuf",
+      "slug": "5e-section-moka-neuf-ht0432-05"
+    },
+    "code": {
+      "id": "HT0432-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0432",
+      "level": 2,
+      "name": {
+        "local": "Sainte Suzanne",
+        "en": "Sainte Suzanne",
+        "slug": "sainte-suzanne-ht0432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0432",
+        "level": 2,
+        "name": {
+          "local": "Sainte Suzanne",
+          "en": "Sainte Suzanne",
+          "slug": "sainte-suzanne-ht0432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2321"
+    ],
+    "geo": {
+      "lat": "19.508",
+      "lon": "-72.052"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0432-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Fond Bleu",
+      "en": "6e Section Fond Bleu",
+      "slug": "6e-section-fond-bleu-ht0432-06"
+    },
+    "code": {
+      "id": "HT0432-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0432",
+      "level": 2,
+      "name": {
+        "local": "Sainte Suzanne",
+        "en": "Sainte Suzanne",
+        "slug": "sainte-suzanne-ht0432"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0432",
+        "level": 2,
+        "name": {
+          "local": "Sainte Suzanne",
+          "en": "Sainte Suzanne",
+          "slug": "sainte-suzanne-ht0432"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2321"
+    ],
+    "geo": {
+      "lat": "19.463",
+      "lon": "-72.039"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

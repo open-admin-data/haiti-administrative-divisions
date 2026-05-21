@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HT0345-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section de la Victoire",
+      "en": "1re Section de la Victoire",
+      "slug": "1re-section-de-la-victoire-ht0345-01"
+    },
+    "code": {
+      "id": "HT0345-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0345",
+      "level": 2,
+      "name": {
+        "local": "La Victoire",
+        "en": "La Victoire",
+        "slug": "la-victoire-ht0345"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0345",
+        "level": 2,
+        "name": {
+          "local": "La Victoire",
+          "en": "La Victoire",
+          "slug": "la-victoire-ht0345"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1450"
+    ],
+    "geo": {
+      "lat": "19.352",
+      "lon": "-72.019"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

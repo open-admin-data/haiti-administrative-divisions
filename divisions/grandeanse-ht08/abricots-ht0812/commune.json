@@ -1,0 +1,49 @@
+{
+  "id": "HT0812",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Abricots",
+    "en": "Abricots",
+    "slug": "abricots-ht0812"
+  },
+  "code": {
+    "id": "HT0812",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT08",
+    "level": 1,
+    "name": {
+      "local": "Grande'Anse",
+      "en": "Grande'Anse",
+      "slug": "grandeanse-ht08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT08",
+      "level": 1,
+      "name": {
+        "local": "Grande'Anse",
+        "en": "Grande'Anse",
+        "slug": "grandeanse-ht08"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT7120"
+  ],
+  "geo": {
+    "lat": "18.614",
+    "lon": "-74.319"
+  },
+  "metadata": {},
+  "source": {}
+}

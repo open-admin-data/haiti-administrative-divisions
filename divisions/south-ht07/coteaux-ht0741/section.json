@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0741-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Conde",
+      "en": "1re Section Conde",
+      "slug": "1re-section-conde-ht0741-01"
+    },
+    "code": {
+      "id": "HT0741-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0741",
+      "level": 2,
+      "name": {
+        "local": "Côteaux",
+        "en": "Coteaux",
+        "slug": "coteaux-ht0741"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0741",
+        "level": 2,
+        "name": {
+          "local": "Côteaux",
+          "en": "Coteaux",
+          "slug": "coteaux-ht0741"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8410"
+    ],
+    "geo": {
+      "lat": "18.231",
+      "lon": "-74.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0741-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Despas",
+      "en": "2e Section Despas",
+      "slug": "2e-section-despas-ht0741-02"
+    },
+    "code": {
+      "id": "HT0741-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0741",
+      "level": 2,
+      "name": {
+        "local": "Côteaux",
+        "en": "Coteaux",
+        "slug": "coteaux-ht0741"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0741",
+        "level": 2,
+        "name": {
+          "local": "Côteaux",
+          "en": "Coteaux",
+          "slug": "coteaux-ht0741"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8412"
+    ],
+    "geo": {
+      "lat": "18.235",
+      "lon": "-74.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0741-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Quentin",
+      "en": "3e Section Quentin",
+      "slug": "3e-section-quentin-ht0741-03"
+    },
+    "code": {
+      "id": "HT0741-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0741",
+      "level": 2,
+      "name": {
+        "local": "Côteaux",
+        "en": "Coteaux",
+        "slug": "coteaux-ht0741"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0741",
+        "level": 2,
+        "name": {
+          "local": "Côteaux",
+          "en": "Coteaux",
+          "slug": "coteaux-ht0741"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8411"
+    ],
+    "geo": {
+      "lat": "18.267",
+      "lon": "-74.021"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,49 @@
+{
+  "id": "HT0313",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Limonade",
+    "en": "Limonade",
+    "slug": "limonade-ht0313"
+  },
+  "code": {
+    "id": "HT0313",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT03",
+    "level": 1,
+    "name": {
+      "local": "Nord",
+      "en": "North",
+      "slug": "north-ht03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT03",
+      "level": 1,
+      "name": {
+        "local": "Nord",
+        "en": "North",
+        "slug": "north-ht03"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT1130"
+  ],
+  "geo": {
+    "lat": "19.671",
+    "lon": "-72.104"
+  },
+  "metadata": {},
+  "source": {}
+}

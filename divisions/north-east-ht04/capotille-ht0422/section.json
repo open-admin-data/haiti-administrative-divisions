@@ -1,0 +1,114 @@
+[
+  {
+    "id": "HT0422-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Capotille",
+      "en": "1re Section Capotille",
+      "slug": "1re-section-capotille-ht0422-01"
+    },
+    "code": {
+      "id": "HT0422-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0422",
+      "level": 2,
+      "name": {
+        "local": "Capotille",
+        "en": "Capotille",
+        "slug": "capotille-ht0422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0422",
+        "level": 2,
+        "name": {
+          "local": "Capotille",
+          "en": "Capotille",
+          "slug": "capotille-ht0422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2220"
+    ],
+    "geo": {
+      "lat": "19.472",
+      "lon": "-71.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0422-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Lamine",
+      "en": "2e Section Lamine",
+      "slug": "2e-section-lamine-ht0422-02"
+    },
+    "code": {
+      "id": "HT0422-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0422",
+      "level": 2,
+      "name": {
+        "local": "Capotille",
+        "en": "Capotille",
+        "slug": "capotille-ht0422"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0422",
+        "level": 2,
+        "name": {
+          "local": "Capotille",
+          "en": "Capotille",
+          "slug": "capotille-ht0422"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2220"
+    ],
+    "geo": {
+      "lat": "19.424",
+      "lon": "-71.734"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

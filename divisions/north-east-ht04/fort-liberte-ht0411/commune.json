@@ -1,0 +1,49 @@
+{
+  "id": "HT0411",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Fort-Liberté",
+    "en": "Fort-Liberte",
+    "slug": "fort-liberte-ht0411"
+  },
+  "code": {
+    "id": "HT0411",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT04",
+    "level": 1,
+    "name": {
+      "local": "Nord-Est",
+      "en": "North-East",
+      "slug": "north-east-ht04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 4
+  },
+  "zip_codes": [
+    "HT2110"
+  ],
+  "geo": {
+    "lat": "19.569",
+    "lon": "-71.85"
+  },
+  "metadata": {},
+  "source": {}
+}

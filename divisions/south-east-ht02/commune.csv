@@ -1,0 +1,11 @@
+id,name.local,name.en,name.slug,code.id,children_count.section,zip_codes,geo.lat,geo.lon
+HT0234,Anse-à-Pître,Anse-a-Pitre,anse-a-pitre-ht0234,HT0234,2,HT9341,18.163,-71.806
+HT0221,Bainet,Bainet,bainet-ht0221,HT0221,9,HT9210,18.216,-72.76
+HT0231,Belle Anse,Belle Anse,belle-anse-ht0231,HT0231,7,HT9311,18.276,-72.079
+HT0213,Cayes-Jacmel,Cayes-Jacmel,cayes-jacmel-ht0213,HT0213,4,HT9121,18.28,-72.417
+HT0222,Côtes de Fer,Cotes de Fer,cotes-de-fer-ht0222,HT0222,6,HT9220,18.242,-72.954
+HT0232,Grand Gosier,Grand Gosier,grand-gosier-ht0232,HT0232,1,HT9321,18.255,-71.901
+HT0211,Jacmel,Jacmel,jacmel-ht0211,HT0211,11,HT9110,18.289,-72.553
+HT0214,La Vallée,La Vallee,la-vallee-ht0214,HT0214,3,HT9140,18.283,-72.701
+HT0212,Marigot,Marigot,marigot-ht0212,HT0212,5,HT9120,18.289,-72.298
+HT0233,Thiotte,Thiotte,thiotte-ht0233,HT0233,2,HT9330,18.207,-71.871

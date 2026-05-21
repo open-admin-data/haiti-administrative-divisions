@@ -1,0 +1,6 @@
+id,name.local,name.en,name.slug,code.id,zip_codes,geo.lat,geo.lon
+HT0511-01,1re Section Pont Tamarin,1re Section Pont Tamarin,1re-section-pont-tamarin-ht0511-01,HT0511-01,HT4110,19.444,-72.643
+HT0511-02,2e Section Bassin,2e Section Bassin,2e-section-bassin-ht0511-02,HT0511-02,HT4110,19.528,-72.687
+HT0511-03,3e Section Pte Rivière de Bayonnais,3e Section Pte Riviere de Bayonnais,3e-section-pte-riviere-de-bayonnais-ht0511-03,HT0511-03,HT4120,19.433,-72.538
+HT0511-04,4e Section Poteaux,4e Section Poteaux,4e-section-poteaux-ht0511-04,HT0511-04,HT1720,19.557,-72.612
+HT0511-05,5e Section Labranle,5e Section Labranle,5e-section-labranle-ht0511-05,HT0511-05,HT1720,19.597,-72.584

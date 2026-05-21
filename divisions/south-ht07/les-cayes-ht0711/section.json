@@ -1,0 +1,338 @@
+[
+  {
+    "id": "HT0711-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Bourdet",
+      "en": "1re Section Bourdet",
+      "slug": "1re-section-bourdet-ht0711-01"
+    },
+    "code": {
+      "id": "HT0711-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0711",
+      "level": 2,
+      "name": {
+        "local": "Les Cayes",
+        "en": "Les Cayes",
+        "slug": "les-cayes-ht0711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0711",
+        "level": 2,
+        "name": {
+          "local": "Les Cayes",
+          "en": "Les Cayes",
+          "slug": "les-cayes-ht0711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8110"
+    ],
+    "geo": {
+      "lat": "18.217",
+      "lon": "-73.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0711-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Fonfrède",
+      "en": "2e Section Fonfrede",
+      "slug": "2e-section-fonfrede-ht0711-02"
+    },
+    "code": {
+      "id": "HT0711-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0711",
+      "level": 2,
+      "name": {
+        "local": "Les Cayes",
+        "en": "Les Cayes",
+        "slug": "les-cayes-ht0711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0711",
+        "level": 2,
+        "name": {
+          "local": "Les Cayes",
+          "en": "Les Cayes",
+          "slug": "les-cayes-ht0711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8160"
+    ],
+    "geo": {
+      "lat": "18.257",
+      "lon": "-73.813"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0711-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Laborde",
+      "en": "3e Section Laborde",
+      "slug": "3e-section-laborde-ht0711-03"
+    },
+    "code": {
+      "id": "HT0711-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0711",
+      "level": 2,
+      "name": {
+        "local": "Les Cayes",
+        "en": "Les Cayes",
+        "slug": "les-cayes-ht0711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0711",
+        "level": 2,
+        "name": {
+          "local": "Les Cayes",
+          "en": "Les Cayes",
+          "slug": "les-cayes-ht0711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8150"
+    ],
+    "geo": {
+      "lat": "18.309",
+      "lon": "-73.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0711-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Laurent",
+      "en": "4e Section Laurent",
+      "slug": "4e-section-laurent-ht0711-04"
+    },
+    "code": {
+      "id": "HT0711-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0711",
+      "level": 2,
+      "name": {
+        "local": "Les Cayes",
+        "en": "Les Cayes",
+        "slug": "les-cayes-ht0711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0711",
+        "level": 2,
+        "name": {
+          "local": "Les Cayes",
+          "en": "Les Cayes",
+          "slug": "les-cayes-ht0711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8110"
+    ],
+    "geo": {
+      "lat": "18.262",
+      "lon": "-73.745"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0711-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section Mercy",
+      "en": "5e Section Mercy",
+      "slug": "5e-section-mercy-ht0711-05"
+    },
+    "code": {
+      "id": "HT0711-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0711",
+      "level": 2,
+      "name": {
+        "local": "Les Cayes",
+        "en": "Les Cayes",
+        "slug": "les-cayes-ht0711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0711",
+        "level": 2,
+        "name": {
+          "local": "Les Cayes",
+          "en": "Les Cayes",
+          "slug": "les-cayes-ht0711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8150"
+    ],
+    "geo": {
+      "lat": "18.286",
+      "lon": "-73.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0711-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section Boulmier",
+      "en": "6e Section Boulmier",
+      "slug": "6e-section-boulmier-ht0711-06"
+    },
+    "code": {
+      "id": "HT0711-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0711",
+      "level": 2,
+      "name": {
+        "local": "Les Cayes",
+        "en": "Les Cayes",
+        "slug": "les-cayes-ht0711"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0711",
+        "level": 2,
+        "name": {
+          "local": "Les Cayes",
+          "en": "Les Cayes",
+          "slug": "les-cayes-ht0711"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8330"
+    ],
+    "geo": {
+      "lat": "18.265",
+      "lon": "-73.699"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

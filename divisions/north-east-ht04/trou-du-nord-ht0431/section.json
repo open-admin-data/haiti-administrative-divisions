@@ -1,0 +1,170 @@
+[
+  {
+    "id": "HT0431-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Garcin",
+      "en": "1re Section Garcin",
+      "slug": "1re-section-garcin-ht0431-01"
+    },
+    "code": {
+      "id": "HT0431-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0431",
+      "level": 2,
+      "name": {
+        "local": "Trou du Nord",
+        "en": "Trou du Nord",
+        "slug": "trou-du-nord-ht0431"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0431",
+        "level": 2,
+        "name": {
+          "local": "Trou du Nord",
+          "en": "Trou du Nord",
+          "slug": "trou-du-nord-ht0431"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2310"
+    ],
+    "geo": {
+      "lat": "19.625",
+      "lon": "-72.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0431-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Roucou",
+      "en": "2e Section Roucou",
+      "slug": "2e-section-roucou-ht0431-02"
+    },
+    "code": {
+      "id": "HT0431-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0431",
+      "level": 2,
+      "name": {
+        "local": "Trou du Nord",
+        "en": "Trou du Nord",
+        "slug": "trou-du-nord-ht0431"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0431",
+        "level": 2,
+        "name": {
+          "local": "Trou du Nord",
+          "en": "Trou du Nord",
+          "slug": "trou-du-nord-ht0431"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2310"
+    ],
+    "geo": {
+      "lat": "19.561",
+      "lon": "-71.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0431-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Roche Plate",
+      "en": "3e Section Roche Plate",
+      "slug": "3e-section-roche-plate-ht0431-03"
+    },
+    "code": {
+      "id": "HT0431-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0431",
+      "level": 2,
+      "name": {
+        "local": "Trou du Nord",
+        "en": "Trou du Nord",
+        "slug": "trou-du-nord-ht0431"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT04",
+        "level": 1,
+        "name": {
+          "local": "Nord-Est",
+          "en": "North-East",
+          "slug": "north-east-ht04"
+        }
+      },
+      {
+        "id": "HT0431",
+        "level": 2,
+        "name": {
+          "local": "Trou du Nord",
+          "en": "Trou du Nord",
+          "slug": "trou-du-nord-ht0431"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT2320"
+    ],
+    "geo": {
+      "lat": "19.595",
+      "lon": "-72.042"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

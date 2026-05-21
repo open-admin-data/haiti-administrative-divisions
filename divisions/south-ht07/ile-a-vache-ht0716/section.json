@@ -1,0 +1,58 @@
+[
+  {
+    "id": "HT0716-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Île à Vache",
+      "en": "1re Section Île a Vache",
+      "slug": "1re-section-le-a-vache-ht0716-01"
+    },
+    "code": {
+      "id": "HT0716-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0716",
+      "level": 2,
+      "name": {
+        "local": "Île à Vache",
+        "en": "Ile a Vache",
+        "slug": "ile-a-vache-ht0716"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT07",
+        "level": 1,
+        "name": {
+          "local": "Sud",
+          "en": "South",
+          "slug": "south-ht07"
+        }
+      },
+      {
+        "id": "HT0716",
+        "level": 2,
+        "name": {
+          "local": "Île à Vache",
+          "en": "Ile a Vache",
+          "slug": "ile-a-vache-ht0716"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT8110"
+    ],
+    "geo": {
+      "lat": "18.083",
+      "lon": "-73.609"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

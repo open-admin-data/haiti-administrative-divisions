@@ -1,0 +1,49 @@
+{
+  "id": "HT0431",
+  "level": 2,
+  "level_name": {
+    "local": "Commune",
+    "en": "Commune"
+  },
+  "name": {
+    "local": "Trou du Nord",
+    "en": "Trou du Nord",
+    "slug": "trou-du-nord-ht0431"
+  },
+  "code": {
+    "id": "HT0431",
+    "iso": null
+  },
+  "parent": {
+    "id": "HT04",
+    "level": 1,
+    "name": {
+      "local": "Nord-Est",
+      "en": "North-East",
+      "slug": "north-east-ht04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "HT04",
+      "level": 1,
+      "name": {
+        "local": "Nord-Est",
+        "en": "North-East",
+        "slug": "north-east-ht04"
+      }
+    }
+  ],
+  "children_count": {
+    "section": 3
+  },
+  "zip_codes": [
+    "HT2310"
+  ],
+  "geo": {
+    "lat": "19.582",
+    "lon": "-72.013"
+  },
+  "metadata": {},
+  "source": {}
+}

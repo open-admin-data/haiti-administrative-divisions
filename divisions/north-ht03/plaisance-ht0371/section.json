@@ -1,0 +1,450 @@
+[
+  {
+    "id": "HT0371-01",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "1re Section Gobert ou Colline Gobert",
+      "en": "1re Section Gobert ou Colline Gobert",
+      "slug": "1re-section-gobert-ou-colline-gobert-ht0371-01"
+    },
+    "code": {
+      "id": "HT0371-01",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0371",
+      "level": 2,
+      "name": {
+        "local": "Plaisance",
+        "en": "Plaisance",
+        "slug": "plaisance-ht0371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0371",
+        "level": 2,
+        "name": {
+          "local": "Plaisance",
+          "en": "Plaisance",
+          "slug": "plaisance-ht0371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1710"
+    ],
+    "geo": {
+      "lat": "19.636",
+      "lon": "-72.508"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0371-02",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "2e Section Champagne",
+      "en": "2e Section Champagne",
+      "slug": "2e-section-champagne-ht0371-02"
+    },
+    "code": {
+      "id": "HT0371-02",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0371",
+      "level": 2,
+      "name": {
+        "local": "Plaisance",
+        "en": "Plaisance",
+        "slug": "plaisance-ht0371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0371",
+        "level": 2,
+        "name": {
+          "local": "Plaisance",
+          "en": "Plaisance",
+          "slug": "plaisance-ht0371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1611"
+    ],
+    "geo": {
+      "lat": "19.64",
+      "lon": "-72.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0371-03",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "3e Section Haut Martineau",
+      "en": "3e Section Haut Martineau",
+      "slug": "3e-section-haut-martineau-ht0371-03"
+    },
+    "code": {
+      "id": "HT0371-03",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0371",
+      "level": 2,
+      "name": {
+        "local": "Plaisance",
+        "en": "Plaisance",
+        "slug": "plaisance-ht0371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0371",
+        "level": 2,
+        "name": {
+          "local": "Plaisance",
+          "en": "Plaisance",
+          "slug": "plaisance-ht0371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1710"
+    ],
+    "geo": {
+      "lat": "19.639",
+      "lon": "-72.481"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0371-04",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "4e Section Mapou",
+      "en": "4e Section Mapou",
+      "slug": "4e-section-mapou-ht0371-04"
+    },
+    "code": {
+      "id": "HT0371-04",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0371",
+      "level": 2,
+      "name": {
+        "local": "Plaisance",
+        "en": "Plaisance",
+        "slug": "plaisance-ht0371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0371",
+        "level": 2,
+        "name": {
+          "local": "Plaisance",
+          "en": "Plaisance",
+          "slug": "plaisance-ht0371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1710"
+    ],
+    "geo": {
+      "lat": "19.6",
+      "lon": "-72.524"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0371-05",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "5e Section la Trouble",
+      "en": "5e Section la Trouble",
+      "slug": "5e-section-la-trouble-ht0371-05"
+    },
+    "code": {
+      "id": "HT0371-05",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0371",
+      "level": 2,
+      "name": {
+        "local": "Plaisance",
+        "en": "Plaisance",
+        "slug": "plaisance-ht0371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0371",
+        "level": 2,
+        "name": {
+          "local": "Plaisance",
+          "en": "Plaisance",
+          "slug": "plaisance-ht0371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1710"
+    ],
+    "geo": {
+      "lat": "19.581",
+      "lon": "-72.454"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0371-06",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "6e Section la Ville",
+      "en": "6e Section la Ville",
+      "slug": "6e-section-la-ville-ht0371-06"
+    },
+    "code": {
+      "id": "HT0371-06",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0371",
+      "level": 2,
+      "name": {
+        "local": "Plaisance",
+        "en": "Plaisance",
+        "slug": "plaisance-ht0371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0371",
+        "level": 2,
+        "name": {
+          "local": "Plaisance",
+          "en": "Plaisance",
+          "slug": "plaisance-ht0371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1710"
+    ],
+    "geo": {
+      "lat": "19.551",
+      "lon": "-72.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0371-07",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "7e Section Bassin",
+      "en": "7e Section Bassin",
+      "slug": "7e-section-bassin-ht0371-07"
+    },
+    "code": {
+      "id": "HT0371-07",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0371",
+      "level": 2,
+      "name": {
+        "local": "Plaisance",
+        "en": "Plaisance",
+        "slug": "plaisance-ht0371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0371",
+        "level": 2,
+        "name": {
+          "local": "Plaisance",
+          "en": "Plaisance",
+          "slug": "plaisance-ht0371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1710"
+    ],
+    "geo": {
+      "lat": "19.608",
+      "lon": "-72.486"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "HT0371-08",
+    "level": 3,
+    "level_name": {
+      "local": "Section communale",
+      "en": "Communal Section"
+    },
+    "name": {
+      "local": "8e Section Grande Rivière",
+      "en": "8e Section Grande Riviere",
+      "slug": "8e-section-grande-riviere-ht0371-08"
+    },
+    "code": {
+      "id": "HT0371-08",
+      "iso": null
+    },
+    "parent": {
+      "id": "HT0371",
+      "level": 2,
+      "name": {
+        "local": "Plaisance",
+        "en": "Plaisance",
+        "slug": "plaisance-ht0371"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "HT03",
+        "level": 1,
+        "name": {
+          "local": "Nord",
+          "en": "North",
+          "slug": "north-ht03"
+        }
+      },
+      {
+        "id": "HT0371",
+        "level": 2,
+        "name": {
+          "local": "Plaisance",
+          "en": "Plaisance",
+          "slug": "plaisance-ht0371"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [
+      "HT1710"
+    ],
+    "geo": {
+      "lat": "19.557",
+      "lon": "-72.482"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
