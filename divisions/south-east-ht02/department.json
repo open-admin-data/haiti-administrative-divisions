@@ -26,5 +26,9 @@
     "lon": "-72.782"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ht/departments/south-east-ht02/",
+    "api": "https://openadmindata.org/api/ht/"
+  }
 }

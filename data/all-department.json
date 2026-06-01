@@ -27,7 +27,11 @@
       "lon": "-72.492"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/artibonite-ht05/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   },
   {
     "id": "HT06",
@@ -57,7 +61,11 @@
       "lon": "-72.016"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/centre-ht06/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   },
   {
     "id": "HT08",
@@ -87,7 +95,11 @@
       "lon": "-74.098"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/grandeanse-ht08/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   },
   {
     "id": "HT10",
@@ -117,7 +129,11 @@
       "lon": "-73.308"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/nippes-ht10/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   },
   {
     "id": "HT03",
@@ -147,7 +163,11 @@
       "lon": "-72.218"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/north-ht03/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   },
   {
     "id": "HT04",
@@ -177,7 +197,11 @@
       "lon": "-71.891"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/north-east-ht04/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   },
   {
     "id": "HT09",
@@ -207,7 +231,11 @@
       "lon": "-73.098"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/north-west-ht09/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   },
   {
     "id": "HT07",
@@ -237,7 +265,11 @@
       "lon": "-73.882"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/south-ht07/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   },
   {
     "id": "HT02",
@@ -267,7 +299,11 @@
       "lon": "-72.782"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/south-east-ht02/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   },
   {
     "id": "HT01",
@@ -297,6 +333,10 @@
       "lon": "-72.176"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/ht/departments/west-ht01/",
+      "api": "https://openadmindata.org/api/ht/"
+    }
   }
 ]

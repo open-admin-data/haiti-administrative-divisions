@@ -26,5 +26,9 @@
     "lon": "-72.016"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ht/departments/centre-ht06/",
+    "api": "https://openadmindata.org/api/ht/"
+  }
 }

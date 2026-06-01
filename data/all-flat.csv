@@ -1,151 +1,152 @@
-id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.department,children_count.commune,children_count.section,zip_codes,geo.lat,geo.lon
-HT01,1,Département,Department,Ouest,West,west-ht01,HT01,,,,,,20,112,,18.618,-72.176
-HT0111,2,Commune,Commune,Port-au-Prince,Port-au-Prince,port-au-prince-ht0111,HT0111,,HT01,Ouest,West,,,3,HT6113,18.531,-72.333
-HT0112,2,Commune,Commune,Delmas,Delmas,delmas-ht0112,HT0112,,HT01,Ouest,West,,,1,HT6140,18.551,-72.287
-HT0113,2,Commune,Commune,Carrefour,Carrefour,carrefour-ht0113,HT0113,,HT01,Ouest,West,,,13,HT6135,18.465,-72.42
-HT0114,2,Commune,Commune,Pétion-Ville,Petion-Ville,petion-ville-ht0114,HT0114,,HT01,Ouest,West,,,5,HT6143,18.484,-72.24
-HT0115,2,Commune,Commune,Kenscoff,Kenscoff,kenscoff-ht0115,HT0115,,HT01,Ouest,West,,,5,HT6150,18.412,-72.293
-HT0116,2,Commune,Commune,Gressier,Gressier,gressier-ht0116,HT0116,,HT01,Ouest,West,,,3,HT6120,18.511,-72.515
-HT0117,2,Commune,Commune,Cité Soleil,Cite Soleil,cite-soleil-ht0117,HT0117,,HT01,Ouest,West,,,2,HT6122,18.595,-72.316
-HT0118,2,Commune,Commune,Tabarre,Tabarre,tabarre-ht0118,HT0118,,HT01,Ouest,West,,,2,HT6125,18.573,-72.269
-HT0121,2,Commune,Commune,Léogâne,Leogane,leogane-ht0121,HT0121,,HT01,Ouest,West,,,13,HT6212,18.444,-72.574
-HT0122,2,Commune,Commune,Petit-Goâve,Petit-Goave,petit-goave-ht0122,HT0122,,HT01,Ouest,West,,,12,HT6220,18.363,-72.922
-HT0123,2,Commune,Commune,Grand-Goâve,Grand-Goave,grand-goave-ht0123,HT0123,,HT01,Ouest,West,,,7,HT6230,18.355,-72.75
-HT0131,2,Commune,Commune,Croix-Des-Bouquets,Croix-Des-Bouquets,croix-des-bouquets-ht0131,HT0131,,HT01,Ouest,West,,,10,HT6310,18.566,-72.194
-HT0132,2,Commune,Commune,Thomazeau,Thomazeau,thomazeau-ht0132,HT0132,,HT01,Ouest,West,,,4,HT6320,18.668,-72.147
-HT0133,2,Commune,Commune,Ganthier,Ganthier,ganthier-ht0133,HT0133,,HT01,Ouest,West,,,5,HT6330,18.484,-72.017
-HT0134,2,Commune,Commune,Cornillon / Grand Bois,Cornillon / Grand Bois,cornillon-grand-bois-ht0134,HT0134,,HT01,Ouest,West,,,5,HT6330,18.687,-71.931
-HT0135,2,Commune,Commune,Fonds-Verrettes,Fonds-Verrettes,fonds-verrettes-ht0135,HT0135,,HT01,Ouest,West,,,1,HT6340,18.361,-71.839
-HT0141,2,Commune,Commune,Arcahaie,Arcahaie,arcahaie-ht0141,HT0141,,HT01,Ouest,West,,,6,HT6411,18.871,-72.494
-HT0142,2,Commune,Commune,Cabaret,Cabaret,cabaret-ht0142,HT0142,,HT01,Ouest,West,,,4,HT6420,18.769,-72.418
-HT0151,2,Commune,Commune,Anse à Galets,Anse a Galets,anse-a-galets-ht0151,HT0151,,HT01,Ouest,West,,,6,HT6510,18.812,-72.917
-HT0152,2,Commune,Commune,Pointe à Raquette,Pointe a Raquette,pointe-a-raquette-ht0152,HT0152,,HT01,Ouest,West,,,5,HT6510,18.857,-73.181
-HT02,1,Département,Department,Sud-Est,South-East,south-east-ht02,HT02,,,,,,10,50,,18.219,-72.782
-HT0211,2,Commune,Commune,Jacmel,Jacmel,jacmel-ht0211,HT0211,,HT02,Sud-Est,South-East,,,11,HT9110,18.289,-72.553
-HT0212,2,Commune,Commune,Marigot,Marigot,marigot-ht0212,HT0212,,HT02,Sud-Est,South-East,,,5,HT9120,18.289,-72.298
-HT0213,2,Commune,Commune,Cayes-Jacmel,Cayes-Jacmel,cayes-jacmel-ht0213,HT0213,,HT02,Sud-Est,South-East,,,4,HT9121,18.28,-72.417
-HT0214,2,Commune,Commune,La Vallée,La Vallee,la-vallee-ht0214,HT0214,,HT02,Sud-Est,South-East,,,3,HT9140,18.283,-72.701
-HT0221,2,Commune,Commune,Bainet,Bainet,bainet-ht0221,HT0221,,HT02,Sud-Est,South-East,,,9,HT9210,18.216,-72.76
-HT0222,2,Commune,Commune,Côtes de Fer,Cotes de Fer,cotes-de-fer-ht0222,HT0222,,HT02,Sud-Est,South-East,,,6,HT9220,18.242,-72.954
-HT0231,2,Commune,Commune,Belle Anse,Belle Anse,belle-anse-ht0231,HT0231,,HT02,Sud-Est,South-East,,,7,HT9311,18.276,-72.079
-HT0232,2,Commune,Commune,Grand Gosier,Grand Gosier,grand-gosier-ht0232,HT0232,,HT02,Sud-Est,South-East,,,1,HT9321,18.255,-71.901
-HT0233,2,Commune,Commune,Thiotte,Thiotte,thiotte-ht0233,HT0233,,HT02,Sud-Est,South-East,,,2,HT9330,18.207,-71.871
-HT0234,2,Commune,Commune,Anse-à-Pître,Anse-a-Pitre,anse-a-pitre-ht0234,HT0234,,HT02,Sud-Est,South-East,,,2,HT9341,18.163,-71.806
-HT03,1,Département,Department,Nord,North,north-ht03,HT03,,,,,,19,82,,19.567,-72.218
-HT0311,2,Commune,Commune,Cap-Haïtien,Cap-Haitien,cap-haitien-ht0311,HT0311,,HT03,Nord,North,,,3,HT1110,19.749,-72.229
-HT0312,2,Commune,Commune,Quartier Morin,Quartier Morin,quartier-morin-ht0312,HT0312,,HT03,Nord,North,,,2,HT1120,19.677,-72.166
-HT0313,2,Commune,Commune,Limonade,Limonade,limonade-ht0313,HT0313,,HT03,Nord,North,,,3,HT1130,19.671,-72.104
-HT0321,2,Commune,Commune,Acul du Nord,Acul du Nord,acul-du-nord-ht0321,HT0321,,HT03,Nord,North,,,6,HT1310,19.671,-72.322
-HT0322,2,Commune,Commune,Plaine du Nord,Plaine du Nord,plaine-du-nord-ht0322,HT0322,,HT03,Nord,North,,,4,HT1231,19.671,-72.26
-HT0323,2,Commune,Commune,Milot,Milot,milot-ht0323,HT0323,,HT03,Nord,North,,,3,HT1230,19.647,-72.218
-HT0331,2,Commune,Commune,Grande Riviere Du Nord,Grande Riviere Du Nord,grande-riviere-du-nord-ht0331,HT0331,,HT03,Nord,North,,,6,HT1230,19.558,-72.164
-HT0332,2,Commune,Commune,Bahon,Bahon,bahon-ht0332,HT0332,,HT03,Nord,North,,,3,HT1430,19.45,-72.12
-HT0341,2,Commune,Commune,Saint-Raphaël,Saint-Raphael,saint-raphael-ht0341,HT0341,,HT03,Nord,North,,,4,HT1410,19.396,-72.182
-HT0342,2,Commune,Commune,Dondon,Dondon,dondon-ht0342,HT0342,,HT03,Nord,North,,,5,HT1420,19.521,-72.269
-HT0343,2,Commune,Commune,Ranquitte,Ranquitte,ranquitte-ht0343,HT0343,,HT03,Nord,North,,,3,HT1430,19.404,-72.061
-HT0344,2,Commune,Commune,Pignon,Pignon,pignon-ht0344,HT0344,,HT03,Nord,North,,,2,HT1440,19.33,-72.086
-HT0345,2,Commune,Commune,La Victoire,La Victoire,la-victoire-ht0345,HT0345,,HT03,Nord,North,,,1,HT1450,19.352,-72.019
-HT0351,2,Commune,Commune,Borgne,Borgne,borgne-ht0351,HT0351,,HT03,Nord,North,,,7,HT1522,19.807,-72.572
-HT0352,2,Commune,Commune,Port-Margot,Port-Margot,port-margot-ht0352,HT0352,,HT03,Nord,North,,,6,HT1520,19.749,-72.469
-HT0361,2,Commune,Commune,Limbé,Limbe,limbe-ht0361,HT0361,,HT03,Nord,North,,,6,HT1611,19.646,-72.417
-HT0362,2,Commune,Commune,Bas Limbé,Bas Limbe,bas-limbe-ht0362,HT0362,,HT03,Nord,North,,,2,HT1620,19.762,-72.395
-HT0371,2,Commune,Commune,Plaisance,Plaisance,plaisance-ht0371,HT0371,,HT03,Nord,North,,,8,HT1710,19.6,-72.494
-HT0372,2,Commune,Commune,Pilate,Pilate,pilate-ht0372,HT0372,,HT03,Nord,North,,,8,HT1720,19.687,-72.542
-HT04,1,Département,Department,Nord-Est,North-East,north-east-ht04,HT04,,,,,,13,36,,19.497,-71.891
-HT0411,2,Commune,Commune,Fort-Liberté,Fort-Liberte,fort-liberte-ht0411,HT0411,,HT04,Nord-Est,North-East,,,4,HT2110,19.569,-71.85
-HT0412,2,Commune,Commune,Ferrier,Ferrier,ferrier-ht0412,HT0412,,HT04,Nord-Est,North-East,,,1,HT2120,19.645,-71.763
-HT0413,2,Commune,Commune,Perches,Perches,perches-ht0413,HT0413,,HT04,Nord-Est,North-East,,,2,HT2130,19.515,-71.931
-HT0421,2,Commune,Commune,Ouanaminthe,Ouanaminthe,ouanaminthe-ht0421,HT0421,,HT04,Nord-Est,North-East,,,5,HT2210,19.497,-71.771
-HT0422,2,Commune,Commune,Capotille,Capotille,capotille-ht0422,HT0422,,HT04,Nord-Est,North-East,,,2,HT2220,19.462,-71.707
-HT0423,2,Commune,Commune,Mont-Organisé,Mont-Organise,mont-organise-ht0423,HT0423,,HT04,Nord-Est,North-East,,,2,HT2230,19.387,-71.78
-HT0431,2,Commune,Commune,Trou du Nord,Trou du Nord,trou-du-nord-ht0431,HT0431,,HT04,Nord-Est,North-East,,,3,HT2310,19.582,-72.013
-HT0432,2,Commune,Commune,Sainte Suzanne,Sainte Suzanne,sainte-suzanne-ht0432,HT0432,,HT04,Nord-Est,North-East,,,6,HT2321,19.533,-72.061
-HT0433,2,Commune,Commune,Terrier Rouge,Terrier Rouge,terrier-rouge-ht0433,HT0433,,HT04,Nord-Est,North-East,,,2,HT2330,19.628,-71.944
-HT0434,2,Commune,Commune,Caracol,Caracol,caracol-ht0434,HT0434,,HT04,Nord-Est,North-East,,,2,HT2340,19.687,-72.01
-HT0441,2,Commune,Commune,Vallières,Vallieres,vallieres-ht0441,HT0441,,HT04,Nord-Est,North-East,,,3,HT2410,19.441,-71.949
-HT0442,2,Commune,Commune,Carice,Carice,carice-ht0442,HT0442,,HT04,Nord-Est,North-East,,,2,HT2420,19.356,-71.823
-HT0443,2,Commune,Commune,Mombin Crochu,Mombin Crochu,mombin-crochu-ht0443,HT0443,,HT04,Nord-Est,North-East,,,2,HT2431,19.339,-71.9
-HT05,1,Département,Department,Artibonite,Artibonite,artibonite-ht05,HT05,,,,,,15,63,,19.337,-72.492
-HT0511,2,Commune,Commune,Gonaïves,Gonaives,gonaives-ht0511,HT0511,,HT05,Artibonite,Artibonite,,,5,HT4110,19.493,-72.684
-HT0512,2,Commune,Commune,Ennery,Ennery,ennery-ht0512,HT0512,,HT05,Artibonite,Artibonite,,,4,HT4120,19.49,-72.475
-HT0513,2,Commune,Commune,L'Estère,L'Estere,lestere-ht0513,HT0513,,HT05,Artibonite,Artibonite,,,2,HT4130,19.364,-72.631
-HT0521,2,Commune,Commune,Gros Morne,Gros Morne,gros-morne-ht0521,HT0521,,HT05,Artibonite,Artibonite,,,8,HT4210,19.706,-72.716
-HT0522,2,Commune,Commune,Terre Neuve,Terre Neuve,terre-neuve-ht0522,HT0522,,HT05,Artibonite,Artibonite,,,3,HT4220,19.623,-72.802
-HT0523,2,Commune,Commune,Anse Rouge,Anse Rouge,anse-rouge-ht0523,HT0523,,HT05,Artibonite,Artibonite,,,2,HT4230,19.622,-72.952
-HT0531,2,Commune,Commune,Saint-Marc,Saint-Marc,saint-marc-ht0531,HT0531,,HT05,Artibonite,Artibonite,,,6,HT4310,19.102,-72.629
-HT0532,2,Commune,Commune,Verrettes,Verrettes,verrettes-ht0532,HT0532,,HT05,Artibonite,Artibonite,,,6,HT4322,19.037,-72.502
-HT0533,2,Commune,Commune,La Chapelle,La Chapelle,la-chapelle-ht0533,HT0533,,HT05,Artibonite,Artibonite,,,2,HT4321,18.921,-72.355
-HT0541,2,Commune,Commune,Dessalines,Dessalines,dessalines-ht0541,HT0541,,HT05,Artibonite,Artibonite,,,6,HT4111,19.224,-72.44
-HT0542,2,Commune,Commune,Petite Rivière de l'Artibonite,Petite Riviere de l'Artibonite,petite-riviere-de-lartibonite-ht0542,HT0542,,HT05,Artibonite,Artibonite,,,6,HT4421,19.07,-72.34
-HT0543,2,Commune,Commune,Grande Saline,Grande Saline,grande-saline-ht0543,HT0543,,HT05,Artibonite,Artibonite,,,1,HT4440,19.257,-72.661
-HT0544,2,Commune,Commune,Desdunes,Desdunes,desdunes-ht0544,HT0544,,HT05,Artibonite,Artibonite,,,1,HT4440,19.314,-72.69
-HT0551,2,Commune,Commune,Saint-Michel de l'Attalaye,Saint-Michel de l'Attalaye,saint-michel-de-lattalaye-ht0551,HT0551,,HT05,Artibonite,Artibonite,,,8,HT5121,19.348,-72.362
-HT0552,2,Commune,Commune,Marmelade,Marmelade,marmelade-ht0552,HT0552,,HT05,Artibonite,Artibonite,,,3,HT4510,19.527,-72.379
-HT06,1,Département,Department,Centre,Centre,centre-ht06,HT06,,,,,,12,35,,19.01,-72.016
-HT0611,2,Commune,Commune,Hinche,Hinche,hinche-ht0611,HT0611,,HT06,Centre,Centre,,,4,HT5111,19.164,-71.975
-HT0612,2,Commune,Commune,Maïssade,Maissade,maissade-ht0612,HT0612,,HT06,Centre,Centre,,,3,HT5120,19.189,-72.173
-HT0613,2,Commune,Commune,Thomonde,Thomonde,thomonde-ht0613,HT0613,,HT06,Centre,Centre,,,4,HT5130,18.958,-71.976
-HT0614,2,Commune,Commune,Cerca Carvajal,Cerca Carvajal,cerca-carvajal-ht0614,HT0614,,HT06,Centre,Centre,,,1,HT5140,19.26,-71.922
-HT0621,2,Commune,Commune,Mirebalais,Mirebalais,mirebalais-ht0621,HT0621,,HT06,Centre,Centre,,,4,HT5210,18.8,-72.067
-HT0622,2,Commune,Commune,Saut d'Eau,Saut d'Eau,saut-deau-ht0622,HT0622,,HT06,Centre,Centre,,,4,HT5210,18.826,-72.242
-HT0623,2,Commune,Commune,Boucan Carré,Boucan Carre,boucan-carre-ht0623,HT0623,,HT06,Centre,Centre,,,3,HT5230,18.961,-72.152
-HT0631,2,Commune,Commune,Lascahobas,Lascahobas,lascahobas-ht0631,HT0631,,HT06,Centre,Centre,,,2,HT5310,18.838,-71.956
-HT0632,2,Commune,Commune,Belladère,Belladere,belladere-ht0632,HT0632,,HT06,Centre,Centre,,,3,HT5320,18.866,-71.813
-HT0633,2,Commune,Commune,Savanette,Savanette,savanette-ht0633,HT0633,,HT06,Centre,Centre,,,2,HT5330,18.742,-71.848
-HT0641,2,Commune,Commune,Cerca La Source,Cerca La Source,cerca-la-source-ht0641,HT0641,,HT06,Centre,Centre,,,3,HT5410,19.167,-71.74
-HT0642,2,Commune,Commune,Thomassique,Thomassique,thomassique-ht0642,HT0642,,HT06,Centre,Centre,,,2,HT5420,19.083,-71.827
-HT07,1,Département,Department,Sud,South,south-ht07,HT07,,,,,,18,69,,18.228,-73.882
-HT0711,2,Commune,Commune,Les Cayes,Les Cayes,les-cayes-ht0711,HT0711,,HT07,Sud,South,,,6,HT8160,18.26,-73.766
-HT0712,2,Commune,Commune,Torbeck,Torbeck,torbeck-ht0712,HT0712,,HT07,Sud,South,,,4,HT8122,18.242,-73.868
-HT0713,2,Commune,Commune,Chantal,Chantal,chantal-ht0713,HT0713,,HT07,Sud,South,,,3,HT8410,18.281,-73.974
-HT0714,2,Commune,Commune,Camp-Perrin,Camp-Perrin,camp-perrin-ht0714,HT0714,,HT07,Sud,South,,,3,HT8140,18.339,-73.865
-HT0715,2,Commune,Commune,Maniche,Maniche,maniche-ht0715,HT0715,,HT07,Sud,South,,,3,HT8150,18.368,-73.752
-HT0716,2,Commune,Commune,Île à Vache,Ile a Vache,ile-a-vache-ht0716,HT0716,,HT07,Sud,South,,,1,HT8110,18.083,-73.609
-HT0721,2,Commune,Commune,Port-Salut,Port-Salut,port-salut-ht0721,HT0721,,HT07,Sud,South,,,2,HT8210,18.089,-73.898
-HT0722,2,Commune,Commune,Saint Jean du Sud,Saint Jean du Sud,saint-jean-du-sud-ht0722,HT0722,,HT07,Sud,South,,,3,HT8220,18.072,-73.845
-HT0723,2,Commune,Commune,Arniquet,Arniquet,arniquet-ht0723,HT0723,,HT07,Sud,South,,,3,HT8230,18.15,-73.912
-HT0731,2,Commune,Commune,Aquin,Aquin,aquin-ht0731,HT0731,,HT07,Sud,South,,,10,HT8313,18.276,-73.215
-HT0732,2,Commune,Commune,Saint Louis du Sud,Saint Louis du Sud,saint-louis-du-sud-ht0732,HT0732,,HT07,Sud,South,,,8,HT8320,18.277,-73.524
-HT0733,2,Commune,Commune,Cavaillon,Cavaillon,cavaillon-ht0733,HT0733,,HT07,Sud,South,,,5,HT8330,18.322,-73.633
-HT0741,2,Commune,Commune,Côteaux,Coteaux,coteaux-ht0741,HT0741,,HT07,Sud,South,,,3,HT8412,18.243,-74.032
-HT0742,2,Commune,Commune,Port-à-Piment,Port-a-Piment,port-a-piment-ht0742,HT0742,,HT07,Sud,South,,,2,HT8511,18.282,-74.072
-HT0743,2,Commune,Commune,Roche à Bâteau,Roche a Bateau,roche-a-bateau-ht0743,HT0743,,HT07,Sud,South,,,3,HT8430,18.198,-73.97
-HT0751,2,Commune,Commune,Chardonnières,Chardonnieres,chardonnieres-ht0751,HT0751,,HT07,Sud,South,,,3,HT8511,18.33,-74.095
-HT0752,2,Commune,Commune,Les Anglais,Les Anglais,les-anglais-ht0752,HT0752,,HT07,Sud,South,,,3,HT8520,18.351,-74.177
-HT0753,2,Commune,Commune,Tiburon,Tiburon,tiburon-ht0753,HT0753,,HT07,Sud,South,,,4,HT8530,18.34,-74.322
-HT08,1,Département,Department,Grande'Anse,Grande'Anse,grandeanse-ht08,HT08,,,,,,12,47,,18.516,-74.098
-HT0811,2,Commune,Commune,Jérémie,Jeremie,jeremie-ht0811,HT0811,,HT08,Grande'Anse,Grande'Anse,,,9,HT7112,18.534,-74.156
-HT0812,2,Commune,Commune,Abricots,Abricots,abricots-ht0812,HT0812,,HT08,Grande'Anse,Grande'Anse,,,4,HT7120,18.614,-74.319
-HT0813,2,Commune,Commune,Bonbon,Bonbon,bonbon-ht0813,HT0813,,HT08,Grande'Anse,Grande'Anse,,,1,HT7130,18.632,-74.239
-HT0814,2,Commune,Commune,Moron,Moron,moron-ht0814,HT0814,,HT08,Grande'Anse,Grande'Anse,,,3,HT7141,18.485,-74.279
-HT0815,2,Commune,Commune,Chambellan,Chambellan,chambellan-ht0815,HT0815,,HT08,Grande'Anse,Grande'Anse,,,2,HT7150,18.519,-74.335
-HT0821,2,Commune,Commune,Anse d'Hainault,Anse d'Hainault,anse-dhainault-ht0821,HT0821,,HT08,Grande'Anse,Grande'Anse,,,4,HT7210,18.465,-74.41
-HT0822,2,Commune,Commune,Dame Marie,Dame Marie,dame-marie-ht0822,HT0822,,HT08,Grande'Anse,Grande'Anse,,,5,HT7220,18.565,-74.381
-HT0823,2,Commune,Commune,Les Irois,Les Irois,les-irois-ht0823,HT0823,,HT08,Grande'Anse,Grande'Anse,,,3,HT7230,18.406,-74.378
-HT0831,2,Commune,Commune,Corail,Corail,corail-ht0831,HT0831,,HT08,Grande'Anse,Grande'Anse,,,3,HT7310,18.543,-73.902
-HT0832,2,Commune,Commune,Roseaux,Roseaux,roseaux-ht0832,HT0832,,HT08,Grande'Anse,Grande'Anse,,,4,HT7320,18.502,-74.064
-HT0833,2,Commune,Commune,Beaumont,Beaumont,beaumont-ht0833,HT0833,,HT08,Grande'Anse,Grande'Anse,,,3,HT7330,18.448,-73.982
-HT0834,2,Commune,Commune,Pestel,Pestel,pestel-ht0834,HT0834,,HT08,Grande'Anse,Grande'Anse,,,6,HT7340,18.464,-73.845
-HT09,1,Département,Department,Nord-Ouest,North-West,north-west-ht09,HT09,,,,,,10,39,,19.788,-73.098
-HT0911,2,Commune,Commune,Port-de-Paix,Port-de-Paix,port-de-paix-ht0911,HT0911,,HT09,Nord-Ouest,North-West,,,6,HT3408,19.837,-72.95
-HT0912,2,Commune,Commune,La Tortue,La Tortue,la-tortue-ht0912,HT0912,,HT09,Nord-Ouest,North-West,,,2,HT3122,20.04,-72.784
-HT0913,2,Commune,Commune,Bassin Bleu,Bassin Bleu,bassin-bleu-ht0913,HT0913,,HT09,Nord-Ouest,North-West,,,3,HT3140,19.787,-72.849
-HT0914,2,Commune,Commune,Chamsolme,Chamsolme,chamsolme-ht0914,HT0914,,HT09,Nord-Ouest,North-West,,,2,HT3140,19.859,-72.812
-HT0921,2,Commune,Commune,Saint-Louis du Nord,Saint-Louis du Nord,saint-louis-du-nord-ht0921,HT0921,,HT09,Nord-Ouest,North-West,,,6,HT3212,19.876,-72.705
-HT0922,2,Commune,Commune,Anse-à-Foleur,Anse-a-Foleur,anse-a-foleur-ht0922,HT0922,,HT09,Nord-Ouest,North-West,,,3,HT3220,19.86,-72.626
-HT0931,2,Commune,Commune,Môle Saint Nicolas,Mole Saint Nicolas,mole-saint-nicolas-ht0931,HT0931,,HT09,Nord-Ouest,North-West,,,3,HT3320,19.771,-73.376
-HT0932,2,Commune,Commune,Baie de Henne,Baie de Henne,baie-de-henne-ht0932,HT0932,,HT09,Nord-Ouest,North-West,,,4,HT3330,19.709,-73.202
-HT0933,2,Commune,Commune,Bombardopolis,Bombardopolis,bombardopolis-ht0933,HT0933,,HT09,Nord-Ouest,North-West,,,3,HT3320,19.697,-73.347
-HT0934,2,Commune,Commune,Jean Rabel,Jean Rabel,jean-rabel-ht0934,HT0934,,HT09,Nord-Ouest,North-West,,,7,HT3340,19.813,-73.141
-HT10,1,Département,Department,Nippes,Nippes,nippes-ht10,HT10,,,,,,11,37,,18.405,-73.308
-HT1011,2,Commune,Commune,Miragoâne,Miragoane,miragoane-ht1011,HT1011,,HT10,Nippes,Nippes,,,4,HT7411,18.341,-73.054
-HT1012,2,Commune,Commune,Petite Rivière de Nippes,Petite Riviere de Nippes,petite-riviere-de-nippes-ht1012,HT1012,,HT10,Nippes,Nippes,,,4,HT7420,18.449,-73.192
-HT1013,2,Commune,Commune,Fonds des Nègres,Fonds des Negres,fonds-des-negres-ht1013,HT1013,,HT10,Nippes,Nippes,,,4,HT8313,18.386,-73.247
-HT1014,2,Commune,Commune,Paillant,Paillant,paillant-ht1014,HT1014,,HT10,Nippes,Nippes,,,2,HT7412,18.417,-73.182
-HT1021,2,Commune,Commune,Anse-à-Veau,Anse-a-Veau,anse-a-veau-ht1021,HT1021,,HT10,Nippes,Nippes,,,3,HT7420,18.463,-73.318
-HT1022,2,Commune,Commune,Petit Trou de Nippes,Petit Trou de Nippes,petit-trou-de-nippes-ht1022,HT1022,,HT10,Nippes,Nippes,,,3,HT7510,18.453,-73.474
-HT1023,2,Commune,Commune,L'Asile,L'Asile,lasile-ht1023,HT1023,,HT10,Nippes,Nippes,,,4,HT7540,18.394,-73.389
-HT1024,2,Commune,Commune,Arnaud,Arnaud,arnaud-ht1024,HT1024,,HT10,Nippes,Nippes,,,3,HT7540,18.448,-73.386
-HT1025,2,Commune,Commune,Plaisance du Sud,Plaisance du Sud,plaisance-du-sud-ht1025,HT1025,,HT10,Nippes,Nippes,,,3,HT7510,18.425,-73.558
-HT1031,2,Commune,Commune,Baradères,Baraderes,baraderes-ht1031,HT1031,,HT10,Nippes,Nippes,,,5,HT7520,18.474,-73.672
-HT1032,2,Commune,Commune,Grand-Boucan,Grand-Boucan,grand-boucan-ht1032,HT1032,,HT10,Nippes,Nippes,,,2,HT7521,18.568,-73.647
+# Data from Open Admin Data (https://openadmindata.org/ht/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/haiti-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.department,children_count.commune,children_count.section,zip_codes,geo.lat,geo.lon,source_url
+HT01,1,Département,Department,Ouest,West,west-ht01,HT01,,,,,,20,112,,18.618,-72.176,https://openadmindata.org/ht/departments/west-ht01/
+HT0111,2,Commune,Commune,Port-au-Prince,Port-au-Prince,port-au-prince-ht0111,HT0111,,HT01,Ouest,West,,,3,HT6113,18.531,-72.333,
+HT0112,2,Commune,Commune,Delmas,Delmas,delmas-ht0112,HT0112,,HT01,Ouest,West,,,1,HT6140,18.551,-72.287,
+HT0113,2,Commune,Commune,Carrefour,Carrefour,carrefour-ht0113,HT0113,,HT01,Ouest,West,,,13,HT6135,18.465,-72.42,
+HT0114,2,Commune,Commune,Pétion-Ville,Petion-Ville,petion-ville-ht0114,HT0114,,HT01,Ouest,West,,,5,HT6143,18.484,-72.24,
+HT0115,2,Commune,Commune,Kenscoff,Kenscoff,kenscoff-ht0115,HT0115,,HT01,Ouest,West,,,5,HT6150,18.412,-72.293,
+HT0116,2,Commune,Commune,Gressier,Gressier,gressier-ht0116,HT0116,,HT01,Ouest,West,,,3,HT6120,18.511,-72.515,
+HT0117,2,Commune,Commune,Cité Soleil,Cite Soleil,cite-soleil-ht0117,HT0117,,HT01,Ouest,West,,,2,HT6122,18.595,-72.316,
+HT0118,2,Commune,Commune,Tabarre,Tabarre,tabarre-ht0118,HT0118,,HT01,Ouest,West,,,2,HT6125,18.573,-72.269,
+HT0121,2,Commune,Commune,Léogâne,Leogane,leogane-ht0121,HT0121,,HT01,Ouest,West,,,13,HT6212,18.444,-72.574,
+HT0122,2,Commune,Commune,Petit-Goâve,Petit-Goave,petit-goave-ht0122,HT0122,,HT01,Ouest,West,,,12,HT6220,18.363,-72.922,
+HT0123,2,Commune,Commune,Grand-Goâve,Grand-Goave,grand-goave-ht0123,HT0123,,HT01,Ouest,West,,,7,HT6230,18.355,-72.75,
+HT0131,2,Commune,Commune,Croix-Des-Bouquets,Croix-Des-Bouquets,croix-des-bouquets-ht0131,HT0131,,HT01,Ouest,West,,,10,HT6310,18.566,-72.194,
+HT0132,2,Commune,Commune,Thomazeau,Thomazeau,thomazeau-ht0132,HT0132,,HT01,Ouest,West,,,4,HT6320,18.668,-72.147,
+HT0133,2,Commune,Commune,Ganthier,Ganthier,ganthier-ht0133,HT0133,,HT01,Ouest,West,,,5,HT6330,18.484,-72.017,
+HT0134,2,Commune,Commune,Cornillon / Grand Bois,Cornillon / Grand Bois,cornillon-grand-bois-ht0134,HT0134,,HT01,Ouest,West,,,5,HT6330,18.687,-71.931,
+HT0135,2,Commune,Commune,Fonds-Verrettes,Fonds-Verrettes,fonds-verrettes-ht0135,HT0135,,HT01,Ouest,West,,,1,HT6340,18.361,-71.839,
+HT0141,2,Commune,Commune,Arcahaie,Arcahaie,arcahaie-ht0141,HT0141,,HT01,Ouest,West,,,6,HT6411,18.871,-72.494,
+HT0142,2,Commune,Commune,Cabaret,Cabaret,cabaret-ht0142,HT0142,,HT01,Ouest,West,,,4,HT6420,18.769,-72.418,
+HT0151,2,Commune,Commune,Anse à Galets,Anse a Galets,anse-a-galets-ht0151,HT0151,,HT01,Ouest,West,,,6,HT6510,18.812,-72.917,
+HT0152,2,Commune,Commune,Pointe à Raquette,Pointe a Raquette,pointe-a-raquette-ht0152,HT0152,,HT01,Ouest,West,,,5,HT6510,18.857,-73.181,
+HT02,1,Département,Department,Sud-Est,South-East,south-east-ht02,HT02,,,,,,10,50,,18.219,-72.782,https://openadmindata.org/ht/departments/south-east-ht02/
+HT0211,2,Commune,Commune,Jacmel,Jacmel,jacmel-ht0211,HT0211,,HT02,Sud-Est,South-East,,,11,HT9110,18.289,-72.553,
+HT0212,2,Commune,Commune,Marigot,Marigot,marigot-ht0212,HT0212,,HT02,Sud-Est,South-East,,,5,HT9120,18.289,-72.298,
+HT0213,2,Commune,Commune,Cayes-Jacmel,Cayes-Jacmel,cayes-jacmel-ht0213,HT0213,,HT02,Sud-Est,South-East,,,4,HT9121,18.28,-72.417,
+HT0214,2,Commune,Commune,La Vallée,La Vallee,la-vallee-ht0214,HT0214,,HT02,Sud-Est,South-East,,,3,HT9140,18.283,-72.701,
+HT0221,2,Commune,Commune,Bainet,Bainet,bainet-ht0221,HT0221,,HT02,Sud-Est,South-East,,,9,HT9210,18.216,-72.76,
+HT0222,2,Commune,Commune,Côtes de Fer,Cotes de Fer,cotes-de-fer-ht0222,HT0222,,HT02,Sud-Est,South-East,,,6,HT9220,18.242,-72.954,
+HT0231,2,Commune,Commune,Belle Anse,Belle Anse,belle-anse-ht0231,HT0231,,HT02,Sud-Est,South-East,,,7,HT9311,18.276,-72.079,
+HT0232,2,Commune,Commune,Grand Gosier,Grand Gosier,grand-gosier-ht0232,HT0232,,HT02,Sud-Est,South-East,,,1,HT9321,18.255,-71.901,
+HT0233,2,Commune,Commune,Thiotte,Thiotte,thiotte-ht0233,HT0233,,HT02,Sud-Est,South-East,,,2,HT9330,18.207,-71.871,
+HT0234,2,Commune,Commune,Anse-à-Pître,Anse-a-Pitre,anse-a-pitre-ht0234,HT0234,,HT02,Sud-Est,South-East,,,2,HT9341,18.163,-71.806,
+HT03,1,Département,Department,Nord,North,north-ht03,HT03,,,,,,19,82,,19.567,-72.218,https://openadmindata.org/ht/departments/north-ht03/
+HT0311,2,Commune,Commune,Cap-Haïtien,Cap-Haitien,cap-haitien-ht0311,HT0311,,HT03,Nord,North,,,3,HT1110,19.749,-72.229,
+HT0312,2,Commune,Commune,Quartier Morin,Quartier Morin,quartier-morin-ht0312,HT0312,,HT03,Nord,North,,,2,HT1120,19.677,-72.166,
+HT0313,2,Commune,Commune,Limonade,Limonade,limonade-ht0313,HT0313,,HT03,Nord,North,,,3,HT1130,19.671,-72.104,
+HT0321,2,Commune,Commune,Acul du Nord,Acul du Nord,acul-du-nord-ht0321,HT0321,,HT03,Nord,North,,,6,HT1310,19.671,-72.322,
+HT0322,2,Commune,Commune,Plaine du Nord,Plaine du Nord,plaine-du-nord-ht0322,HT0322,,HT03,Nord,North,,,4,HT1231,19.671,-72.26,
+HT0323,2,Commune,Commune,Milot,Milot,milot-ht0323,HT0323,,HT03,Nord,North,,,3,HT1230,19.647,-72.218,
+HT0331,2,Commune,Commune,Grande Riviere Du Nord,Grande Riviere Du Nord,grande-riviere-du-nord-ht0331,HT0331,,HT03,Nord,North,,,6,HT1230,19.558,-72.164,
+HT0332,2,Commune,Commune,Bahon,Bahon,bahon-ht0332,HT0332,,HT03,Nord,North,,,3,HT1430,19.45,-72.12,
+HT0341,2,Commune,Commune,Saint-Raphaël,Saint-Raphael,saint-raphael-ht0341,HT0341,,HT03,Nord,North,,,4,HT1410,19.396,-72.182,
+HT0342,2,Commune,Commune,Dondon,Dondon,dondon-ht0342,HT0342,,HT03,Nord,North,,,5,HT1420,19.521,-72.269,
+HT0343,2,Commune,Commune,Ranquitte,Ranquitte,ranquitte-ht0343,HT0343,,HT03,Nord,North,,,3,HT1430,19.404,-72.061,
+HT0344,2,Commune,Commune,Pignon,Pignon,pignon-ht0344,HT0344,,HT03,Nord,North,,,2,HT1440,19.33,-72.086,
+HT0345,2,Commune,Commune,La Victoire,La Victoire,la-victoire-ht0345,HT0345,,HT03,Nord,North,,,1,HT1450,19.352,-72.019,
+HT0351,2,Commune,Commune,Borgne,Borgne,borgne-ht0351,HT0351,,HT03,Nord,North,,,7,HT1522,19.807,-72.572,
+HT0352,2,Commune,Commune,Port-Margot,Port-Margot,port-margot-ht0352,HT0352,,HT03,Nord,North,,,6,HT1520,19.749,-72.469,
+HT0361,2,Commune,Commune,Limbé,Limbe,limbe-ht0361,HT0361,,HT03,Nord,North,,,6,HT1611,19.646,-72.417,
+HT0362,2,Commune,Commune,Bas Limbé,Bas Limbe,bas-limbe-ht0362,HT0362,,HT03,Nord,North,,,2,HT1620,19.762,-72.395,
+HT0371,2,Commune,Commune,Plaisance,Plaisance,plaisance-ht0371,HT0371,,HT03,Nord,North,,,8,HT1710,19.6,-72.494,
+HT0372,2,Commune,Commune,Pilate,Pilate,pilate-ht0372,HT0372,,HT03,Nord,North,,,8,HT1720,19.687,-72.542,
+HT04,1,Département,Department,Nord-Est,North-East,north-east-ht04,HT04,,,,,,13,36,,19.497,-71.891,https://openadmindata.org/ht/departments/north-east-ht04/
+HT0411,2,Commune,Commune,Fort-Liberté,Fort-Liberte,fort-liberte-ht0411,HT0411,,HT04,Nord-Est,North-East,,,4,HT2110,19.569,-71.85,
+HT0412,2,Commune,Commune,Ferrier,Ferrier,ferrier-ht0412,HT0412,,HT04,Nord-Est,North-East,,,1,HT2120,19.645,-71.763,
+HT0413,2,Commune,Commune,Perches,Perches,perches-ht0413,HT0413,,HT04,Nord-Est,North-East,,,2,HT2130,19.515,-71.931,
+HT0421,2,Commune,Commune,Ouanaminthe,Ouanaminthe,ouanaminthe-ht0421,HT0421,,HT04,Nord-Est,North-East,,,5,HT2210,19.497,-71.771,
+HT0422,2,Commune,Commune,Capotille,Capotille,capotille-ht0422,HT0422,,HT04,Nord-Est,North-East,,,2,HT2220,19.462,-71.707,
+HT0423,2,Commune,Commune,Mont-Organisé,Mont-Organise,mont-organise-ht0423,HT0423,,HT04,Nord-Est,North-East,,,2,HT2230,19.387,-71.78,
+HT0431,2,Commune,Commune,Trou du Nord,Trou du Nord,trou-du-nord-ht0431,HT0431,,HT04,Nord-Est,North-East,,,3,HT2310,19.582,-72.013,
+HT0432,2,Commune,Commune,Sainte Suzanne,Sainte Suzanne,sainte-suzanne-ht0432,HT0432,,HT04,Nord-Est,North-East,,,6,HT2321,19.533,-72.061,
+HT0433,2,Commune,Commune,Terrier Rouge,Terrier Rouge,terrier-rouge-ht0433,HT0433,,HT04,Nord-Est,North-East,,,2,HT2330,19.628,-71.944,
+HT0434,2,Commune,Commune,Caracol,Caracol,caracol-ht0434,HT0434,,HT04,Nord-Est,North-East,,,2,HT2340,19.687,-72.01,
+HT0441,2,Commune,Commune,Vallières,Vallieres,vallieres-ht0441,HT0441,,HT04,Nord-Est,North-East,,,3,HT2410,19.441,-71.949,
+HT0442,2,Commune,Commune,Carice,Carice,carice-ht0442,HT0442,,HT04,Nord-Est,North-East,,,2,HT2420,19.356,-71.823,
+HT0443,2,Commune,Commune,Mombin Crochu,Mombin Crochu,mombin-crochu-ht0443,HT0443,,HT04,Nord-Est,North-East,,,2,HT2431,19.339,-71.9,
+HT05,1,Département,Department,Artibonite,Artibonite,artibonite-ht05,HT05,,,,,,15,63,,19.337,-72.492,https://openadmindata.org/ht/departments/artibonite-ht05/
+HT0511,2,Commune,Commune,Gonaïves,Gonaives,gonaives-ht0511,HT0511,,HT05,Artibonite,Artibonite,,,5,HT4110,19.493,-72.684,
+HT0512,2,Commune,Commune,Ennery,Ennery,ennery-ht0512,HT0512,,HT05,Artibonite,Artibonite,,,4,HT4120,19.49,-72.475,
+HT0513,2,Commune,Commune,L'Estère,L'Estere,lestere-ht0513,HT0513,,HT05,Artibonite,Artibonite,,,2,HT4130,19.364,-72.631,
+HT0521,2,Commune,Commune,Gros Morne,Gros Morne,gros-morne-ht0521,HT0521,,HT05,Artibonite,Artibonite,,,8,HT4210,19.706,-72.716,
+HT0522,2,Commune,Commune,Terre Neuve,Terre Neuve,terre-neuve-ht0522,HT0522,,HT05,Artibonite,Artibonite,,,3,HT4220,19.623,-72.802,
+HT0523,2,Commune,Commune,Anse Rouge,Anse Rouge,anse-rouge-ht0523,HT0523,,HT05,Artibonite,Artibonite,,,2,HT4230,19.622,-72.952,
+HT0531,2,Commune,Commune,Saint-Marc,Saint-Marc,saint-marc-ht0531,HT0531,,HT05,Artibonite,Artibonite,,,6,HT4310,19.102,-72.629,
+HT0532,2,Commune,Commune,Verrettes,Verrettes,verrettes-ht0532,HT0532,,HT05,Artibonite,Artibonite,,,6,HT4322,19.037,-72.502,
+HT0533,2,Commune,Commune,La Chapelle,La Chapelle,la-chapelle-ht0533,HT0533,,HT05,Artibonite,Artibonite,,,2,HT4321,18.921,-72.355,
+HT0541,2,Commune,Commune,Dessalines,Dessalines,dessalines-ht0541,HT0541,,HT05,Artibonite,Artibonite,,,6,HT4111,19.224,-72.44,
+HT0542,2,Commune,Commune,Petite Rivière de l'Artibonite,Petite Riviere de l'Artibonite,petite-riviere-de-lartibonite-ht0542,HT0542,,HT05,Artibonite,Artibonite,,,6,HT4421,19.07,-72.34,
+HT0543,2,Commune,Commune,Grande Saline,Grande Saline,grande-saline-ht0543,HT0543,,HT05,Artibonite,Artibonite,,,1,HT4440,19.257,-72.661,
+HT0544,2,Commune,Commune,Desdunes,Desdunes,desdunes-ht0544,HT0544,,HT05,Artibonite,Artibonite,,,1,HT4440,19.314,-72.69,
+HT0551,2,Commune,Commune,Saint-Michel de l'Attalaye,Saint-Michel de l'Attalaye,saint-michel-de-lattalaye-ht0551,HT0551,,HT05,Artibonite,Artibonite,,,8,HT5121,19.348,-72.362,
+HT0552,2,Commune,Commune,Marmelade,Marmelade,marmelade-ht0552,HT0552,,HT05,Artibonite,Artibonite,,,3,HT4510,19.527,-72.379,
+HT06,1,Département,Department,Centre,Centre,centre-ht06,HT06,,,,,,12,35,,19.01,-72.016,https://openadmindata.org/ht/departments/centre-ht06/
+HT0611,2,Commune,Commune,Hinche,Hinche,hinche-ht0611,HT0611,,HT06,Centre,Centre,,,4,HT5111,19.164,-71.975,
+HT0612,2,Commune,Commune,Maïssade,Maissade,maissade-ht0612,HT0612,,HT06,Centre,Centre,,,3,HT5120,19.189,-72.173,
+HT0613,2,Commune,Commune,Thomonde,Thomonde,thomonde-ht0613,HT0613,,HT06,Centre,Centre,,,4,HT5130,18.958,-71.976,
+HT0614,2,Commune,Commune,Cerca Carvajal,Cerca Carvajal,cerca-carvajal-ht0614,HT0614,,HT06,Centre,Centre,,,1,HT5140,19.26,-71.922,
+HT0621,2,Commune,Commune,Mirebalais,Mirebalais,mirebalais-ht0621,HT0621,,HT06,Centre,Centre,,,4,HT5210,18.8,-72.067,
+HT0622,2,Commune,Commune,Saut d'Eau,Saut d'Eau,saut-deau-ht0622,HT0622,,HT06,Centre,Centre,,,4,HT5210,18.826,-72.242,
+HT0623,2,Commune,Commune,Boucan Carré,Boucan Carre,boucan-carre-ht0623,HT0623,,HT06,Centre,Centre,,,3,HT5230,18.961,-72.152,
+HT0631,2,Commune,Commune,Lascahobas,Lascahobas,lascahobas-ht0631,HT0631,,HT06,Centre,Centre,,,2,HT5310,18.838,-71.956,
+HT0632,2,Commune,Commune,Belladère,Belladere,belladere-ht0632,HT0632,,HT06,Centre,Centre,,,3,HT5320,18.866,-71.813,
+HT0633,2,Commune,Commune,Savanette,Savanette,savanette-ht0633,HT0633,,HT06,Centre,Centre,,,2,HT5330,18.742,-71.848,
+HT0641,2,Commune,Commune,Cerca La Source,Cerca La Source,cerca-la-source-ht0641,HT0641,,HT06,Centre,Centre,,,3,HT5410,19.167,-71.74,
+HT0642,2,Commune,Commune,Thomassique,Thomassique,thomassique-ht0642,HT0642,,HT06,Centre,Centre,,,2,HT5420,19.083,-71.827,
+HT07,1,Département,Department,Sud,South,south-ht07,HT07,,,,,,18,69,,18.228,-73.882,https://openadmindata.org/ht/departments/south-ht07/
+HT0711,2,Commune,Commune,Les Cayes,Les Cayes,les-cayes-ht0711,HT0711,,HT07,Sud,South,,,6,HT8160,18.26,-73.766,
+HT0712,2,Commune,Commune,Torbeck,Torbeck,torbeck-ht0712,HT0712,,HT07,Sud,South,,,4,HT8122,18.242,-73.868,
+HT0713,2,Commune,Commune,Chantal,Chantal,chantal-ht0713,HT0713,,HT07,Sud,South,,,3,HT8410,18.281,-73.974,
+HT0714,2,Commune,Commune,Camp-Perrin,Camp-Perrin,camp-perrin-ht0714,HT0714,,HT07,Sud,South,,,3,HT8140,18.339,-73.865,
+HT0715,2,Commune,Commune,Maniche,Maniche,maniche-ht0715,HT0715,,HT07,Sud,South,,,3,HT8150,18.368,-73.752,
+HT0716,2,Commune,Commune,Île à Vache,Ile a Vache,ile-a-vache-ht0716,HT0716,,HT07,Sud,South,,,1,HT8110,18.083,-73.609,
+HT0721,2,Commune,Commune,Port-Salut,Port-Salut,port-salut-ht0721,HT0721,,HT07,Sud,South,,,2,HT8210,18.089,-73.898,
+HT0722,2,Commune,Commune,Saint Jean du Sud,Saint Jean du Sud,saint-jean-du-sud-ht0722,HT0722,,HT07,Sud,South,,,3,HT8220,18.072,-73.845,
+HT0723,2,Commune,Commune,Arniquet,Arniquet,arniquet-ht0723,HT0723,,HT07,Sud,South,,,3,HT8230,18.15,-73.912,
+HT0731,2,Commune,Commune,Aquin,Aquin,aquin-ht0731,HT0731,,HT07,Sud,South,,,10,HT8313,18.276,-73.215,
+HT0732,2,Commune,Commune,Saint Louis du Sud,Saint Louis du Sud,saint-louis-du-sud-ht0732,HT0732,,HT07,Sud,South,,,8,HT8320,18.277,-73.524,
+HT0733,2,Commune,Commune,Cavaillon,Cavaillon,cavaillon-ht0733,HT0733,,HT07,Sud,South,,,5,HT8330,18.322,-73.633,
+HT0741,2,Commune,Commune,Côteaux,Coteaux,coteaux-ht0741,HT0741,,HT07,Sud,South,,,3,HT8412,18.243,-74.032,
+HT0742,2,Commune,Commune,Port-à-Piment,Port-a-Piment,port-a-piment-ht0742,HT0742,,HT07,Sud,South,,,2,HT8511,18.282,-74.072,
+HT0743,2,Commune,Commune,Roche à Bâteau,Roche a Bateau,roche-a-bateau-ht0743,HT0743,,HT07,Sud,South,,,3,HT8430,18.198,-73.97,
+HT0751,2,Commune,Commune,Chardonnières,Chardonnieres,chardonnieres-ht0751,HT0751,,HT07,Sud,South,,,3,HT8511,18.33,-74.095,
+HT0752,2,Commune,Commune,Les Anglais,Les Anglais,les-anglais-ht0752,HT0752,,HT07,Sud,South,,,3,HT8520,18.351,-74.177,
+HT0753,2,Commune,Commune,Tiburon,Tiburon,tiburon-ht0753,HT0753,,HT07,Sud,South,,,4,HT8530,18.34,-74.322,
+HT08,1,Département,Department,Grande'Anse,Grande'Anse,grandeanse-ht08,HT08,,,,,,12,47,,18.516,-74.098,https://openadmindata.org/ht/departments/grandeanse-ht08/
+HT0811,2,Commune,Commune,Jérémie,Jeremie,jeremie-ht0811,HT0811,,HT08,Grande'Anse,Grande'Anse,,,9,HT7112,18.534,-74.156,
+HT0812,2,Commune,Commune,Abricots,Abricots,abricots-ht0812,HT0812,,HT08,Grande'Anse,Grande'Anse,,,4,HT7120,18.614,-74.319,
+HT0813,2,Commune,Commune,Bonbon,Bonbon,bonbon-ht0813,HT0813,,HT08,Grande'Anse,Grande'Anse,,,1,HT7130,18.632,-74.239,
+HT0814,2,Commune,Commune,Moron,Moron,moron-ht0814,HT0814,,HT08,Grande'Anse,Grande'Anse,,,3,HT7141,18.485,-74.279,
+HT0815,2,Commune,Commune,Chambellan,Chambellan,chambellan-ht0815,HT0815,,HT08,Grande'Anse,Grande'Anse,,,2,HT7150,18.519,-74.335,
+HT0821,2,Commune,Commune,Anse d'Hainault,Anse d'Hainault,anse-dhainault-ht0821,HT0821,,HT08,Grande'Anse,Grande'Anse,,,4,HT7210,18.465,-74.41,
+HT0822,2,Commune,Commune,Dame Marie,Dame Marie,dame-marie-ht0822,HT0822,,HT08,Grande'Anse,Grande'Anse,,,5,HT7220,18.565,-74.381,
+HT0823,2,Commune,Commune,Les Irois,Les Irois,les-irois-ht0823,HT0823,,HT08,Grande'Anse,Grande'Anse,,,3,HT7230,18.406,-74.378,
+HT0831,2,Commune,Commune,Corail,Corail,corail-ht0831,HT0831,,HT08,Grande'Anse,Grande'Anse,,,3,HT7310,18.543,-73.902,
+HT0832,2,Commune,Commune,Roseaux,Roseaux,roseaux-ht0832,HT0832,,HT08,Grande'Anse,Grande'Anse,,,4,HT7320,18.502,-74.064,
+HT0833,2,Commune,Commune,Beaumont,Beaumont,beaumont-ht0833,HT0833,,HT08,Grande'Anse,Grande'Anse,,,3,HT7330,18.448,-73.982,
+HT0834,2,Commune,Commune,Pestel,Pestel,pestel-ht0834,HT0834,,HT08,Grande'Anse,Grande'Anse,,,6,HT7340,18.464,-73.845,
+HT09,1,Département,Department,Nord-Ouest,North-West,north-west-ht09,HT09,,,,,,10,39,,19.788,-73.098,https://openadmindata.org/ht/departments/north-west-ht09/
+HT0911,2,Commune,Commune,Port-de-Paix,Port-de-Paix,port-de-paix-ht0911,HT0911,,HT09,Nord-Ouest,North-West,,,6,HT3408,19.837,-72.95,
+HT0912,2,Commune,Commune,La Tortue,La Tortue,la-tortue-ht0912,HT0912,,HT09,Nord-Ouest,North-West,,,2,HT3122,20.04,-72.784,
+HT0913,2,Commune,Commune,Bassin Bleu,Bassin Bleu,bassin-bleu-ht0913,HT0913,,HT09,Nord-Ouest,North-West,,,3,HT3140,19.787,-72.849,
+HT0914,2,Commune,Commune,Chamsolme,Chamsolme,chamsolme-ht0914,HT0914,,HT09,Nord-Ouest,North-West,,,2,HT3140,19.859,-72.812,
+HT0921,2,Commune,Commune,Saint-Louis du Nord,Saint-Louis du Nord,saint-louis-du-nord-ht0921,HT0921,,HT09,Nord-Ouest,North-West,,,6,HT3212,19.876,-72.705,
+HT0922,2,Commune,Commune,Anse-à-Foleur,Anse-a-Foleur,anse-a-foleur-ht0922,HT0922,,HT09,Nord-Ouest,North-West,,,3,HT3220,19.86,-72.626,
+HT0931,2,Commune,Commune,Môle Saint Nicolas,Mole Saint Nicolas,mole-saint-nicolas-ht0931,HT0931,,HT09,Nord-Ouest,North-West,,,3,HT3320,19.771,-73.376,
+HT0932,2,Commune,Commune,Baie de Henne,Baie de Henne,baie-de-henne-ht0932,HT0932,,HT09,Nord-Ouest,North-West,,,4,HT3330,19.709,-73.202,
+HT0933,2,Commune,Commune,Bombardopolis,Bombardopolis,bombardopolis-ht0933,HT0933,,HT09,Nord-Ouest,North-West,,,3,HT3320,19.697,-73.347,
+HT0934,2,Commune,Commune,Jean Rabel,Jean Rabel,jean-rabel-ht0934,HT0934,,HT09,Nord-Ouest,North-West,,,7,HT3340,19.813,-73.141,
+HT10,1,Département,Department,Nippes,Nippes,nippes-ht10,HT10,,,,,,11,37,,18.405,-73.308,https://openadmindata.org/ht/departments/nippes-ht10/
+HT1011,2,Commune,Commune,Miragoâne,Miragoane,miragoane-ht1011,HT1011,,HT10,Nippes,Nippes,,,4,HT7411,18.341,-73.054,
+HT1012,2,Commune,Commune,Petite Rivière de Nippes,Petite Riviere de Nippes,petite-riviere-de-nippes-ht1012,HT1012,,HT10,Nippes,Nippes,,,4,HT7420,18.449,-73.192,
+HT1013,2,Commune,Commune,Fonds des Nègres,Fonds des Negres,fonds-des-negres-ht1013,HT1013,,HT10,Nippes,Nippes,,,4,HT8313,18.386,-73.247,
+HT1014,2,Commune,Commune,Paillant,Paillant,paillant-ht1014,HT1014,,HT10,Nippes,Nippes,,,2,HT7412,18.417,-73.182,
+HT1021,2,Commune,Commune,Anse-à-Veau,Anse-a-Veau,anse-a-veau-ht1021,HT1021,,HT10,Nippes,Nippes,,,3,HT7420,18.463,-73.318,
+HT1022,2,Commune,Commune,Petit Trou de Nippes,Petit Trou de Nippes,petit-trou-de-nippes-ht1022,HT1022,,HT10,Nippes,Nippes,,,3,HT7510,18.453,-73.474,
+HT1023,2,Commune,Commune,L'Asile,L'Asile,lasile-ht1023,HT1023,,HT10,Nippes,Nippes,,,4,HT7540,18.394,-73.389,
+HT1024,2,Commune,Commune,Arnaud,Arnaud,arnaud-ht1024,HT1024,,HT10,Nippes,Nippes,,,3,HT7540,18.448,-73.386,
+HT1025,2,Commune,Commune,Plaisance du Sud,Plaisance du Sud,plaisance-du-sud-ht1025,HT1025,,HT10,Nippes,Nippes,,,3,HT7510,18.425,-73.558,
+HT1031,2,Commune,Commune,Baradères,Baraderes,baraderes-ht1031,HT1031,,HT10,Nippes,Nippes,,,5,HT7520,18.474,-73.672,
+HT1032,2,Commune,Commune,Grand-Boucan,Grand-Boucan,grand-boucan-ht1032,HT1032,,HT10,Nippes,Nippes,,,2,HT7521,18.568,-73.647,

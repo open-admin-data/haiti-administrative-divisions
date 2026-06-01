@@ -26,5 +26,9 @@
     "lon": "-72.492"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ht/departments/artibonite-ht05/",
+    "api": "https://openadmindata.org/api/ht/"
+  }
 }

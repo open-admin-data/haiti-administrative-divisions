@@ -15,7 +15,7 @@ Licensed under CC-BY-4.0. Browse the hierarchy through GitHub's folder navigatio
 | Postal Codes | ✅ Included (communal section level) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-05-27 |
+| Last Updated | 2026-06-01 |
 | Website | [openadmindata.org/ht](https://openadmindata.org/ht/) |
 | API | [openadmindata.org/api/ht](https://openadmindata.org/api/ht/) |
 

@@ -26,5 +26,9 @@
     "lon": "-72.218"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ht/departments/north-ht03/",
+    "api": "https://openadmindata.org/api/ht/"
+  }
 }

@@ -26,5 +26,9 @@
     "lon": "-73.882"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/ht/departments/south-ht07/",
+    "api": "https://openadmindata.org/api/ht/"
+  }
 }
