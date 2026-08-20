@@ -3,7 +3,7 @@
 > 20 communes, 112 communal sections
 > Code: HT01
 > Coordinates: 18.618, -72.176
-> Last updated: 2026-08-19. License: CC-BY-4.0.
+> Last updated: 2026-08-20. License: CC-BY-4.0.
 
 ## Communes
 
